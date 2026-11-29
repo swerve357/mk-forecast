@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T13:51:47.127502+00:00",
- "last_sample": "2026-11-29T13:50:31+00:00",
- "samples": 118512,
+ "updated": "2026-11-29T13:59:48.457035+00:00",
+ "last_sample": "2026-11-29T13:55:33+00:00",
+ "samples": 118608,
  "history_samples": 0,
  "rides": [
   {
@@ -9,56 +9,52 @@
    "now": 65,
    "trend30": -20,
    "why": {
-    "lag60": null,
+    "lag60": 90,
     "lag120": null,
-    "lag_yday": 45,
+    "lag_yday": 35,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
-   "f30": 55,
-   "f30_lo": 40,
-   "f30_hi": 85,
-   "score30_mae": 11.0,
-   "score30_in5": 44,
-   "score30_in10": 66,
-   "score30_pairs": 658,
-   "d30": -10,
-   "d30_lo": -15,
-   "d30_hi": 30,
-   "f60": 70,
-   "f60_lo": 50,
-   "f60_hi": 90,
+   "f30": 65,
+   "score30_mae": 11.1,
+   "score30_in5": 51,
+   "score30_in10": 67,
+   "score30_pairs": 659,
+   "d30": 0,
+   "f60": 60,
+   "f60_lo": 55,
+   "f60_hi": 85,
    "score60_mae": 12.4,
-   "score60_in5": 43,
-   "score60_in10": 60,
-   "score60_pairs": 625,
-   "d60": 5,
-   "d60_lo": -20,
-   "d60_hi": 20,
-   "f90": 70,
+   "score60_in5": 41,
+   "score60_in10": 61,
+   "score60_pairs": 626,
+   "d60": -5,
+   "d60_lo": -5,
+   "d60_hi": 25,
+   "f90": 65,
    "f90_lo": 50,
    "f90_hi": 85,
    "score90_mae": 12.9,
    "score90_in5": 38,
    "score90_in10": 60,
    "score90_pairs": 594,
-   "d90": 5,
-   "d90_lo": -20,
-   "d90_hi": 15,
-   "f120": 65,
-   "f120_lo": 55,
+   "d90": 0,
+   "d90_lo": -15,
+   "d90_hi": 20,
+   "f120": 75,
+   "f120_lo": 50,
    "f120_hi": 85,
    "score120_mae": 13.8,
    "score120_in5": 32,
    "score120_in10": 52,
    "score120_pairs": 564,
-   "d120": 0,
-   "d120_lo": -10,
-   "d120_hi": 20,
+   "d120": 10,
+   "d120_lo": -25,
+   "d120_hi": 10,
    "people": null
   },
   {
@@ -68,104 +64,96 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 15,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
-   "f30": 40,
-   "f30_lo": 30,
-   "f30_hi": 45,
-   "score30_mae": 7.9,
-   "score30_in5": 57,
-   "score30_in10": 77,
-   "score30_pairs": 472,
-   "d30": 10,
-   "d30_lo": -10,
-   "d30_hi": 5,
-   "f60": 40,
-   "f60_lo": 30,
-   "f60_hi": 60,
-   "score60_mae": 10.2,
-   "score60_in5": 46,
-   "score60_in10": 68,
-   "score60_pairs": 445,
-   "d60": 10,
-   "d60_lo": -10,
-   "d60_hi": 20,
+   "f30": 30,
+   "score30_mae": 7.1,
+   "score30_in5": 64,
+   "score30_in10": 79,
+   "score30_pairs": 477,
+   "d30": 0,
+   "f60": 45,
+   "f60_lo": 25,
+   "f60_hi": 50,
+   "score60_mae": 9.9,
+   "score60_in5": 48,
+   "score60_in10": 69,
+   "score60_pairs": 444,
+   "d60": 15,
+   "d60_lo": -20,
+   "d60_hi": 5,
    "f90": 45,
-   "f90_lo": 35,
-   "f90_hi": 60,
+   "f90_lo": 30,
+   "f90_hi": 50,
    "score90_mae": 10.7,
    "score90_in5": 42,
    "score90_in10": 65,
    "score90_pairs": 416,
    "d90": 15,
-   "d90_lo": -10,
-   "d90_hi": 15,
-   "f120": 50,
+   "d90_lo": -15,
+   "d90_hi": 5,
+   "f120": 55,
    "f120_lo": 35,
-   "f120_hi": 65,
+   "f120_hi": 60,
    "score120_mae": 12.2,
    "score120_in5": 37,
    "score120_in10": 56,
    "score120_pairs": 387,
-   "d120": 20,
-   "d120_lo": -15,
-   "d120_hi": 15,
+   "d120": 25,
+   "d120_lo": -20,
+   "d120_hi": 5,
    "people": null
   },
   {
    "name": "Na'vi River Journey",
-   "now": 10,
-   "trend30": 0,
+   "now": 15,
+   "trend30": 5,
    "why": {
-    "lag60": null,
+    "lag60": 5,
     "lag120": null,
-    "lag_yday": 5,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
    "f30": 15,
-   "f30_lo": 10,
-   "f30_hi": 20,
-   "score30_mae": 7.6,
-   "score30_in5": 58,
-   "score30_in10": 81,
-   "score30_pairs": 643,
-   "d30": 5,
-   "d30_lo": -5,
-   "d30_hi": 5,
-   "f60": 25,
-   "f60_lo": 10,
-   "f60_hi": 35,
-   "score60_mae": 10.1,
-   "score60_in5": 47,
-   "score60_in10": 68,
-   "score60_pairs": 609,
+   "score30_mae": 8.6,
+   "score30_in5": 52,
+   "score30_in10": 76,
+   "score30_pairs": 644,
+   "d30": 0,
+   "f60": 30,
+   "f60_lo": 15,
+   "f60_hi": 40,
+   "score60_mae": 9.3,
+   "score60_in5": 51,
+   "score60_in10": 70,
+   "score60_pairs": 610,
    "d60": 15,
    "d60_lo": -15,
    "d60_hi": 10,
-   "f90": 30,
-   "f90_lo": 10,
-   "f90_hi": 35,
+   "f90": 40,
+   "f90_lo": 20,
+   "f90_hi": 40,
    "score90_mae": 10.6,
    "score90_in5": 42,
    "score90_in10": 66,
    "score90_pairs": 577,
-   "d90": 20,
+   "d90": 25,
    "d90_lo": -20,
-   "d90_hi": 5,
-   "f120": 40,
-   "f120_lo": 10,
-   "f120_hi": 45,
+   "d90_hi": 0,
+   "f120": 45,
+   "f120_lo": 15,
+   "f120_hi": 50,
    "score120_mae": 10.9,
    "score120_in5": 42,
    "score120_in10": 64,
@@ -178,38 +166,34 @@
   {
    "name": "Zootopia: Better Zoogether!",
    "now": 10,
-   "trend30": 5,
+   "trend30": 0,
    "why": {
-    "lag60": null,
+    "lag60": 5,
     "lag120": null,
     "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
    "f30": 10,
-   "f30_lo": 10,
-   "f30_hi": 10,
    "score30_mae": 0.4,
    "score30_in5": 100,
    "score30_in10": 100,
-   "score30_pairs": 654,
+   "score30_pairs": 655,
    "d30": 0,
-   "d30_lo": 0,
-   "d30_hi": 0,
    "f60": 10,
    "f60_lo": 10,
-   "f60_hi": 10,
-   "score60_mae": 0.7,
+   "f60_hi": 15,
+   "score60_mae": 0.8,
    "score60_in5": 100,
    "score60_in10": 100,
-   "score60_pairs": 621,
+   "score60_pairs": 622,
    "d60": 0,
    "d60_lo": 0,
-   "d60_hi": 0,
+   "d60_hi": 5,
    "f90": 10,
    "f90_lo": 10,
    "f90_hi": 15,
@@ -237,55 +221,51 @@
    "now": 10,
    "trend30": 5,
    "why": {
-    "lag60": null,
+    "lag60": 5,
     "lag120": null,
-    "lag_yday": 10,
+    "lag_yday": 5,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
    "f30": 10,
-   "f30_lo": 10,
-   "f30_hi": 20,
-   "score30_mae": 6.2,
-   "score30_in5": 68,
-   "score30_in10": 89,
-   "score30_pairs": 647,
+   "score30_mae": 6.7,
+   "score30_in5": 65,
+   "score30_in10": 85,
+   "score30_pairs": 648,
    "d30": 0,
-   "d30_lo": 0,
-   "d30_hi": 10,
-   "f60": 15,
+   "f60": 20,
    "f60_lo": 10,
    "f60_hi": 25,
-   "score60_mae": 7.5,
-   "score60_in5": 56,
+   "score60_mae": 7.4,
+   "score60_in5": 55,
    "score60_in10": 82,
-   "score60_pairs": 614,
-   "d60": 5,
-   "d60_lo": -5,
-   "d60_hi": 10,
-   "f90": 20,
+   "score60_pairs": 615,
+   "d60": 10,
+   "d60_lo": -10,
+   "d60_hi": 5,
+   "f90": 30,
    "f90_lo": 10,
    "f90_hi": 30,
    "score90_mae": 8.0,
    "score90_in5": 53,
    "score90_in10": 79,
    "score90_pairs": 581,
-   "d90": 10,
-   "d90_lo": -10,
-   "d90_hi": 10,
+   "d90": 20,
+   "d90_lo": -20,
+   "d90_hi": 0,
    "f120": 30,
-   "f120_lo": 10,
+   "f120_lo": 15,
    "f120_hi": 35,
    "score120_mae": 9.0,
    "score120_in5": 47,
    "score120_in10": 73,
    "score120_pairs": 551,
    "d120": 20,
-   "d120_lo": -20,
+   "d120_lo": -15,
    "d120_hi": 5,
    "people": null
   },
@@ -296,24 +276,20 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": null,
+    "lag_yday": 5,
     "down60": 0,
     "reopened": false,
     "park_mean": 22,
     "park_busy": 6,
-    "mins_open": 30,
-    "mins_close": 570
+    "mins_open": 60,
+    "mins_close": 540
    },
    "f30": 5,
-   "f30_lo": 5,
-   "f30_hi": 5,
    "score30_mae": 0.0,
    "score30_in5": 100,
    "score30_in10": 100,
-   "score30_pairs": 419,
+   "score30_pairs": 421,
    "d30": 0,
-   "d30_lo": 0,
-   "d30_hi": 0,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 5,
@@ -349,54 +325,54 @@
  ],
  "metrics": {
   "30": {
-   "available_pairs": 25045,
-   "train_rows": 19972,
-   "test_rows": 5040,
-   "model": "gradient boosting (delta+round5 + change gate)",
-   "mae": 4.4,
-   "rmse": 8.2,
-   "within10": 89,
+   "available_pairs": 25076,
+   "train_rows": 20000,
+   "test_rows": 5046,
+   "model": "persistence (model did not beat baseline)",
+   "mae": 4.5,
+   "rmse": 8.9,
+   "within10": 88,
    "within5": 77,
-   "mape_ge20": 18.9,
-   "bias": 0.1,
+   "mape_ge20": 20.3,
+   "bias": -0.3,
    "baseline_mae": 4.5,
-   "baseline_mape_ge20": 20.2,
-   "improvement_pct": 2.5,
+   "baseline_mape_ge20": 20.3,
+   "improvement_pct": 0.0,
    "evaluation": "chronological holdout with horizon embargo",
-   "gate_mae_2seed": 4.3,
-   "candidate_mae_seed2": 4.3,
+   "gate_mae_2seed": 4.5,
+   "candidate_mae_seed2": 4.4,
    "top_features": [
-    "wait",
     "ride_code",
+    "wait",
     "hour_sin",
     "lag_yday",
     "lag_60",
-    "diff_30"
+    "roll_mean_30"
    ],
-   "gate_tau": 0.7
+   "candidate_mae": 4.5
   },
   "60": {
-   "available_pairs": 23278,
-   "train_rows": 18467,
-   "test_rows": 4705,
+   "available_pairs": 23298,
+   "train_rows": 18507,
+   "test_rows": 4704,
    "model": "gradient boosting (delta+round5 + change gate)",
-   "mae": 5.5,
-   "rmse": 9.8,
+   "mae": 5.4,
+   "rmse": 9.6,
    "within10": 84,
-   "within5": 71,
-   "mape_ge20": 24.3,
-   "bias": 0.5,
+   "within5": 72,
+   "mape_ge20": 23.0,
+   "bias": -0.0,
    "baseline_mae": 6.3,
    "baseline_mape_ge20": 27.7,
-   "improvement_pct": 12.1,
+   "improvement_pct": 14.4,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
     "ride_code",
     "hour_sin",
     "lag_60",
-    "hour_cos",
-    "diff_30"
+    "diff_30",
+    "lag_yday"
    ],
    "gate_tau": 0.7
   },
@@ -483,6 +459,37 @@
     "t": "08:30",
     "actual": 85,
     "p30": 105
+   },
+   {
+    "t": "08:35",
+    "actual": 85,
+    "p30": 100
+   },
+   {
+    "t": "08:40",
+    "actual": 65,
+    "p30": 90
+   },
+   {
+    "t": "08:45",
+    "actual": 65,
+    "p30": 95
+   },
+   {
+    "t": "08:50",
+    "actual": 65,
+    "p30": 105
+   },
+   {
+    "t": "08:55",
+    "actual": 65,
+    "p30": 100
+   },
+   {
+    "t": "09:00",
+    "actual": 65,
+    "p30": 75,
+    "p60": 115
    }
   ],
   "Kilimanjaro Safaris": [
@@ -505,29 +512,31 @@
    {
     "t": "08:30",
     "actual": 15
-   }
-  ],
-  "Zootopia: Better Zoogether!": [
-   {
-    "t": "07:40",
-    "actual": 5
    },
    {
-    "t": "07:55",
-    "actual": 5
+    "t": "08:35",
+    "actual": 20
    },
    {
-    "t": "08:10",
-    "actual": 5
+    "t": "08:40",
+    "actual": 30
    },
    {
-    "t": "08:25",
-    "actual": 5
+    "t": "08:45",
+    "actual": 30
    },
    {
-    "t": "08:30",
-    "actual": 10,
-    "p30": 5
+    "t": "08:50",
+    "actual": 30
+   },
+   {
+    "t": "08:55",
+    "actual": 30
+   },
+   {
+    "t": "09:00",
+    "actual": 30,
+    "p30": 25
    }
   ],
   "Na'vi River Journey": [
@@ -551,6 +560,91 @@
     "t": "08:30",
     "actual": 10,
     "p30": 15
+   },
+   {
+    "t": "08:35",
+    "actual": 10,
+    "p30": 20
+   },
+   {
+    "t": "08:40",
+    "actual": 10,
+    "p30": 20
+   },
+   {
+    "t": "08:45",
+    "actual": 15,
+    "p30": 20
+   },
+   {
+    "t": "08:50",
+    "actual": 15,
+    "p30": 20
+   },
+   {
+    "t": "08:55",
+    "actual": 10,
+    "p30": 20
+   },
+   {
+    "t": "09:00",
+    "actual": 15,
+    "p30": 15,
+    "p60": 25
+   }
+  ],
+  "Zootopia: Better Zoogether!": [
+   {
+    "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
+   },
+   {
+    "t": "08:10",
+    "actual": 5
+   },
+   {
+    "t": "08:25",
+    "actual": 5
+   },
+   {
+    "t": "08:30",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "08:35",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "08:40",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "08:45",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "08:50",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 10,
+    "p30": 5
+   },
+   {
+    "t": "09:00",
+    "actual": 10,
+    "p30": 10,
+    "p60": 5
    }
   ],
   "Expedition Everest - Legend of the Forbidden Mountain": [
@@ -574,6 +668,37 @@
     "t": "08:30",
     "actual": 5,
     "p30": 10
+   },
+   {
+    "t": "08:35",
+    "actual": 5,
+    "p30": 10
+   },
+   {
+    "t": "08:40",
+    "actual": 5,
+    "p30": 10
+   },
+   {
+    "t": "08:45",
+    "actual": 5,
+    "p30": 10
+   },
+   {
+    "t": "08:50",
+    "actual": 5,
+    "p30": 10
+   },
+   {
+    "t": "08:55",
+    "actual": 10,
+    "p30": 10
+   },
+   {
+    "t": "09:00",
+    "actual": 10,
+    "p30": 5,
+    "p60": 20
    }
   ],
   "Gorilla Falls Exploration Trail": [
@@ -596,21 +721,53 @@
    {
     "t": "08:30",
     "actual": 5
+   },
+   {
+    "t": "08:35",
+    "actual": 5
+   },
+   {
+    "t": "08:40",
+    "actual": 5
+   },
+   {
+    "t": "08:45",
+    "actual": 5
+   },
+   {
+    "t": "08:50",
+    "actual": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 5
+   },
+   {
+    "t": "09:00",
+    "actual": 5,
+    "p30": 5
    }
   ]
  },
  "today": {
   "date": "2026-11-29",
-  "graded": 4,
-  "exact": 0,
-  "in5": 75,
-  "in10": 75,
-  "in15": 75,
+  "graded": 34,
+  "exact": 12,
+  "in5": 62,
+  "in10": 79,
+  "in15": 82,
   "by_horizon": {
    "30": {
+    "graded": 30,
+    "exact": 13,
+    "in5": 67,
+    "in10": 80,
+    "in15": 83
+   },
+   "60": {
     "graded": 4,
     "exact": 0,
-    "in5": 75,
+    "in5": 25,
     "in10": 75,
     "in15": 75
    }
