@@ -1,52 +1,56 @@
 {
- "updated": "2026-11-29T15:22:17.521643+00:00",
- "last_sample": "2026-11-29T15:20:35+00:00",
- "samples": 96525,
+ "updated": "2026-11-29T15:30:21.864157+00:00",
+ "last_sample": "2026-11-29T15:25:33+00:00",
+ "samples": 96603,
  "history_samples": 0,
  "rides": [
   {
    "name": "Slinky Dog Dash",
    "now": 50,
-   "trend30": -5,
+   "trend30": 5,
    "why": {
-    "lag60": 50,
+    "lag60": 40,
     "lag120": null,
-    "lag_yday": 45,
+    "lag_yday": 40,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 50,
-   "score30_mae": 10.8,
-   "score30_in5": 46,
-   "score30_in10": 68,
-   "score30_pairs": 594,
+   "score30_mae": 10.6,
+   "score30_in5": 47,
+   "score30_in10": 69,
+   "score30_pairs": 595,
    "d30": 0,
    "f60": 50,
-   "score60_mae": 14.1,
+   "score60_mae": 13.9,
    "score60_in5": 40,
-   "score60_in10": 57,
-   "score60_pairs": 544,
+   "score60_in10": 58,
+   "score60_pairs": 546,
    "d60": 0,
-   "f90": 50,
-   "score90_mae": 16.3,
-   "score90_in5": 34,
-   "score90_in10": 50,
-   "score90_pairs": 497,
-   "d90": 0,
+   "f90": 65,
+   "f90_lo": 45,
+   "f90_hi": 75,
+   "score90_mae": 14.1,
+   "score90_in5": 30,
+   "score90_in10": 54,
+   "score90_pairs": 498,
+   "d90": 15,
+   "d90_lo": -20,
+   "d90_hi": 10,
    "f120": 70,
-   "f120_lo": 50,
-   "f120_hi": 80,
+   "f120_lo": 45,
+   "f120_hi": 65,
    "score120_mae": 14.2,
    "score120_in5": 31,
    "score120_in10": 52,
    "score120_pairs": 456,
    "d120": 20,
-   "d120_lo": -20,
-   "d120_hi": 10,
+   "d120_lo": -25,
+   "d120_hi": -5,
    "people": null
   },
   {
@@ -56,42 +60,95 @@
    "why": {
     "lag60": 15,
     "lag120": null,
-    "lag_yday": 15,
+    "lag_yday": 25,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 45,
-   "score30_mae": 9.0,
+   "score30_mae": 9.2,
    "score30_in5": 57,
    "score30_in10": 75,
-   "score30_pairs": 683,
+   "score30_pairs": 684,
    "d30": 0,
    "f60": 45,
-   "score60_mae": 13.3,
+   "score60_mae": 13.5,
    "score60_in5": 36,
    "score60_in10": 58,
-   "score60_pairs": 645,
+   "score60_pairs": 647,
    "d60": 0,
-   "f90": 45,
-   "score90_mae": 13.7,
-   "score90_in5": 32,
-   "score90_in10": 56,
-   "score90_pairs": 609,
-   "d90": 0,
-   "f120": 65,
-   "f120_lo": 50,
-   "f120_hi": 80,
+   "f90": 50,
+   "f90_lo": 35,
+   "f90_hi": 65,
+   "score90_mae": 11.2,
+   "score90_in5": 43,
+   "score90_in10": 65,
+   "score90_pairs": 610,
+   "d90": 5,
+   "d90_lo": -15,
+   "d90_hi": 15,
+   "f120": 50,
+   "f120_lo": 35,
+   "f120_hi": 55,
    "score120_mae": 11.6,
    "score120_in5": 37,
    "score120_in10": 62,
    "score120_pairs": 578,
-   "d120": 20,
+   "d120": 5,
    "d120_lo": -15,
-   "d120_hi": 15,
+   "d120_hi": 5,
+   "people": null
+  },
+  {
+   "name": "Star Wars: Rise of the Resistance",
+   "now": 40,
+   "trend30": 10,
+   "why": {
+    "lag60": 20,
+    "lag120": null,
+    "lag_yday": 50,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
+   },
+   "f30": 40,
+   "score30_mae": 10.1,
+   "score30_in5": 47,
+   "score30_in10": 68,
+   "score30_pairs": 618,
+   "d30": 0,
+   "f60": 40,
+   "score60_mae": 12.5,
+   "score60_in5": 42,
+   "score60_in10": 59,
+   "score60_pairs": 572,
+   "d60": 0,
+   "f90": 50,
+   "f90_lo": 35,
+   "f90_hi": 55,
+   "score90_mae": 10.1,
+   "score90_in5": 49,
+   "score90_in10": 66,
+   "score90_pairs": 526,
+   "d90": 10,
+   "d90_lo": -15,
+   "d90_hi": 5,
+   "f120": 50,
+   "f120_lo": 35,
+   "f120_hi": 50,
+   "score120_mae": 12.2,
+   "score120_in5": 34,
+   "score120_in10": 62,
+   "score120_pairs": 493,
+   "d120": 10,
+   "d120_lo": -15,
+   "d120_hi": 0,
    "people": null
   },
   {
@@ -99,134 +156,97 @@
    "now": 40,
    "trend30": 5,
    "why": {
-    "lag60": 15,
+    "lag60": 35,
     "lag120": null,
-    "lag_yday": 40,
+    "lag_yday": 30,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 40,
-   "score30_mae": 7.2,
+   "score30_mae": 7.3,
    "score30_in5": 62,
-   "score30_in10": 80,
-   "score30_pairs": 757,
+   "score30_in10": 79,
+   "score30_pairs": 758,
    "d30": 0,
    "f60": 40,
    "score60_mae": 8.8,
    "score60_in5": 53,
    "score60_in10": 73,
-   "score60_pairs": 719,
+   "score60_pairs": 721,
    "d60": 0,
-   "f90": 40,
-   "score90_mae": 9.2,
-   "score90_in5": 54,
-   "score90_in10": 70,
-   "score90_pairs": 683,
-   "d90": 0,
+   "f90": 50,
+   "f90_lo": 40,
+   "f90_hi": 60,
+   "score90_mae": 10.3,
+   "score90_in5": 46,
+   "score90_in10": 66,
+   "score90_pairs": 684,
+   "d90": 10,
+   "d90_lo": -10,
+   "d90_hi": 10,
    "f120": 50,
-   "f120_lo": 40,
-   "f120_hi": 60,
+   "f120_lo": 35,
+   "f120_hi": 50,
    "score120_mae": 10.1,
    "score120_in5": 46,
    "score120_in10": 67,
    "score120_pairs": 649,
    "d120": 10,
-   "d120_lo": -10,
-   "d120_hi": 10,
+   "d120_lo": -15,
+   "d120_hi": 0,
    "people": null
   },
   {
    "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
-   "now": 35,
-   "trend30": 5,
+   "now": 40,
+   "trend30": 10,
    "why": {
-    "lag60": 10,
+    "lag60": 20,
     "lag120": null,
-    "lag_yday": 20,
+    "lag_yday": 35,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
-   "f30": 35,
+   "f30": 40,
    "score30_mae": 11.4,
    "score30_in5": 44,
    "score30_in10": 68,
-   "score30_pairs": 653,
+   "score30_pairs": 654,
    "d30": 0,
-   "f60": 35,
+   "f60": 40,
    "score60_mae": 13.8,
-   "score60_in5": 36,
+   "score60_in5": 37,
    "score60_in10": 56,
-   "score60_pairs": 609,
+   "score60_pairs": 611,
    "d60": 0,
-   "f90": 35,
-   "score90_mae": 15.5,
-   "score90_in5": 31,
-   "score90_in10": 53,
-   "score90_pairs": 578,
-   "d90": 0,
+   "f90": 60,
+   "f90_lo": 40,
+   "f90_hi": 65,
+   "score90_mae": 13.0,
+   "score90_in5": 40,
+   "score90_in10": 59,
+   "score90_pairs": 579,
+   "d90": 20,
+   "d90_lo": -20,
+   "d90_hi": 5,
    "f120": 55,
    "f120_lo": 40,
-   "f120_hi": 65,
+   "f120_hi": 60,
    "score120_mae": 14.1,
    "score120_in5": 31,
    "score120_in10": 57,
    "score120_pairs": 555,
-   "d120": 20,
+   "d120": 15,
    "d120_lo": -15,
-   "d120_hi": 10,
-   "people": null
-  },
-  {
-   "name": "Star Wars: Rise of the Resistance",
-   "now": 35,
-   "trend30": 15,
-   "why": {
-    "lag60": 25,
-    "lag120": null,
-    "lag_yday": 50,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
-   },
-   "f30": 35,
-   "score30_mae": 10.1,
-   "score30_in5": 47,
-   "score30_in10": 68,
-   "score30_pairs": 617,
-   "d30": 0,
-   "f60": 35,
-   "score60_mae": 12.5,
-   "score60_in5": 43,
-   "score60_in10": 59,
-   "score60_pairs": 570,
-   "d60": 0,
-   "f90": 35,
-   "score90_mae": 12.4,
-   "score90_in5": 44,
-   "score90_in10": 58,
-   "score90_pairs": 525,
-   "d90": 0,
-   "f120": 60,
-   "f120_lo": 40,
-   "f120_hi": 55,
-   "score120_mae": 12.2,
-   "score120_in5": 34,
-   "score120_in10": 62,
-   "score120_pairs": 493,
-   "d120": 25,
-   "d120_lo": -20,
-   "d120_hi": -5,
+   "d120_hi": 5,
    "people": null
   },
   {
@@ -234,89 +254,97 @@
    "now": 30,
    "trend30": 5,
    "why": {
-    "lag60": 5,
+    "lag60": 20,
     "lag120": null,
-    "lag_yday": 25,
+    "lag_yday": 40,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 30,
    "score30_mae": 9.9,
-   "score30_in5": 47,
+   "score30_in5": 48,
    "score30_in10": 72,
-   "score30_pairs": 678,
+   "score30_pairs": 679,
    "d30": 0,
    "f60": 30,
-   "score60_mae": 12.5,
+   "score60_mae": 12.4,
    "score60_in5": 40,
    "score60_in10": 62,
-   "score60_pairs": 643,
+   "score60_pairs": 645,
    "d60": 0,
-   "f90": 30,
-   "score90_mae": 13.1,
-   "score90_in5": 39,
-   "score90_in10": 59,
-   "score90_pairs": 611,
-   "d90": 0,
-   "f120": 50,
-   "f120_lo": 35,
-   "f120_hi": 65,
+   "f90": 50,
+   "f90_lo": 30,
+   "f90_hi": 55,
+   "score90_mae": 11.3,
+   "score90_in5": 46,
+   "score90_in10": 64,
+   "score90_pairs": 612,
+   "d90": 20,
+   "d90_lo": -20,
+   "d90_hi": 5,
+   "f120": 45,
+   "f120_lo": 30,
+   "f120_hi": 50,
    "score120_mae": 11.0,
    "score120_in5": 45,
    "score120_in10": 63,
    "score120_pairs": 581,
-   "d120": 20,
+   "d120": 15,
    "d120_lo": -15,
-   "d120_hi": 15,
+   "d120_hi": 5,
    "people": null
   },
   {
    "name": "Alien Swirling Saucers",
-   "now": 20,
-   "trend30": 10,
+   "now": 30,
+   "trend30": 20,
    "why": {
-    "lag60": 10,
+    "lag60": 20,
     "lag120": null,
-    "lag_yday": 15,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
-   "f30": 20,
-   "score30_mae": 8.8,
-   "score30_in5": 55,
+   "f30": 30,
+   "score30_mae": 8.9,
+   "score30_in5": 54,
    "score30_in10": 76,
-   "score30_pairs": 675,
+   "score30_pairs": 676,
    "d30": 0,
-   "f60": 20,
+   "f60": 30,
    "score60_mae": 10.3,
    "score60_in5": 48,
    "score60_in10": 70,
-   "score60_pairs": 640,
+   "score60_pairs": 642,
    "d60": 0,
-   "f90": 20,
-   "score90_mae": 10.8,
-   "score90_in5": 42,
-   "score90_in10": 65,
-   "score90_pairs": 606,
-   "d90": 0,
+   "f90": 40,
+   "f90_lo": 25,
+   "f90_hi": 50,
+   "score90_mae": 9.7,
+   "score90_in5": 50,
+   "score90_in10": 70,
+   "score90_pairs": 607,
+   "d90": 10,
+   "d90_lo": -15,
+   "d90_hi": 10,
    "f120": 35,
    "f120_lo": 25,
-   "f120_hi": 50,
+   "f120_hi": 45,
    "score120_mae": 9.7,
    "score120_in5": 49,
    "score120_in10": 69,
    "score120_pairs": 574,
-   "d120": 15,
+   "d120": 5,
    "d120_lo": -10,
-   "d120_hi": 15,
+   "d120_hi": 10,
    "people": null
   },
   {
@@ -326,42 +354,46 @@
    "why": {
     "lag60": 13,
     "lag120": null,
-    "lag_yday": 25,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 20,
-   "score30_mae": 9.3,
+   "score30_mae": 9.2,
    "score30_in5": 54,
    "score30_in10": 72,
-   "score30_pairs": 682,
+   "score30_pairs": 683,
    "d30": 0,
    "f60": 20,
    "score60_mae": 10.7,
    "score60_in5": 46,
    "score60_in10": 67,
-   "score60_pairs": 645,
+   "score60_pairs": 647,
    "d60": 0,
-   "f90": 20,
-   "score90_mae": 12.2,
-   "score90_in5": 46,
-   "score90_in10": 59,
-   "score90_pairs": 610,
-   "d90": 0,
-   "f120": 20,
+   "f90": 30,
+   "f90_lo": 20,
+   "f90_hi": 45,
+   "score90_mae": 13.6,
+   "score90_in5": 27,
+   "score90_in10": 50,
+   "score90_pairs": 611,
+   "d90": 10,
+   "d90_lo": -10,
+   "d90_hi": 15,
+   "f120": 30,
    "f120_lo": 20,
-   "f120_hi": 45,
+   "f120_hi": 40,
    "score120_mae": 13.1,
    "score120_in5": 32,
    "score120_in10": 55,
    "score120_pairs": 578,
-   "d120": 0,
-   "d120_lo": 2,
-   "d120_hi": 27,
+   "d120": 10,
+   "d120_lo": -10,
+   "d120_hi": 10,
    "people": null
   },
   {
@@ -369,34 +401,38 @@
    "now": 10,
    "trend30": 0,
    "why": {
-    "lag60": null,
+    "lag60": 10,
     "lag120": null,
     "lag_yday": 10,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 10,
    "score30_mae": 0.0,
    "score30_in5": 100,
    "score30_in10": 100,
-   "score30_pairs": 513,
+   "score30_pairs": 514,
    "d30": 0,
    "f60": 10,
    "score60_mae": 0.0,
    "score60_in5": 100,
    "score60_in10": 100,
-   "score60_pairs": 477,
+   "score60_pairs": 478,
    "d60": 0,
    "f90": 10,
-   "score90_mae": 0.0,
+   "f90_lo": 10,
+   "f90_hi": 15,
+   "score90_mae": 0.1,
    "score90_in5": 100,
    "score90_in10": 100,
-   "score90_pairs": 447,
+   "score90_pairs": 443,
    "d90": 0,
+   "d90_lo": 0,
+   "d90_hi": 5,
    "f120": 10,
    "f120_lo": 10,
    "f120_hi": 15,
@@ -419,60 +455,64 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 22,
-    "park_busy": 8,
-    "mins_open": 60,
-    "mins_close": 660
+    "park_mean": 31,
+    "park_busy": 38,
+    "mins_open": 90,
+    "mins_close": 630
    },
    "f30": 5,
-   "score30_mae": 2.7,
+   "score30_mae": 2.6,
    "score30_in5": 87,
    "score30_in10": 93,
-   "score30_pairs": 677,
+   "score30_pairs": 678,
    "d30": 0,
    "f60": 5,
    "score60_mae": 3.5,
    "score60_in5": 84,
    "score60_in10": 90,
-   "score60_pairs": 636,
+   "score60_pairs": 638,
    "d60": 0,
    "f90": 5,
-   "score90_mae": 3.9,
-   "score90_in5": 81,
-   "score90_in10": 88,
-   "score90_pairs": 603,
+   "f90_lo": 5,
+   "f90_hi": 25,
+   "score90_mae": 11.0,
+   "score90_in5": 54,
+   "score90_in10": 67,
+   "score90_pairs": 604,
    "d90": 0,
+   "d90_lo": 0,
+   "d90_hi": 20,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 35,
+   "f120_hi": 20,
    "score120_mae": 10.0,
    "score120_in5": 59,
    "score120_in10": 70,
    "score120_pairs": 580,
    "d120": 0,
    "d120_lo": 0,
-   "d120_hi": 30,
+   "d120_hi": 15,
    "people": null
   }
  ],
  "metrics": {
   "30": {
-   "available_pairs": 35445,
-   "train_rows": 28856,
-   "test_rows": 6529,
+   "available_pairs": 35505,
+   "train_rows": 28906,
+   "test_rows": 6539,
    "model": "persistence (model did not beat baseline)",
-   "mae": 8.1,
+   "mae": 8.0,
    "rmse": 12.6,
    "within10": 77,
    "within5": 59,
-   "mape_ge20": 22.3,
-   "bias": 0.2,
-   "baseline_mae": 8.1,
-   "baseline_mape_ge20": 22.3,
+   "mape_ge20": 22.4,
+   "bias": 0.1,
+   "baseline_mae": 8.0,
+   "baseline_mape_ge20": 22.4,
    "improvement_pct": 0.0,
    "evaluation": "chronological holdout with horizon embargo",
-   "gate_mae_2seed": 8.3,
-   "candidate_mae_seed2": 8.4,
+   "gate_mae_2seed": 8.2,
+   "candidate_mae_seed2": 8.3,
    "top_features": [
     "wait",
     "ride_code",
@@ -481,61 +521,61 @@
     "lag_120",
     "lag_60"
    ],
-   "candidate_mae": 8.2
+   "candidate_mae": 8.0
   },
   "60": {
-   "available_pairs": 33489,
-   "train_rows": 27241,
-   "test_rows": 6128,
+   "available_pairs": 33548,
+   "train_rows": 27281,
+   "test_rows": 6147,
    "model": "persistence (model did not beat baseline)",
    "mae": 10.1,
    "rmse": 15.0,
    "within10": 69,
    "within5": 52,
-   "mape_ge20": 27.4,
+   "mape_ge20": 27.6,
    "bias": 0.6,
    "baseline_mae": 10.1,
-   "baseline_mape_ge20": 27.4,
+   "baseline_mape_ge20": 27.6,
    "improvement_pct": 0.0,
    "evaluation": "chronological holdout with horizon embargo",
-   "gate_mae_2seed": 10.2,
-   "candidate_mae_seed2": 10.3,
+   "gate_mae_2seed": 10.1,
+   "candidate_mae_seed2": 10.1,
    "top_features": [
     "wait",
     "ride_code",
-    "hour_cos",
     "lag_60",
-    "hour_sin",
+    "hour_cos",
+    "lag_120",
     "diff_30"
    ],
-   "candidate_mae": 10.1
+   "candidate_mae": 10.2
   },
   "90": {
-   "available_pairs": 31825,
-   "train_rows": 25876,
-   "test_rows": 5769,
-   "model": "persistence (model did not beat baseline)",
-   "mae": 10.9,
-   "rmse": 16.0,
+   "available_pairs": 31870,
+   "train_rows": 25916,
+   "test_rows": 5774,
+   "model": "gradient boosting (delta+round5 + change gate)",
+   "mae": 10.7,
+   "rmse": 15.0,
    "within10": 65,
-   "within5": 49,
-   "mape_ge20": 29.1,
-   "bias": 1.1,
+   "within5": 47,
+   "mape_ge20": 27.7,
+   "bias": 5.2,
    "baseline_mae": 10.9,
-   "baseline_mape_ge20": 29.1,
-   "improvement_pct": 0.0,
+   "baseline_mape_ge20": 29.5,
+   "improvement_pct": 2.1,
    "evaluation": "chronological holdout with horizon embargo",
-   "gate_mae_2seed": 11.2,
-   "candidate_mae_seed2": 11.5,
+   "gate_mae_2seed": 10.6,
+   "candidate_mae_seed2": 10.6,
    "top_features": [
     "wait",
     "ride_code",
     "hour_sin",
     "hour_cos",
     "lag_60",
-    "park_mean"
+    "diff_30"
    ],
-   "candidate_mae": 10.8
+   "gate_tau": 0.7
   },
   "120": {
    "available_pairs": 30328,
@@ -626,222 +666,43 @@
     "actual": 45,
     "p30": 40,
     "p60": 50
-   }
-  ],
-  "Mickey & Minnie's Runaway Railway": [
-   {
-    "t": "08:40",
-    "actual": 35
    },
    {
-    "t": "08:55",
-    "actual": 20
+    "t": "10:05",
+    "actual": 40,
+    "p30": 30,
+    "p60": 45
    },
    {
-    "t": "09:10",
-    "actual": 35
+    "t": "10:10",
+    "actual": 40,
+    "p30": 30,
+    "p60": 60
    },
    {
-    "t": "09:25",
-    "actual": 35
+    "t": "10:15",
+    "actual": 40,
+    "p30": 40,
+    "p60": 60
    },
    {
-    "t": "09:30",
-    "actual": 35,
-    "p30": 15
+    "t": "10:20",
+    "actual": 50,
+    "p30": 55,
+    "p60": 60
    },
    {
-    "t": "09:35",
-    "actual": 30,
-    "p30": 35
+    "t": "10:25",
+    "actual": 50,
+    "p30": 55,
+    "p60": 50
    },
    {
-    "t": "09:40",
-    "actual": 30,
-    "p30": 35
-   },
-   {
-    "t": "09:45",
-    "actual": 25,
-    "p30": 35
-   },
-   {
-    "t": "09:50",
-    "actual": 25,
-    "p30": 35
-   },
-   {
-    "t": "09:55",
-    "actual": 35,
-    "p30": 35
-   },
-   {
-    "t": "10:00",
-    "actual": 35,
-    "p30": 35,
-    "p60": 15
-   }
-  ],
-  "Star Wars: Rise of the Resistance": [
-   {
-    "t": "08:40",
-    "actual": 25
-   },
-   {
-    "t": "08:55",
-    "actual": 25
-   },
-   {
-    "t": "09:10",
-    "actual": 45
-   },
-   {
-    "t": "09:25",
-    "actual": 45
-   },
-   {
-    "t": "09:30",
-    "actual": 20,
-    "p30": 25
-   },
-   {
-    "t": "09:35",
-    "actual": 20,
-    "p30": 25
-   },
-   {
-    "t": "09:40",
-    "actual": 20,
-    "p30": 45
-   },
-   {
-    "t": "09:45",
-    "actual": 20,
-    "p30": 45
-   },
-   {
-    "t": "09:50",
-    "actual": 20,
-    "p30": 45
-   },
-   {
-    "t": "09:55",
-    "actual": 20,
-    "p30": 45
-   },
-   {
-    "t": "10:00",
-    "actual": 30,
-    "p30": 20,
-    "p60": 25
-   }
-  ],
-  "Rock \u2019n\u2019 Roller Coaster Starring The Muppets": [
-   {
-    "t": "08:40",
-    "actual": 10
-   },
-   {
-    "t": "08:55",
-    "actual": 10
-   },
-   {
-    "t": "09:10",
-    "actual": 30
-   },
-   {
-    "t": "09:25",
-    "actual": 20
-   },
-   {
-    "t": "09:30",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:35",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:40",
-    "actual": 30,
-    "p30": 30
-   },
-   {
-    "t": "09:45",
-    "actual": 30,
-    "p30": 30
-   },
-   {
-    "t": "09:50",
-    "actual": 30,
-    "p30": 30
-   },
-   {
-    "t": "09:55",
-    "actual": 30,
-    "p30": 20
-   },
-   {
-    "t": "10:00",
-    "actual": 30,
-    "p30": 20,
-    "p60": 10
-   }
-  ],
-  "Toy Story Mania!": [
-   {
-    "t": "08:40",
-    "actual": 5
-   },
-   {
-    "t": "08:55",
-    "actual": 5
-   },
-   {
-    "t": "09:10",
-    "actual": 15
-   },
-   {
-    "t": "09:25",
-    "actual": 15
-   },
-   {
-    "t": "09:30",
-    "actual": 20,
-    "p30": 5
-   },
-   {
-    "t": "09:35",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:40",
-    "actual": 20,
-    "p30": 15
-   },
-   {
-    "t": "09:45",
-    "actual": 20,
-    "p30": 20
-   },
-   {
-    "t": "09:50",
-    "actual": 20,
-    "p30": 15
-   },
-   {
-    "t": "09:55",
-    "actual": 25,
-    "p30": 15
-   },
-   {
-    "t": "10:00",
-    "actual": 25,
-    "p30": 20,
-    "p60": 5
+    "t": "10:30",
+    "actual": 50,
+    "p30": 45,
+    "p60": 40,
+    "p90": 50
    }
   ],
   "Millennium Falcon: Smugglers Run": [
@@ -896,6 +757,498 @@
     "actual": 20,
     "p30": 15,
     "p60": 15
+   },
+   {
+    "t": "10:05",
+    "actual": 20,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:10",
+    "actual": 45,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:15",
+    "actual": 45,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:20",
+    "actual": 45,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:25",
+    "actual": 45,
+    "p30": 20,
+    "p60": 15
+   },
+   {
+    "t": "10:30",
+    "actual": 45,
+    "p30": 20,
+    "p60": 15,
+    "p90": 15
+   }
+  ],
+  "Star Wars: Rise of the Resistance": [
+   {
+    "t": "08:40",
+    "actual": 25
+   },
+   {
+    "t": "08:55",
+    "actual": 25
+   },
+   {
+    "t": "09:10",
+    "actual": 45
+   },
+   {
+    "t": "09:25",
+    "actual": 45
+   },
+   {
+    "t": "09:30",
+    "actual": 20,
+    "p30": 25
+   },
+   {
+    "t": "09:35",
+    "actual": 20,
+    "p30": 25
+   },
+   {
+    "t": "09:40",
+    "actual": 20,
+    "p30": 45
+   },
+   {
+    "t": "09:45",
+    "actual": 20,
+    "p30": 45
+   },
+   {
+    "t": "09:50",
+    "actual": 20,
+    "p30": 45
+   },
+   {
+    "t": "09:55",
+    "actual": 20,
+    "p30": 45
+   },
+   {
+    "t": "10:00",
+    "actual": 30,
+    "p30": 20,
+    "p60": 25
+   },
+   {
+    "t": "10:05",
+    "actual": 30,
+    "p30": 20,
+    "p60": 25
+   },
+   {
+    "t": "10:10",
+    "actual": 30,
+    "p30": 20,
+    "p60": 45
+   },
+   {
+    "t": "10:15",
+    "actual": 30,
+    "p30": 20,
+    "p60": 45
+   },
+   {
+    "t": "10:20",
+    "actual": 35,
+    "p30": 20,
+    "p60": 45
+   },
+   {
+    "t": "10:25",
+    "actual": 35,
+    "p30": 20,
+    "p60": 45
+   },
+   {
+    "t": "10:30",
+    "actual": 40,
+    "p30": 30,
+    "p60": 20,
+    "p90": 25
+   }
+  ],
+  "Mickey & Minnie's Runaway Railway": [
+   {
+    "t": "08:40",
+    "actual": 35
+   },
+   {
+    "t": "08:55",
+    "actual": 20
+   },
+   {
+    "t": "09:10",
+    "actual": 35
+   },
+   {
+    "t": "09:25",
+    "actual": 35
+   },
+   {
+    "t": "09:30",
+    "actual": 35,
+    "p30": 15
+   },
+   {
+    "t": "09:35",
+    "actual": 30,
+    "p30": 35
+   },
+   {
+    "t": "09:40",
+    "actual": 30,
+    "p30": 35
+   },
+   {
+    "t": "09:45",
+    "actual": 25,
+    "p30": 35
+   },
+   {
+    "t": "09:50",
+    "actual": 25,
+    "p30": 35
+   },
+   {
+    "t": "09:55",
+    "actual": 35,
+    "p30": 35
+   },
+   {
+    "t": "10:00",
+    "actual": 35,
+    "p30": 35,
+    "p60": 15
+   },
+   {
+    "t": "10:05",
+    "actual": 40,
+    "p30": 30,
+    "p60": 35
+   },
+   {
+    "t": "10:10",
+    "actual": 40,
+    "p30": 30,
+    "p60": 35
+   },
+   {
+    "t": "10:15",
+    "actual": 40,
+    "p30": 25,
+    "p60": 35
+   },
+   {
+    "t": "10:20",
+    "actual": 40,
+    "p30": 25,
+    "p60": 35
+   },
+   {
+    "t": "10:25",
+    "actual": 40,
+    "p30": 35,
+    "p60": 35
+   },
+   {
+    "t": "10:30",
+    "actual": 40,
+    "p30": 35,
+    "p60": 35,
+    "p90": 15
+   }
+  ],
+  "Rock \u2019n\u2019 Roller Coaster Starring The Muppets": [
+   {
+    "t": "08:40",
+    "actual": 10
+   },
+   {
+    "t": "08:55",
+    "actual": 10
+   },
+   {
+    "t": "09:10",
+    "actual": 30
+   },
+   {
+    "t": "09:25",
+    "actual": 20
+   },
+   {
+    "t": "09:30",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:35",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:40",
+    "actual": 30,
+    "p30": 30
+   },
+   {
+    "t": "09:45",
+    "actual": 30,
+    "p30": 30
+   },
+   {
+    "t": "09:50",
+    "actual": 30,
+    "p30": 30
+   },
+   {
+    "t": "09:55",
+    "actual": 30,
+    "p30": 20
+   },
+   {
+    "t": "10:00",
+    "actual": 30,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:05",
+    "actual": 30,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:10",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30
+   },
+   {
+    "t": "10:15",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30
+   },
+   {
+    "t": "10:20",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30
+   },
+   {
+    "t": "10:25",
+    "actual": 35,
+    "p30": 30,
+    "p60": 20
+   },
+   {
+    "t": "10:30",
+    "actual": 40,
+    "p30": 30,
+    "p60": 20,
+    "p90": 10
+   }
+  ],
+  "Toy Story Mania!": [
+   {
+    "t": "08:40",
+    "actual": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 5
+   },
+   {
+    "t": "09:10",
+    "actual": 15
+   },
+   {
+    "t": "09:25",
+    "actual": 15
+   },
+   {
+    "t": "09:30",
+    "actual": 20,
+    "p30": 5
+   },
+   {
+    "t": "09:35",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:40",
+    "actual": 20,
+    "p30": 15
+   },
+   {
+    "t": "09:45",
+    "actual": 20,
+    "p30": 20
+   },
+   {
+    "t": "09:50",
+    "actual": 20,
+    "p30": 15
+   },
+   {
+    "t": "09:55",
+    "actual": 25,
+    "p30": 15
+   },
+   {
+    "t": "10:00",
+    "actual": 25,
+    "p30": 20,
+    "p60": 5
+   },
+   {
+    "t": "10:05",
+    "actual": 25,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:10",
+    "actual": 25,
+    "p30": 20,
+    "p60": 15
+   },
+   {
+    "t": "10:15",
+    "actual": 30,
+    "p30": 20,
+    "p60": 20
+   },
+   {
+    "t": "10:20",
+    "actual": 30,
+    "p30": 20,
+    "p60": 15
+   },
+   {
+    "t": "10:25",
+    "actual": 30,
+    "p30": 25,
+    "p60": 15
+   },
+   {
+    "t": "10:30",
+    "actual": 30,
+    "p30": 25,
+    "p60": 20,
+    "p90": 5
+   }
+  ],
+  "Alien Swirling Saucers": [
+   {
+    "t": "08:40",
+    "actual": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 5
+   },
+   {
+    "t": "09:10",
+    "actual": 10
+   },
+   {
+    "t": "09:25",
+    "actual": 20
+   },
+   {
+    "t": "09:30",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:35",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:40",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:45",
+    "actual": 20,
+    "p30": 10
+   },
+   {
+    "t": "09:50",
+    "actual": 15,
+    "p30": 20
+   },
+   {
+    "t": "09:55",
+    "actual": 10,
+    "p30": 20
+   },
+   {
+    "t": "10:00",
+    "actual": 10,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:05",
+    "actual": 15,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:10",
+    "actual": 15,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:15",
+    "actual": 15,
+    "p30": 20,
+    "p60": 10
+   },
+   {
+    "t": "10:20",
+    "actual": 15,
+    "p30": 15,
+    "p60": 20
+   },
+   {
+    "t": "10:25",
+    "actual": 20,
+    "p30": 10,
+    "p60": 20
+   },
+   {
+    "t": "10:30",
+    "actual": 30,
+    "p30": 10,
+    "p60": 20,
+    "p90": 10
    }
   ],
   "The Twilight Zone\u2122 Tower of Terror": [
@@ -950,6 +1303,43 @@
     "actual": 13,
     "p30": 13,
     "p60": 13
+   },
+   {
+    "t": "10:05",
+    "actual": 13,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:10",
+    "actual": 13,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:15",
+    "actual": 13,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:20",
+    "actual": 13,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:25",
+    "actual": 20,
+    "p30": 15,
+    "p60": 15
+   },
+   {
+    "t": "10:30",
+    "actual": 20,
+    "p30": 13,
+    "p60": 13,
+    "p90": 13
    }
   ],
   "Vacation Fun - An Original Animated Short with Mickey & Minnie": [
@@ -997,59 +1387,36 @@
     "t": "10:00",
     "actual": 10,
     "p30": 10
-   }
-  ],
-  "Alien Swirling Saucers": [
-   {
-    "t": "08:40",
-    "actual": 5
    },
    {
-    "t": "08:55",
-    "actual": 5
-   },
-   {
-    "t": "09:10",
-    "actual": 10
-   },
-   {
-    "t": "09:25",
-    "actual": 20
-   },
-   {
-    "t": "09:30",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:35",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:40",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:45",
-    "actual": 20,
-    "p30": 10
-   },
-   {
-    "t": "09:50",
-    "actual": 15,
-    "p30": 20
-   },
-   {
-    "t": "09:55",
+    "t": "10:05",
     "actual": 10,
-    "p30": 20
+    "p30": 10
    },
    {
-    "t": "10:00",
+    "t": "10:10",
     "actual": 10,
-    "p30": 20,
+    "p30": 10
+   },
+   {
+    "t": "10:15",
+    "actual": 10,
+    "p30": 10
+   },
+   {
+    "t": "10:20",
+    "actual": 10,
+    "p30": 10
+   },
+   {
+    "t": "10:25",
+    "actual": 10,
+    "p30": 10
+   },
+   {
+    "t": "10:30",
+    "actual": 10,
+    "p30": 10,
     "p60": 10
    }
   ],
@@ -1105,37 +1472,74 @@
     "actual": 5,
     "p30": 5,
     "p60": 5
+   },
+   {
+    "t": "10:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "10:10",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "10:15",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "10:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "10:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "10:30",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ]
  },
  "today": {
   "date": "2026-11-29",
-  "graded": 307,
-  "exact": 48,
-  "in5": 79,
-  "in10": 93,
-  "in15": 96,
+  "graded": 431,
+  "exact": 40,
+  "in5": 72,
+  "in10": 88,
+  "in15": 93,
   "by_horizon": {
    "30": {
-    "graded": 136,
-    "exact": 46,
-    "in5": 71,
-    "in10": 93,
-    "in15": 95
+    "graded": 196,
+    "exact": 39,
+    "in5": 68,
+    "in10": 90,
+    "in15": 93
    },
    "60": {
-    "graded": 81,
-    "exact": 51,
-    "in5": 86,
-    "in10": 95,
-    "in15": 96
+    "graded": 136,
+    "exact": 38,
+    "in5": 74,
+    "in10": 85,
+    "in15": 90
    },
    "90": {
-    "graded": 63,
-    "exact": 46,
-    "in5": 84,
-    "in10": 92,
-    "in15": 98
+    "graded": 72,
+    "exact": 43,
+    "in5": 76,
+    "in10": 85,
+    "in15": 92
    },
    "120": {
     "graded": 27,
