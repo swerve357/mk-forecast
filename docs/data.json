@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T23:07:48.048905+00:00",
- "last_sample": "2026-11-29T23:05:32+00:00",
- "samples": 282721,
+ "updated": "2026-11-29T23:11:27.291635+00:00",
+ "last_sample": "2026-11-29T23:10:06+00:00",
+ "samples": 282757,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -156,18 +156,18 @@
    }
   }
  },
- "lookback_debug": "log rows 26232; act (5246, 31) idx 2026-10-30 04:00:00+00:00..2026-11-29 23:05:00+00:00; slots 16; lookback rides 0; today graded 10526",
+ "lookback_debug": "log rows 26120; act (5246, 31) idx 2026-10-30 04:00:00+00:00..2026-11-29 23:05:00+00:00; slots 16; lookback rides 0; today graded 10526",
  "parks": {
   "EPCOT": {
-   "updated": "2026-11-29T23:07:49.844530+00:00",
-   "last_sample": "2026-11-29T23:05:32+00:00",
+   "updated": "2026-11-29T23:11:28.907592+00:00",
+   "last_sample": "2026-11-29T23:10:06+00:00",
    "samples": 249833,
    "history_samples": 0,
    "rides": [
     {
      "name": "Guardians of the Galaxy: Cosmic Rewind",
      "now": 90,
-     "trend30": 5,
+     "trend30": 0,
      "why": {
       "lag60": 85,
       "lag120": 125,
@@ -6956,8 +6956,8 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-11-29T23:07:50.010138+00:00",
-   "last_sample": "2026-11-29T23:05:32+00:00",
+   "updated": "2026-11-29T23:11:29.034067+00:00",
+   "last_sample": "2026-11-29T23:10:06+00:00",
    "samples": 97760,
    "history_samples": 0,
    "rides": [
@@ -7054,7 +7054,7 @@
     {
      "name": "Toy Story Mania!",
      "now": 50,
-     "trend30": 15,
+     "trend30": 10,
      "why": {
       "lag60": 70,
       "lag120": 50,
@@ -7139,6 +7139,51 @@
      "d120": -15,
      "d120_lo": -5,
      "d120_hi": 15,
+     "people": null
+    },
+    {
+     "name": "Alien Swirling Saucers",
+     "now": 30,
+     "trend30": -5,
+     "why": {
+      "lag60": 20,
+      "lag120": 30,
+      "lag_yday": 5,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 35,
+      "park_busy": 38,
+      "mins_open": 535,
+      "mins_close": 185
+     },
+     "f30": 30,
+     "score30_mae": 8.8,
+     "score30_in5": 55,
+     "score30_in10": 76,
+     "score30_pairs": 700,
+     "d30": 0,
+     "f60": 30,
+     "score60_mae": 10.4,
+     "score60_in5": 46,
+     "score60_in10": 69,
+     "score60_pairs": 665,
+     "d60": 0,
+     "f90": 30,
+     "score90_mae": 11.2,
+     "score90_in5": 39,
+     "score90_in10": 63,
+     "score90_pairs": 628,
+     "d90": 0,
+     "f120": 30,
+     "f120_lo": 20,
+     "f120_hi": 35,
+     "score120_mae": 9.6,
+     "score120_in5": 49,
+     "score120_in10": 70,
+     "score120_pairs": 595,
+     "d120": 0,
+     "d120_lo": -10,
+     "d120_hi": 5,
      "people": null
     },
     {
@@ -7232,54 +7277,9 @@
      "people": null
     },
     {
-     "name": "Alien Swirling Saucers",
-     "now": 20,
-     "trend30": -15,
-     "why": {
-      "lag60": 20,
-      "lag120": 30,
-      "lag_yday": 5,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 35,
-      "park_busy": 38,
-      "mins_open": 535,
-      "mins_close": 185
-     },
-     "f30": 20,
-     "score30_mae": 8.8,
-     "score30_in5": 55,
-     "score30_in10": 76,
-     "score30_pairs": 700,
-     "d30": 0,
-     "f60": 20,
-     "score60_mae": 10.4,
-     "score60_in5": 46,
-     "score60_in10": 69,
-     "score60_pairs": 665,
-     "d60": 0,
-     "f90": 20,
-     "score90_mae": 11.2,
-     "score90_in5": 39,
-     "score90_in10": 63,
-     "score90_pairs": 628,
-     "d90": 0,
-     "f120": 20,
-     "f120_lo": 10,
-     "f120_hi": 25,
-     "score120_mae": 9.6,
-     "score120_in5": 49,
-     "score120_in10": 70,
-     "score120_pairs": 595,
-     "d120": 0,
-     "d120_lo": -10,
-     "d120_hi": 5,
-     "people": null
-    },
-    {
      "name": "The Twilight Zone\u2122 Tower of Terror",
-     "now": 15,
-     "trend30": -30,
+     "now": 13,
+     "trend30": -32,
      "why": {
       "lag60": 20,
       "lag120": 30,
