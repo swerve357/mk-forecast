@@ -1,18 +1,17 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-11-29T15:02:03.238128+00:00",
+ "updated": "2026-11-29T15:06:57.151607+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-11-28 17:10:00-05:00",
-  "The Hall of Presidents": "2026-11-28 21:10:00-05:00"
+  "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-11-28 17:10:00-05:00"
  },
- "decisions_open": 5,
+ "decisions_open": 4,
  "graded_all": {
-  "n": 1951,
+  "n": 1953,
   "wins": 426,
   "losses": 914,
-  "ties": 611,
+  "ties": 613,
   "mae_base": 4.86,
   "mae_shadow": 6.58
  },
@@ -26,16 +25,27 @@
    "mae_shadow": 7.46
   },
   "D2": {
-   "n": 938,
+   "n": 940,
    "wins": 131,
    "losses": 197,
-   "ties": 610,
-   "mae_base": 4.29,
-   "mae_shadow": 5.64
+   "ties": 612,
+   "mae_base": 4.28,
+   "mae_shadow": 5.63
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 2,
+ "last_decisions": [
+  {
+   "id": "cb-2093",
+   "type": "D2",
+   "event_ride": "The Hall of Presidents",
+   "ride": "The Hall of Presidents",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 15.0,
+   "reason": "reopened after 780 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
