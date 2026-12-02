@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T02:08:36.812871+00:00",
- "last_sample": "2026-12-02T02:06:32+00:00",
+ "updated": "2026-12-02T02:11:03.549474+00:00",
+ "last_sample": "2026-12-02T02:09:15+00:00",
  "samples": 304753,
  "history_samples": 11713,
  "rides": [
   {
    "name": "Jingle Cruise",
-   "now": 30,
-   "trend30": 5,
+   "now": 40,
+   "trend30": 15,
    "why": {
     "lag60": 35,
     "lag120": 35,
@@ -15,22 +15,22 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
    "f30": 25,
-   "f30_lo": 15,
-   "f30_hi": 35,
-   "f60": 20,
+   "f30_lo": 20,
+   "f30_hi": 40,
+   "f60": 25,
    "f60_lo": 10,
-   "f60_hi": 30,
-   "f90": 25,
+   "f60_hi": 40,
+   "f90": 30,
    "f90_lo": 10,
    "f90_hi": 40,
    "f120": 20,
-   "f120_lo": 10,
-   "f120_hi": 30,
+   "f120_lo": 5,
+   "f120_hi": 40,
    "score30_mae": 8.4,
    "score30_in10": 77,
    "score30_in5": 57,
@@ -50,54 +50,6 @@
    "people": null
   },
   {
-   "name": "Seven Dwarfs Mine Train",
-   "now": 30,
-   "trend30": 5,
-   "why": {
-    "lag60": 25,
-    "lag120": 30,
-    "lag_yday": null,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 11,
-    "park_busy": 0,
-    "mins_open": 730,
-    "mins_close": -190
-   },
-   "f30": 25,
-   "f30_lo": 20,
-   "f30_hi": 30,
-   "f60": 20,
-   "f60_lo": 15,
-   "f60_hi": 30,
-   "f90": 25,
-   "f90_lo": 15,
-   "f90_hi": 30,
-   "f120": 20,
-   "f120_lo": 10,
-   "f120_hi": 25,
-   "score30_mae": 5.2,
-   "score30_in10": 93,
-   "score30_in5": 76,
-   "score30_pairs": 833,
-   "score60_mae": 5.2,
-   "score60_in10": 94,
-   "score60_in5": 76,
-   "score60_pairs": 788,
-   "score90_mae": 5.2,
-   "score90_in10": 94,
-   "score90_in5": 75,
-   "score90_pairs": 745,
-   "score120_mae": 5.6,
-   "score120_in10": 91,
-   "score120_in5": 71,
-   "score120_pairs": 702,
-   "people": null,
-   "people_lo": 150,
-   "people_hi": 495,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
    "name": "TRON Lightcycle / Run",
    "now": 25,
    "trend30": -5,
@@ -108,7 +60,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -121,7 +73,7 @@
    "f90": 35,
    "f90_lo": 15,
    "f90_hi": 40,
-   "f120": 25,
+   "f120": 20,
    "f120_lo": 10,
    "f120_hi": 30,
    "score30_mae": 8.8,
@@ -146,6 +98,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Seven Dwarfs Mine Train",
+   "now": 25,
+   "trend30": 0,
+   "why": {
+    "lag60": 25,
+    "lag120": 30,
+    "lag_yday": null,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 11,
+    "park_busy": 3,
+    "mins_open": 730,
+    "mins_close": -190
+   },
+   "f30": 25,
+   "f30_lo": 15,
+   "f30_hi": 30,
+   "f60": 20,
+   "f60_lo": 15,
+   "f60_hi": 25,
+   "f90": 20,
+   "f90_lo": 10,
+   "f90_hi": 25,
+   "f120": 15,
+   "f120_lo": 10,
+   "f120_hi": 25,
+   "score30_mae": 5.2,
+   "score30_in10": 93,
+   "score30_in5": 76,
+   "score30_pairs": 833,
+   "score60_mae": 5.2,
+   "score60_in10": 94,
+   "score60_in5": 76,
+   "score60_pairs": 788,
+   "score90_mae": 5.2,
+   "score90_in10": 94,
+   "score90_in5": 75,
+   "score90_pairs": 745,
+   "score120_mae": 5.6,
+   "score120_in10": 91,
+   "score120_in5": 71,
+   "score120_pairs": 702,
+   "people": null,
+   "people_lo": 125,
+   "people_hi": 412,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Big Thunder Mountain Railroad",
    "now": 25,
    "trend30": 10,
@@ -156,11 +156,11 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
-   "f30": 20,
+   "f30": 15,
    "f30_lo": 10,
    "f30_hi": 30,
    "f60": 10,
@@ -204,7 +204,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -252,7 +252,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -300,7 +300,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -348,7 +348,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -393,7 +393,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -441,7 +441,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -486,7 +486,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -534,7 +534,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -582,7 +582,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -592,7 +592,7 @@
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
-   "f90": 10,
+   "f90": 5,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 10,
@@ -630,7 +630,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -678,7 +678,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -726,7 +726,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -774,7 +774,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -822,13 +822,13 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 5,
+   "f30_hi": 10,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 5,
@@ -870,7 +870,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -918,7 +918,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -966,7 +966,7 @@
     "down60": 0,
     "reopened": false,
     "park_mean": 11,
-    "park_busy": 0,
+    "park_busy": 3,
     "mins_open": 730,
     "mins_close": -190
    },
@@ -1225,122 +1225,8 @@
    },
    {
     "t": "21:10",
-    "actual": 30,
-    "p30": 35,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   }
-  ],
-  "Seven Dwarfs Mine Train": [
-   {
-    "t": "17:10",
     "actual": 40,
-    "p30": 40,
-    "p60": 35,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "17:25",
-    "actual": 40,
-    "p30": 40,
-    "p60": 40,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "17:40",
-    "actual": 40,
-    "p30": 40,
-    "p60": 35,
-    "p90": 40,
-    "p120": 35
-   },
-   {
-    "t": "17:55",
-    "actual": 35,
-    "p30": 40,
-    "p60": 40,
-    "p90": 40,
-    "p120": 35
-   },
-   {
-    "t": "18:40",
-    "actual": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "18:55",
-    "actual": 45,
-    "p60": 35,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "19:10",
-    "actual": 30,
     "p30": 35,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "19:25",
-    "actual": 20,
-    "p30": 35,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "19:40",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p120": 35
-   },
-   {
-    "t": "19:55",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p120": 30
-   },
-   {
-    "t": "20:10",
-    "actual": 25,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30
-   },
-   {
-    "t": "20:25",
-    "actual": 25,
-    "p30": 25,
-    "p60": 25,
-    "p90": 30
-   },
-   {
-    "t": "20:40",
-    "actual": 25,
-    "p30": 25,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "20:55",
-    "actual": 25,
-    "p30": 25,
-    "p60": 25,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "21:10",
-    "actual": 30,
-    "p30": 25,
     "p60": 30,
     "p90": 30,
     "p120": 30
@@ -1457,6 +1343,120 @@
     "p30": 35,
     "p60": 30,
     "p90": 35,
+    "p120": 30
+   }
+  ],
+  "Seven Dwarfs Mine Train": [
+   {
+    "t": "17:10",
+    "actual": 40,
+    "p30": 40,
+    "p60": 35,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "17:25",
+    "actual": 40,
+    "p30": 40,
+    "p60": 40,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "17:40",
+    "actual": 40,
+    "p30": 40,
+    "p60": 35,
+    "p90": 40,
+    "p120": 35
+   },
+   {
+    "t": "17:55",
+    "actual": 35,
+    "p30": 40,
+    "p60": 40,
+    "p90": 40,
+    "p120": 35
+   },
+   {
+    "t": "18:40",
+    "actual": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "18:55",
+    "actual": 45,
+    "p60": 35,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "19:10",
+    "actual": 30,
+    "p30": 35,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "19:25",
+    "actual": 20,
+    "p30": 35,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "19:40",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30,
+    "p120": 35
+   },
+   {
+    "t": "19:55",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p120": 30
+   },
+   {
+    "t": "20:10",
+    "actual": 25,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30
+   },
+   {
+    "t": "20:25",
+    "actual": 25,
+    "p30": 25,
+    "p60": 25,
+    "p90": 30
+   },
+   {
+    "t": "20:40",
+    "actual": 25,
+    "p30": 25,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "20:55",
+    "actual": 25,
+    "p30": 25,
+    "p60": 25,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "21:10",
+    "actual": 25,
+    "p30": 25,
+    "p60": 30,
+    "p90": 30,
     "p120": 30
    }
   ],
