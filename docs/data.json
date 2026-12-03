@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T12:57:11.016683+00:00",
- "last_sample": "2026-12-03T12:55:33+00:00",
- "samples": 319801,
+ "updated": "2026-12-03T13:02:58.143330+00:00",
+ "last_sample": "2026-12-03T13:00:46+00:00",
+ "samples": 319837,
  "history_samples": 11713,
  "rides": [
   {
@@ -11,13 +11,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 30,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 20,
    "f30_lo": 15,
@@ -64,10 +64,10 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
-   "f30": 20,
+   "f30": 30,
    "f30_lo": 15,
    "f30_hi": 30,
    "f60": 25,
@@ -75,7 +75,7 @@
    "f60_hi": 35,
    "f90": 30,
    "f90_lo": 20,
-   "f90_hi": 40,
+   "f90_hi": 35,
    "f120": 35,
    "f120_lo": 15,
    "f120_hi": 45,
@@ -101,6 +101,99 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "TRON Lightcycle / Run",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 15,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 5,
+    "mins_close": 595
+   },
+   "f30": 30,
+   "f30_lo": 10,
+   "f30_hi": 40,
+   "f60": 35,
+   "f60_lo": 10,
+   "f60_hi": 40,
+   "f90": 40,
+   "f90_lo": 15,
+   "f90_hi": 45,
+   "f120": 45,
+   "f120_lo": 15,
+   "f120_hi": 55,
+   "score30_mae": 8.8,
+   "score30_in10": 75,
+   "score30_in5": 51,
+   "score30_pairs": 1056,
+   "score60_mae": 9.7,
+   "score60_in10": 71,
+   "score60_in5": 50,
+   "score60_pairs": 1015,
+   "score90_mae": 10.6,
+   "score90_in10": 67,
+   "score90_in5": 43,
+   "score90_pairs": 975,
+   "score120_mae": 10.7,
+   "score120_in10": 68,
+   "score120_in5": 43,
+   "score120_pairs": 936,
+   "people": null,
+   "people_lo": 75,
+   "people_hi": 252,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Mickey's PhilharMagic",
+   "now": 10,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 10,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 5,
+    "mins_close": 595
+   },
+   "f30": 10,
+   "f30_lo": 10,
+   "f30_hi": 10,
+   "f60": 10,
+   "f60_lo": 10,
+   "f60_hi": 10,
+   "f90": 10,
+   "f90_lo": 10,
+   "f90_hi": 15,
+   "f120": 10,
+   "f120_lo": 10,
+   "f120_hi": 15,
+   "score30_mae": 0.7,
+   "score30_in10": 100,
+   "score30_in5": 100,
+   "score30_pairs": 891,
+   "score60_mae": 1.0,
+   "score60_in10": 100,
+   "score60_in5": 100,
+   "score60_pairs": 851,
+   "score90_mae": 1.3,
+   "score90_in10": 100,
+   "score90_in5": 100,
+   "score90_pairs": 811,
+   "score120_mae": 1.4,
+   "score120_in10": 100,
+   "score120_in5": 100,
+   "score120_pairs": 772,
+   "people": null
+  },
+  {
    "name": "Peter Pan's Flight",
    "now": 10,
    "trend30": 0,
@@ -112,8 +205,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 20,
    "f30_lo": 10,
@@ -126,7 +219,7 @@
    "f90_hi": 35,
    "f120": 30,
    "f120_lo": 10,
-   "f120_hi": 35,
+   "f120_hi": 40,
    "score30_mae": 5.1,
    "score30_in10": 95,
    "score30_in5": 74,
@@ -155,13 +248,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 5,
+    "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -208,8 +301,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +349,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -299,13 +392,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 5,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -352,8 +445,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -400,8 +493,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -443,17 +536,17 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 10,
+    "lag_yday": 5,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 25,
+   "f30_hi": 20,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 20,
@@ -496,8 +589,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -544,8 +637,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -592,8 +685,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -640,8 +733,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 600
+    "mins_open": 5,
+    "mins_close": 595
    },
    "f30": 5,
    "f30_lo": 5,
@@ -811,6 +904,26 @@
     "actual": 30
    }
   ],
+  "TRON Lightcycle / Run": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   }
+  ],
+  "Mickey's PhilharMagic": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   }
+  ],
   "Peter Pan's Flight": [
    {
     "t": "07:40",
@@ -929,12 +1042,12 @@
   ]
  },
  "today": {},
- "lookback_debug": "log rows 19572; act (5857, 31) idx 2026-10-30 04:00:00+00:00..2026-12-03 13:00:00+00:00; slots 2; lookback rides 14; today graded 0",
+ "lookback_debug": "log rows 19636; act (5858, 31) idx 2026-10-30 04:00:00+00:00..2026-12-03 13:05:00+00:00; slots 2; lookback rides 16; today graded 0",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-03T12:34:00.376895+00:00",
-   "last_sample": "2026-12-03T12:30:41+00:00",
-   "samples": 283757,
+   "updated": "2026-12-03T13:04:10.981985+00:00",
+   "last_sample": "2026-12-03T13:00:46+00:00",
+   "samples": 283955,
    "history_samples": 0,
    "rides": [],
    "metrics": {
@@ -1056,9 +1169,9 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-03T12:34:53.974831+00:00",
-   "last_sample": "2026-12-03T12:30:41+00:00",
-   "samples": 111124,
+   "updated": "2026-12-03T13:05:05.862976+00:00",
+   "last_sample": "2026-12-03T13:00:46+00:00",
+   "samples": 111202,
    "history_samples": 0,
    "rides": [],
    "metrics": {
@@ -1178,11 +1291,224 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-03T12:35:39.795518+00:00",
-   "last_sample": "2026-12-03T12:30:41+00:00",
-   "samples": 136768,
+   "updated": "2026-12-03T13:05:53.176780+00:00",
+   "last_sample": "2026-12-03T13:00:46+00:00",
+   "samples": 136864,
    "history_samples": 0,
-   "rides": [],
+   "rides": [
+    {
+     "name": "Avatar Flight of Passage",
+     "now": 30,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 25,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 0,
+      "mins_open": 5,
+      "mins_close": 655
+     },
+     "f30": 30,
+     "score30_mae": 8.9,
+     "score30_in5": 55,
+     "score30_in10": 76,
+     "score30_pairs": 776,
+     "d30": 0,
+     "f60": 25,
+     "f60_lo": 20,
+     "f60_hi": 50,
+     "score60_mae": 12.4,
+     "score60_in5": 36,
+     "score60_in10": 61,
+     "score60_pairs": 736,
+     "d60": -5,
+     "d60_lo": -5,
+     "d60_hi": 25,
+     "f90": 35,
+     "f90_lo": 25,
+     "f90_hi": 55,
+     "score90_mae": 12.1,
+     "score90_in5": 35,
+     "score90_in10": 62,
+     "score90_pairs": 699,
+     "d90": 5,
+     "d90_lo": -10,
+     "d90_hi": 20,
+     "f120": 45,
+     "f120_lo": 30,
+     "f120_hi": 60,
+     "score120_mae": 12.2,
+     "score120_in5": 38,
+     "score120_in10": 62,
+     "score120_pairs": 664,
+     "d120": 15,
+     "d120_lo": -15,
+     "d120_hi": 15,
+     "people": null
+    },
+    {
+     "name": "Zootopia: Better Zoogether!",
+     "now": 10,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 15,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 0,
+      "mins_open": 5,
+      "mins_close": 655
+     },
+     "f30": 10,
+     "score30_mae": 0.3,
+     "score30_in5": 99,
+     "score30_in10": 100,
+     "score30_pairs": 775,
+     "d30": 0,
+     "f60": 10,
+     "f60_lo": 10,
+     "f60_hi": 10,
+     "score60_mae": 0.6,
+     "score60_in5": 99,
+     "score60_in10": 100,
+     "score60_pairs": 735,
+     "d60": 0,
+     "d60_lo": 0,
+     "d60_hi": 0,
+     "f90": 10,
+     "f90_lo": 10,
+     "f90_hi": 10,
+     "score90_mae": 0.8,
+     "score90_in5": 99,
+     "score90_in10": 100,
+     "score90_pairs": 698,
+     "d90": 0,
+     "d90_lo": 0,
+     "d90_hi": 0,
+     "f120": 10,
+     "f120_lo": 10,
+     "f120_hi": 15,
+     "score120_mae": 0.9,
+     "score120_in5": 99,
+     "score120_in10": 100,
+     "score120_pairs": 663,
+     "d120": 0,
+     "d120_lo": 0,
+     "d120_hi": 5,
+     "people": null
+    },
+    {
+     "name": "Na'vi River Journey",
+     "now": 10,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 5,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 0,
+      "mins_open": 5,
+      "mins_close": 655
+     },
+     "f30": 10,
+     "score30_mae": 7.9,
+     "score30_in5": 59,
+     "score30_in10": 80,
+     "score30_pairs": 759,
+     "d30": 0,
+     "f60": 25,
+     "f60_lo": 10,
+     "f60_hi": 30,
+     "score60_mae": 8.9,
+     "score60_in5": 53,
+     "score60_in10": 75,
+     "score60_pairs": 719,
+     "d60": 15,
+     "d60_lo": -15,
+     "d60_hi": 5,
+     "f90": 30,
+     "f90_lo": 15,
+     "f90_hi": 35,
+     "score90_mae": 10.0,
+     "score90_in5": 46,
+     "score90_in10": 69,
+     "score90_pairs": 684,
+     "d90": 20,
+     "d90_lo": -15,
+     "d90_hi": 5,
+     "f120": 35,
+     "f120_lo": 10,
+     "f120_hi": 40,
+     "score120_mae": 9.7,
+     "score120_in5": 50,
+     "score120_in10": 69,
+     "score120_pairs": 655,
+     "d120": 25,
+     "d120_lo": -25,
+     "d120_hi": 5,
+     "people": null
+    },
+    {
+     "name": "Expedition Everest - Legend of the Forbidden Mountain",
+     "now": 5,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 5,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 0,
+      "mins_open": 5,
+      "mins_close": 655
+     },
+     "f30": 5,
+     "score30_mae": 6.0,
+     "score30_in5": 68,
+     "score30_in10": 86,
+     "score30_pairs": 711,
+     "d30": 0,
+     "f60": 5,
+     "f60_lo": 5,
+     "f60_hi": 15,
+     "score60_mae": 6.8,
+     "score60_in5": 60,
+     "score60_in10": 87,
+     "score60_pairs": 665,
+     "d60": 0,
+     "d60_lo": 0,
+     "d60_hi": 10,
+     "f90": 5,
+     "f90_lo": 5,
+     "f90_hi": 20,
+     "score90_mae": 7.5,
+     "score90_in5": 59,
+     "score90_in10": 80,
+     "score90_pairs": 624,
+     "d90": 0,
+     "d90_lo": 0,
+     "d90_hi": 15,
+     "f120": 20,
+     "f120_lo": 5,
+     "f120_hi": 25,
+     "score120_mae": 7.3,
+     "score120_in5": 59,
+     "score120_in10": 82,
+     "score120_pairs": 596,
+     "d120": 15,
+     "d120_lo": -15,
+     "d120_hi": 5,
+     "people": null
+    }
+   ],
    "metrics": {
     "30": {
      "available_pairs": 29127,
@@ -1297,7 +1623,48 @@
     "is_party_night": false
    },
    "demo": false,
-   "lookback": {},
+   "lookback": {
+    "Avatar Flight of Passage": [
+     {
+      "t": "07:40",
+      "actual": 30
+     },
+     {
+      "t": "07:55",
+      "actual": 30
+     }
+    ],
+    "Zootopia: Better Zoogether!": [
+     {
+      "t": "07:40",
+      "actual": 10
+     },
+     {
+      "t": "07:55",
+      "actual": 10
+     }
+    ],
+    "Na'vi River Journey": [
+     {
+      "t": "07:40",
+      "actual": 10
+     },
+     {
+      "t": "07:55",
+      "actual": 10
+     }
+    ],
+    "Expedition Everest - Legend of the Forbidden Mountain": [
+     {
+      "t": "07:40",
+      "actual": 5
+     },
+     {
+      "t": "07:55",
+      "actual": 5
+     }
+    ]
+   },
    "today": {},
    "park_label": "Animal Kingdom"
   }
