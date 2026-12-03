@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T12:47:43.989771+00:00",
- "last_sample": "2026-12-03T12:45:36+00:00",
- "samples": 319729,
+ "updated": "2026-12-03T12:52:27.096586+00:00",
+ "last_sample": "2026-12-03T12:50:35+00:00",
+ "samples": 319765,
  "history_samples": 11713,
  "rides": [
   {
@@ -11,26 +11,26 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 50,
+    "lag_yday": 45,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 30,
    "f30_lo": 25,
    "f30_hi": 40,
-   "f60": 30,
+   "f60": 25,
    "f60_lo": 25,
-   "f60_hi": 40,
+   "f60_hi": 35,
    "f90": 35,
-   "f90_lo": 30,
-   "f90_hi": 45,
+   "f90_lo": 25,
+   "f90_hi": 40,
    "f120": 40,
    "f120_lo": 25,
-   "f120_hi": 50,
+   "f120_hi": 45,
    "score30_mae": 5.0,
    "score30_in10": 94,
    "score30_in5": 76,
@@ -53,21 +53,69 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "The Many Adventures of Winnie the Pooh",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 35,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": -5,
+    "mins_close": 605
+   },
+   "f30": 20,
+   "f30_lo": 10,
+   "f30_hi": 25,
+   "f60": 20,
+   "f60_lo": 10,
+   "f60_hi": 25,
+   "f90": 25,
+   "f90_lo": 10,
+   "f90_hi": 30,
+   "f120": 25,
+   "f120_lo": 10,
+   "f120_hi": 35,
+   "score30_mae": 5.2,
+   "score30_in10": 93,
+   "score30_in5": 74,
+   "score30_pairs": 998,
+   "score60_mae": 5.3,
+   "score60_in10": 92,
+   "score60_in5": 73,
+   "score60_pairs": 943,
+   "score90_mae": 5.4,
+   "score90_in10": 93,
+   "score90_in5": 71,
+   "score90_pairs": 902,
+   "score120_mae": 5.5,
+   "score120_in10": 92,
+   "score120_in5": 75,
+   "score120_pairs": 865,
+   "people": null,
+   "people_lo": 45,
+   "people_hi": 150,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Peter Pan's Flight",
    "now": 15,
    "trend30": 0,
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 55,
+    "lag_yday": 35,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
-   "f30": 25,
+   "f30": 20,
    "f30_lo": 10,
    "f30_hi": 30,
    "f60": 25,
@@ -101,54 +149,6 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
-   "name": "The Many Adventures of Winnie the Pooh",
-   "now": 10,
-   "trend30": 0,
-   "why": {
-    "lag60": null,
-    "lag120": null,
-    "lag_yday": 15,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 8,
-    "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
-   },
-   "f30": 15,
-   "f30_lo": 10,
-   "f30_hi": 25,
-   "f60": 15,
-   "f60_lo": 10,
-   "f60_hi": 25,
-   "f90": 20,
-   "f90_lo": 10,
-   "f90_hi": 30,
-   "f120": 25,
-   "f120_lo": 10,
-   "f120_hi": 35,
-   "score30_mae": 5.2,
-   "score30_in10": 93,
-   "score30_in5": 74,
-   "score30_pairs": 998,
-   "score60_mae": 5.3,
-   "score60_in10": 92,
-   "score60_in5": 73,
-   "score60_pairs": 943,
-   "score90_mae": 5.4,
-   "score90_in10": 93,
-   "score90_in5": 71,
-   "score90_pairs": 902,
-   "score120_mae": 5.5,
-   "score120_in10": 92,
-   "score120_in5": 75,
-   "score120_pairs": 865,
-   "people": null,
-   "people_lo": 30,
-   "people_hi": 100,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
    "name": "Mad Tea Party",
    "now": 5,
    "trend30": 0,
@@ -160,8 +160,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -208,8 +208,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +256,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -304,8 +304,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -352,12 +352,12 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 10,
+   "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
@@ -400,8 +400,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -448,8 +448,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -496,8 +496,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -544,8 +544,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -553,7 +553,7 @@
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 15,
-   "f90": 5,
+   "f90": 10,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 10,
@@ -592,8 +592,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -640,8 +640,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -10,
-    "mins_close": 610
+    "mins_open": -5,
+    "mins_close": 605
    },
    "f30": 5,
    "f30_lo": 5,
@@ -795,23 +795,45 @@
    {
     "t": "07:40",
     "actual": 15
-   }
-  ],
-  "Peter Pan's Flight": [
+   },
    {
-    "t": "07:40",
-    "actual": 15
+    "t": "07:55",
+    "actual": 30
    }
   ],
   "The Many Adventures of Winnie the Pooh": [
    {
     "t": "07:40",
     "actual": 10
+   },
+   {
+    "t": "07:55",
+    "actual": 15
+   }
+  ],
+  "Peter Pan's Flight": [
+   {
+    "t": "07:40",
+    "actual": 15
+   },
+   {
+    "t": "07:55",
+    "actual": 15
    }
   ],
   "Mad Tea Party": [
    {
     "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
+   }
+  ],
+  "Prince Charming Regal Carrousel": [
+   {
+    "t": "07:55",
     "actual": 5
    }
   ],
@@ -819,11 +841,19 @@
    {
     "t": "07:40",
     "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
    }
   ],
   "Buzz Lightyear\u2019s Space Ranger Spin": [
    {
     "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
     "actual": 5
    }
   ],
@@ -831,11 +861,19 @@
    {
     "t": "07:40",
     "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
    }
   ],
   "The Barnstormer": [
    {
     "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
     "actual": 5
    }
   ],
@@ -843,11 +881,19 @@
    {
     "t": "07:40",
     "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
    }
   ],
   "Astro Orbiter": [
    {
     "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
     "actual": 5
    }
   ],
@@ -855,11 +901,19 @@
    {
     "t": "07:40",
     "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
    }
   ],
   "\"it's a small world\"": [
    {
     "t": "07:40",
+    "actual": 5
+   },
+   {
+    "t": "07:55",
     "actual": 5
    }
   ],
@@ -867,11 +921,15 @@
    {
     "t": "07:40",
     "actual": 5
+   },
+   {
+    "t": "07:55",
+    "actual": 5
    }
   ]
  },
  "today": {},
- "lookback_debug": "log rows 19460; act (5855, 31) idx 2026-10-30 04:00:00+00:00..2026-12-03 12:50:00+00:00; slots 1; lookback rides 13; today graded 0",
+ "lookback_debug": "log rows 19516; act (5856, 31) idx 2026-10-30 04:00:00+00:00..2026-12-03 12:55:00+00:00; slots 2; lookback rides 14; today graded 0",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-03T12:34:00.376895+00:00",
