@@ -1,20 +1,18 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-03T15:37:49.934926+00:00",
+ "updated": "2026-12-03T15:42:31.614285+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-02 17:10:00-05:00",
-  "Country Bear Musical Jamboree": "2026-12-03 09:50:00-05:00",
-  "Pirates of the Caribbean": "2026-12-02 23:10:00-05:00",
-  "TRON Lightcycle / Run": "2026-12-03 10:25:00-05:00"
+  "Pirates of the Caribbean": "2026-12-02 23:10:00-05:00"
  },
- "decisions_open": 20,
+ "decisions_open": 21,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 415,
   "losses": 900,
-  "ties": 685,
+  "ties": 686,
   "mae_base": 4.56,
   "mae_shadow": 6.28
  },
@@ -28,66 +26,36 @@
    "mae_shadow": 7.1
   },
   "D2": {
-   "n": 1009,
+   "n": 1010,
    "wins": 123,
    "losses": 202,
-   "ties": 684,
+   "ties": 685,
    "mae_base": 4.05,
    "mae_shadow": 5.47
   }
  },
- "new_decisions_this_run": 19,
- "graded_this_run": 0,
+ "new_decisions_this_run": 2,
+ "graded_this_run": 1,
  "last_decisions": [
   {
-   "id": "cb-2403",
-   "type": "D1",
-   "event_ride": "TRON Lightcycle / Run",
-   "ride": "Tomorrowland Speedway",
-   "horizon": 60,
-   "base": 15.0,
-   "shadow": 20.0,
-   "reason": "TRON Lightcycle / Run (posted 40) down 15 min; same-land displacement +5"
-  },
-  {
-   "id": "cb-2404",
-   "type": "D1",
-   "event_ride": "TRON Lightcycle / Run",
-   "ride": "Tomorrowland Speedway",
-   "horizon": 90,
-   "base": 10.0,
-   "shadow": 15.0,
-   "reason": "TRON Lightcycle / Run (posted 40) down 15 min; same-land displacement +5"
-  },
-  {
-   "id": "cb-2405",
-   "type": "D1",
-   "event_ride": "TRON Lightcycle / Run",
-   "ride": "Tomorrowland Transit Authority PeopleMover",
+   "id": "cb-2408",
+   "type": "D2",
+   "event_ride": "Country Bear Musical Jamboree",
+   "ride": "Country Bear Musical Jamboree",
    "horizon": 30,
-   "base": 5.0,
+   "base": 10.0,
    "shadow": 10.0,
-   "reason": "TRON Lightcycle / Run (posted 40) down 15 min; same-land displacement +5"
+   "reason": "reopened after 55 min down; shadow = first posted wait at reopen"
   },
   {
-   "id": "cb-2406",
-   "type": "D1",
+   "id": "cb-2409",
+   "type": "D2",
    "event_ride": "TRON Lightcycle / Run",
-   "ride": "Tomorrowland Transit Authority PeopleMover",
-   "horizon": 60,
-   "base": 5.0,
-   "shadow": 10.0,
-   "reason": "TRON Lightcycle / Run (posted 40) down 15 min; same-land displacement +5"
-  },
-  {
-   "id": "cb-2407",
-   "type": "D1",
-   "event_ride": "TRON Lightcycle / Run",
-   "ride": "Tomorrowland Transit Authority PeopleMover",
-   "horizon": 90,
-   "base": 5.0,
-   "shadow": 10.0,
-   "reason": "TRON Lightcycle / Run (posted 40) down 15 min; same-land displacement +5"
+   "ride": "TRON Lightcycle / Run",
+   "horizon": 30,
+   "base": 50.0,
+   "shadow": 40.0,
+   "reason": "reopened after 20 min down; shadow = first posted wait at reopen"
   }
  ],
  "debug": ""
