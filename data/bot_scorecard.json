@@ -1,14 +1,13 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-05T15:12:10.880379+00:00",
+ "updated": "2026-12-05T15:17:15.098832+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "\"it's a small world\"": "2026-12-05 09:50:00-05:00",
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-04 17:10:00-05:00",
   "Enchanted Tales with Belle": "2026-12-04 17:40:00-05:00"
  },
- "decisions_open": 0,
+ "decisions_open": 1,
  "graded_all": {
   "n": 2000,
   "wins": 411,
@@ -35,8 +34,19 @@
    "mae_shadow": 5.46
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 1,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-2522",
+   "type": "D2",
+   "event_ride": "\"it's a small world\"",
+   "ride": "\"it's a small world\"",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 30 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
