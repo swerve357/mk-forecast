@@ -1,16 +1,16 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-05T16:42:18.157819+00:00",
+ "updated": "2026-12-05T16:47:28.129850+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-04 17:10:00-05:00",
   "Haunted Mansion": "2026-12-05 11:35:00-05:00"
  },
- "decisions_open": 1,
+ "decisions_open": 3,
  "graded_all": {
-  "n": 2000,
-  "wins": 411,
+  "n": 2001,
+  "wins": 412,
   "losses": 904,
   "ties": 685,
   "mae_base": 4.47,
@@ -26,16 +26,47 @@
    "mae_shadow": 7.02
   },
   "D2": {
-   "n": 1005,
-   "wins": 112,
+   "n": 1006,
+   "wins": 113,
    "losses": 209,
    "ties": 684,
-   "mae_base": 3.9,
-   "mae_shadow": 5.49
+   "mae_base": 3.91,
+   "mae_shadow": 5.48
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 3,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-2524",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2525",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 60,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2526",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 90,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
