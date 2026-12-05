@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T03:02:39.014512+00:00",
- "last_sample": "2026-12-05T03:00:40+00:00",
+ "updated": "2026-12-05T03:05:53.337324+00:00",
+ "last_sample": "2026-12-05T03:04:12+00:00",
  "samples": 336253,
  "history_samples": 11713,
  "rides": [
@@ -19,9 +19,9 @@
     "mins_open": 845,
     "mins_close": -245
    },
-   "f30": 15,
+   "f30": 20,
    "f30_lo": 10,
-   "f30_hi": 35,
+   "f30_hi": 40,
    "f60": 15,
    "f60_lo": 10,
    "f60_hi": 35,
@@ -30,7 +30,7 @@
    "f90_hi": 35,
    "f120": 15,
    "f120_lo": 10,
-   "f120_hi": 35,
+   "f120_hi": 30,
    "score30_mae": 6.6,
    "score30_in10": 85,
    "score30_in5": 63,
@@ -117,7 +117,7 @@
    },
    "f30": 20,
    "f30_lo": 10,
-   "f30_hi": 30,
+   "f30_hi": 25,
    "f60": 15,
    "f60_lo": 10,
    "f60_hi": 25,
@@ -259,7 +259,7 @@
     "mins_open": 845,
     "mins_close": -245
    },
-   "f30": 25,
+   "f30": 30,
    "f30_lo": 5,
    "f30_hi": 40,
    "f60": 20,
@@ -335,54 +335,6 @@
    "people": null,
    "people_lo": 104,
    "people_hi": 338,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Astro Orbiter",
-   "now": 10,
-   "trend30": 5,
-   "why": {
-    "lag60": 5,
-    "lag120": 5,
-    "lag_yday": 5,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 11,
-    "park_busy": 0,
-    "mins_open": 845,
-    "mins_close": -245
-   },
-   "f30": 10,
-   "f30_lo": 5,
-   "f30_hi": 10,
-   "f60": 10,
-   "f60_lo": 5,
-   "f60_hi": 10,
-   "f90": 10,
-   "f90_lo": 5,
-   "f90_hi": 10,
-   "f120": 5,
-   "f120_lo": 5,
-   "f120_hi": 10,
-   "score30_mae": 4.7,
-   "score30_in10": 88,
-   "score30_in5": 75,
-   "score30_pairs": 1150,
-   "score60_mae": 4.8,
-   "score60_in10": 92,
-   "score60_in5": 74,
-   "score60_pairs": 1109,
-   "score90_mae": 5.0,
-   "score90_in10": 91,
-   "score90_in5": 75,
-   "score90_pairs": 1069,
-   "score120_mae": 5.1,
-   "score120_in10": 92,
-   "score120_in5": 75,
-   "score120_pairs": 1027,
-   "people": null,
-   "people_lo": 58,
-   "people_hi": 75,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -693,7 +645,7 @@
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 10,
+   "f120_hi": 15,
    "score30_mae": 7.3,
    "score30_in10": 81,
    "score30_in5": 61,
@@ -857,6 +809,54 @@
    "people": null,
    "people_lo": 8,
    "people_hi": 30,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Astro Orbiter",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": 5,
+    "lag120": 5,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 11,
+    "park_busy": 0,
+    "mins_open": 845,
+    "mins_close": -245
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 5,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 5,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 5,
+   "score30_mae": 4.7,
+   "score30_in10": 88,
+   "score30_in5": 75,
+   "score30_pairs": 1150,
+   "score60_mae": 4.8,
+   "score60_in10": 92,
+   "score60_in5": 74,
+   "score60_pairs": 1109,
+   "score90_mae": 5.0,
+   "score90_in10": 91,
+   "score90_in5": 75,
+   "score90_pairs": 1069,
+   "score120_mae": 5.0,
+   "score120_in10": 92,
+   "score120_in5": 75,
+   "score120_pairs": 1027,
+   "people": null,
+   "people_lo": 29,
+   "people_hi": 38,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -1861,120 +1861,6 @@
     "p60": 13,
     "p90": 13,
     "p120": 15
-   }
-  ],
-  "Astro Orbiter": [
-   {
-    "t": "18:05",
-    "actual": 30,
-    "p30": 25,
-    "p60": 15,
-    "p90": 15,
-    "p120": 15
-   },
-   {
-    "t": "18:50",
-    "actual": 20,
-    "p60": 15,
-    "p90": 15,
-    "p120": 10
-   },
-   {
-    "t": "19:05",
-    "actual": 20,
-    "p60": 10,
-    "p90": 15,
-    "p120": 10
-   },
-   {
-    "t": "19:20",
-    "actual": 5,
-    "p30": 20,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "19:35",
-    "actual": 5,
-    "p30": 20,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "19:50",
-    "actual": 5,
-    "p30": 5,
-    "p60": 10,
-    "p120": 10
-   },
-   {
-    "t": "20:05",
-    "actual": 5,
-    "p30": 5,
-    "p60": 10,
-    "p120": 5
-   },
-   {
-    "t": "20:20",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5
-   },
-   {
-    "t": "20:35",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 10
-   },
-   {
-    "t": "20:50",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "21:05",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "21:20",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "21:35",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "21:50",
-    "actual": 10,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "22:05",
-    "actual": 10,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
    }
   ],
   "Monsters, Inc. Laugh Floor": [
@@ -3094,6 +2980,120 @@
    {
     "t": "21:50",
     "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "22:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   }
+  ],
+  "Astro Orbiter": [
+   {
+    "t": "18:05",
+    "actual": 30,
+    "p30": 25,
+    "p60": 15,
+    "p90": 15,
+    "p120": 15
+   },
+   {
+    "t": "18:50",
+    "actual": 20,
+    "p60": 15,
+    "p90": 15,
+    "p120": 10
+   },
+   {
+    "t": "19:05",
+    "actual": 20,
+    "p60": 10,
+    "p90": 15,
+    "p120": 10
+   },
+   {
+    "t": "19:20",
+    "actual": 5,
+    "p30": 20,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "19:35",
+    "actual": 5,
+    "p30": 20,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "19:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p120": 10
+   },
+   {
+    "t": "20:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p120": 5
+   },
+   {
+    "t": "20:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
+   },
+   {
+    "t": "20:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 10
+   },
+   {
+    "t": "20:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "21:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "21:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "21:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "21:50",
+    "actual": 10,
     "p30": 5,
     "p60": 5,
     "p90": 5,
