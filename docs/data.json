@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T12:42:30.486206+00:00",
- "last_sample": "2026-12-05T12:40:33+00:00",
- "samples": 340429,
+ "updated": "2026-12-05T12:47:38.877076+00:00",
+ "last_sample": "2026-12-05T12:45:35+00:00",
+ "samples": 340465,
  "history_samples": 11713,
  "rides": [
   {
@@ -11,13 +11,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 15,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 30,
    "f30_lo": 20,
@@ -29,7 +29,7 @@
    "f90_lo": 20,
    "f90_hi": 45,
    "f120": 40,
-   "f120_lo": 20,
+   "f120_lo": 25,
    "f120_hi": 50,
    "score30_mae": 4.8,
    "score30_in10": 94,
@@ -64,8 +64,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 20,
    "f30_lo": 5,
@@ -112,8 +112,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 20,
    "f30_lo": 5,
@@ -160,8 +160,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -208,8 +208,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +256,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -304,8 +304,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -352,8 +352,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -400,8 +400,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -448,8 +448,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -485,6 +485,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "\"it's a small world\"",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 10,
+    "reopened": true,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": -10,
+    "mins_close": 910
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 10,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 10,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 15,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 20,
+   "score30_mae": 3.5,
+   "score30_in10": 96,
+   "score30_in5": 85,
+   "score30_pairs": 1144,
+   "score60_mae": 3.8,
+   "score60_in10": 97,
+   "score60_in5": 82,
+   "score60_pairs": 1096,
+   "score90_mae": 3.8,
+   "score90_in10": 95,
+   "score90_in5": 84,
+   "score90_pairs": 1054,
+   "score120_mae": 3.8,
+   "score120_in10": 96,
+   "score120_in5": 81,
+   "score120_pairs": 1012,
+   "people": null,
+   "people_lo": 47,
+   "people_hi": 150,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Tomorrowland Transit Authority PeopleMover",
    "now": 5,
    "trend30": 0,
@@ -496,8 +544,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -700,6 +748,12 @@
     "actual": 5
    }
   ],
+  "\"it's a small world\"": [
+   {
+    "t": "07:40",
+    "closed": 1
+   }
+  ],
   "Tomorrowland Transit Authority PeopleMover": [
    {
     "t": "07:40",
@@ -745,7 +799,7 @@
    }
   }
  },
- "lookback_debug": "log rows 18860; act (6239, 31) idx 2026-10-30 04:00:00+00:00..2026-12-05 12:45:00+00:00; slots 1; lookback rides 10; today graded 174",
+ "lookback_debug": "log rows 18908; act (6240, 31) idx 2026-10-30 04:00:00+00:00..2026-12-05 12:50:00+00:00; slots 1; lookback rides 11; today graded 174",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-05T12:33:32.569051+00:00",
