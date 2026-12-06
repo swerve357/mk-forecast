@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T04:17:41.442040+00:00",
- "last_sample": "2026-12-06T04:15:33+00:00",
- "samples": 347161,
+ "updated": "2026-12-06T04:22:20.712842+00:00",
+ "last_sample": "2026-12-06T04:20:33+00:00",
+ "samples": 347197,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -155,7 +155,7 @@
    }
   }
  },
- "lookback_debug": "log rows 26344; act (6423, 31) idx 2026-10-30 04:00:00+00:00..2026-12-06 04:05:00+00:00; slots 16; lookback rides 0; today graded 17869",
+ "lookback_debug": "log rows 26236; act (6423, 31) idx 2026-10-30 04:00:00+00:00..2026-12-06 04:05:00+00:00; slots 15; lookback rides 0; today graded 17869",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-06T04:08:33.470549+00:00",
@@ -319,15 +319,15 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-06T04:17:43.171407+00:00",
-   "last_sample": "2026-12-06T04:15:33+00:00",
+   "updated": "2026-12-06T04:22:22.277137+00:00",
+   "last_sample": "2026-12-06T04:20:33+00:00",
    "samples": 121043,
    "history_samples": 0,
    "rides": [
     {
      "name": "Slinky Dog Dash",
      "now": 35,
-     "trend30": 15,
+     "trend30": 10,
      "why": {
       "lag60": 35,
       "lag120": 35,
@@ -384,7 +384,7 @@
     {
      "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
      "now": 25,
-     "trend30": -15,
+     "trend30": 5,
      "why": {
       "lag60": 35,
       "lag120": 25,
@@ -498,7 +498,7 @@
     {
      "name": "The Twilight Zone\u2122 Tower of Terror",
      "now": 13,
-     "trend30": -32,
+     "trend30": -7,
      "why": {
       "lag60": 13,
       "lag120": 13,
@@ -611,8 +611,8 @@
     },
     {
      "name": "Mickey & Minnie's Runaway Railway",
-     "now": 10,
-     "trend30": 5,
+     "now": 5,
+     "trend30": -5,
      "why": {
       "lag60": 10,
       "lag120": 10,
@@ -624,9 +624,9 @@
       "mins_open": 880,
       "mins_close": -250
      },
-     "f30": 10,
+     "f30": 5,
      "f30_lo": 5,
-     "f30_hi": 10,
+     "f30_hi": 5,
      "score30_mae": 6.2,
      "score30_in5": 67,
      "score30_in10": 87,
@@ -634,9 +634,9 @@
      "d30": 0,
      "d30_lo": -5,
      "d30_hi": 0,
-     "f60": 10,
+     "f60": 5,
      "f60_lo": 5,
-     "f60_hi": 10,
+     "f60_hi": 5,
      "score60_mae": 6.0,
      "score60_in5": 69,
      "score60_in10": 89,
@@ -644,7 +644,7 @@
      "d60": 0,
      "d60_lo": -5,
      "d60_hi": 0,
-     "f90": 10,
+     "f90": 5,
      "f90_lo": 5,
      "f90_hi": 5,
      "score90_mae": 6.4,
@@ -654,9 +654,9 @@
      "d90": 0,
      "d90_lo": -5,
      "d90_hi": -5,
-     "f120": 10,
+     "f120": 5,
      "f120_lo": 5,
-     "f120_hi": 10,
+     "f120_hi": 5,
      "score120_mae": 6.5,
      "score120_in5": 66,
      "score120_in10": 86,
