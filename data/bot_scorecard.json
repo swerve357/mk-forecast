@@ -1,20 +1,19 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-07T21:32:46.331684+00:00",
+ "updated": "2026-12-07T21:38:10.401383+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "Main Street Vehicles": "2026-12-07 16:10:00-05:00",
-  "Space Mountain": "2026-12-07 14:55:00-05:00"
+  "Main Street Vehicles": "2026-12-07 16:10:00-05:00"
  },
- "decisions_open": 17,
+ "decisions_open": 18,
  "graded_all": {
-  "n": 2012,
-  "wins": 402,
-  "losses": 886,
-  "ties": 724,
-  "mae_base": 4.37,
-  "mae_shadow": 6.15
+  "n": 2000,
+  "wins": 401,
+  "losses": 883,
+  "ties": 716,
+  "mae_base": 4.39,
+  "mae_shadow": 6.16
  },
  "by_type": {
   "D1": {
@@ -26,16 +25,27 @@
    "mae_shadow": 6.9
   },
   "D2": {
-   "n": 1043,
-   "wins": 108,
-   "losses": 212,
-   "ties": 723,
-   "mae_base": 3.83,
-   "mae_shadow": 5.45
+   "n": 1031,
+   "wins": 107,
+   "losses": 209,
+   "ties": 715,
+   "mae_base": 3.85,
+   "mae_shadow": 5.46
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 12,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-2686",
+   "type": "D2",
+   "event_ride": "Space Mountain",
+   "ride": "Space Mountain",
+   "horizon": 30,
+   "base": 55.0,
+   "shadow": 40.0,
+   "reason": "reopened after 105 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
