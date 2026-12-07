@@ -1,20 +1,20 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-07T20:03:10.545589+00:00",
+ "updated": "2026-12-07T20:08:40.738412+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Pirates of the Caribbean": "2026-12-07 13:30:00-05:00",
   "Space Mountain": "2026-12-07 14:55:00-05:00"
  },
- "decisions_open": 4,
+ "decisions_open": 21,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 388,
   "losses": 880,
-  "ties": 732,
+  "ties": 733,
   "mae_base": 4.34,
-  "mae_shadow": 6.14
+  "mae_shadow": 6.13
  },
  "by_type": {
   "D1": {
@@ -26,16 +26,67 @@
    "mae_shadow": 6.94
   },
   "D2": {
-   "n": 1056,
+   "n": 1057,
    "wins": 110,
    "losses": 215,
-   "ties": 731,
+   "ties": 732,
    "mae_base": 3.83,
-   "mae_shadow": 5.42
+   "mae_shadow": 5.41
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 18,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-2646",
+   "type": "D1",
+   "event_ride": "Space Mountain",
+   "ride": "Tomorrowland Speedway",
+   "horizon": 60,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Space Mountain (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2647",
+   "type": "D1",
+   "event_ride": "Space Mountain",
+   "ride": "Tomorrowland Speedway",
+   "horizon": 90,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Space Mountain (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2648",
+   "type": "D1",
+   "event_ride": "Space Mountain",
+   "ride": "Tomorrowland Transit Authority PeopleMover",
+   "horizon": 30,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Space Mountain (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2649",
+   "type": "D1",
+   "event_ride": "Space Mountain",
+   "ride": "Tomorrowland Transit Authority PeopleMover",
+   "horizon": 60,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Space Mountain (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-2650",
+   "type": "D1",
+   "event_ride": "Space Mountain",
+   "ride": "Tomorrowland Transit Authority PeopleMover",
+   "horizon": 90,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Space Mountain (posted 40) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
