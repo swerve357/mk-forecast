@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T04:38:04.834015+00:00",
- "last_sample": "2026-12-08T04:36:03+00:00",
- "samples": 367933,
+ "updated": "2026-12-08T04:42:45.416117+00:00",
+ "last_sample": "2026-12-08T04:40:34+00:00",
+ "samples": 367969,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -155,7 +155,7 @@
    }
   }
  },
- "lookback_debug": "log rows 25124; act (6797, 31) idx 2026-10-30 04:00:00+00:00..2026-12-08 04:00:00+00:00; slots 14; lookback rides 0; today graded 16731",
+ "lookback_debug": "log rows 25024; act (6797, 31) idx 2026-10-30 04:00:00+00:00..2026-12-08 04:00:00+00:00; slots 14; lookback rides 0; today graded 16731",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-08T04:33:52.643953+00:00",
@@ -319,15 +319,15 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-08T04:38:06.712523+00:00",
-   "last_sample": "2026-12-08T04:36:03+00:00",
+   "updated": "2026-12-08T04:42:47.072870+00:00",
+   "last_sample": "2026-12-08T04:40:34+00:00",
    "samples": 128557,
    "history_samples": 0,
    "rides": [
     {
      "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
      "now": 25,
-     "trend30": 5,
+     "trend30": 10,
      "why": {
       "lag60": 40,
       "lag120": 20,
@@ -554,8 +554,8 @@
     },
     {
      "name": "Toy Story Mania!",
-     "now": 10,
-     "trend30": 5,
+     "now": 5,
+     "trend30": -5,
      "why": {
       "lag60": 10,
       "lag120": 20,
@@ -567,9 +567,9 @@
       "mins_open": 875,
       "mins_close": -275
      },
-     "f30": 10,
+     "f30": 5,
      "f30_lo": 5,
-     "f30_hi": 10,
+     "f30_hi": 5,
      "score30_mae": 8.5,
      "score30_in5": 55,
      "score30_in10": 76,
@@ -577,7 +577,7 @@
      "d30": 0,
      "d30_lo": -5,
      "d30_hi": 0,
-     "f60": 10,
+     "f60": 5,
      "f60_lo": 5,
      "f60_hi": 5,
      "score60_mae": 8.8,
