@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T13:17:38.521564+00:00",
- "last_sample": "2026-12-08T13:15:36+00:00",
- "samples": 371677,
+ "updated": "2026-12-08T13:23:03.056970+00:00",
+ "last_sample": "2026-12-08T13:20:40+00:00",
+ "samples": 371713,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -122,9 +122,9 @@
  "lookback_debug": "log rows 18868; act (6797, 31) idx 2026-10-30 04:00:00+00:00..2026-12-08 04:00:00+00:00; slots 0; lookback rides 0; today graded 0",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-08T12:57:54.304488+00:00",
-   "last_sample": "2026-12-08T12:55:30+00:00",
-   "samples": 331343,
+   "updated": "2026-12-08T13:24:19.732483+00:00",
+   "last_sample": "2026-12-08T13:20:40+00:00",
+   "samples": 331508,
    "history_samples": 0,
    "rides": [],
    "metrics": {
@@ -246,9 +246,9 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-08T12:58:28.592077+00:00",
-   "last_sample": "2026-12-08T12:55:30+00:00",
-   "samples": 129870,
+   "updated": "2026-12-08T13:25:16.959884+00:00",
+   "last_sample": "2026-12-08T13:20:40+00:00",
+   "samples": 129935,
    "history_samples": 0,
    "rides": [],
    "metrics": {
@@ -405,66 +405,66 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-08T13:17:40.333635+00:00",
-   "last_sample": "2026-12-08T13:15:36+00:00",
-   "samples": 159840,
+   "updated": "2026-12-08T13:26:06.044327+00:00",
+   "last_sample": "2026-12-08T13:20:40+00:00",
+   "samples": 159920,
    "history_samples": 0,
    "rides": [
     {
      "name": "Avatar Flight of Passage",
-     "now": 30,
-     "trend30": 0,
+     "now": 40,
+     "trend30": 10,
      "why": {
       "lag60": null,
       "lag120": null,
-      "lag_yday": 55,
+      "lag_yday": 95,
       "down60": 0,
       "reopened": false,
       "park_mean": 14,
-      "park_busy": 0,
-      "mins_open": 0,
-      "mins_close": 660
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
      },
      "f30": 50,
-     "f30_lo": 25,
+     "f30_lo": 35,
      "f30_hi": 60,
-     "score30_mae": 9.8,
-     "score30_in5": 54,
-     "score30_in10": 74,
-     "score30_pairs": 908,
-     "d30": 20,
-     "d30_lo": -25,
+     "score30_mae": 9.9,
+     "score30_in5": 53,
+     "score30_in10": 76,
+     "score30_pairs": 909,
+     "d30": 10,
+     "d30_lo": -15,
      "d30_hi": 10,
-     "f60": 45,
-     "f60_lo": 25,
-     "f60_hi": 55,
+     "f60": 40,
+     "f60_lo": 35,
+     "f60_hi": 60,
      "score60_mae": 11.2,
      "score60_in5": 49,
      "score60_in10": 70,
      "score60_pairs": 863,
-     "d60": 15,
-     "d60_lo": -20,
-     "d60_hi": 10,
-     "f90": 50,
-     "f90_lo": 30,
-     "f90_hi": 60,
+     "d60": 0,
+     "d60_lo": -5,
+     "d60_hi": 20,
+     "f90": 65,
+     "f90_lo": 40,
+     "f90_hi": 75,
      "score90_mae": 10.1,
      "score90_in5": 54,
      "score90_in10": 74,
      "score90_pairs": 820,
-     "d90": 20,
-     "d90_lo": -20,
+     "d90": 25,
+     "d90_lo": -25,
      "d90_hi": 10,
      "f120": 65,
-     "f120_lo": 30,
-     "f120_hi": 70,
+     "f120_lo": 40,
+     "f120_hi": 75,
      "score120_mae": 10.5,
      "score120_in5": 47,
      "score120_in10": 70,
      "score120_pairs": 779,
-     "d120": 35,
-     "d120_lo": -35,
-     "d120_hi": 5,
+     "d120": 25,
+     "d120_lo": -25,
+     "d120_hi": 10,
      "people": null
     },
     {
@@ -478,9 +478,9 @@
       "down60": 15,
       "reopened": true,
       "park_mean": 14,
-      "park_busy": 0,
-      "mins_open": 0,
-      "mins_close": 660
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
      },
      "f30": 15,
      "f30_lo": 15,
@@ -488,7 +488,7 @@
      "score30_mae": 0.8,
      "score30_in5": 98,
      "score30_in10": 100,
-     "score30_pairs": 872,
+     "score30_pairs": 868,
      "d30": 0,
      "d30_lo": 0,
      "d30_hi": 0,
@@ -525,6 +525,63 @@
      "people": null
     },
     {
+     "name": "Kilimanjaro Safaris",
+     "now": 15,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 30,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
+     },
+     "f30": 25,
+     "f30_lo": 15,
+     "f30_hi": 40,
+     "score30_mae": 7.5,
+     "score30_in5": 61,
+     "score30_in10": 80,
+     "score30_pairs": 668,
+     "d30": 10,
+     "d30_lo": -10,
+     "d30_hi": 15,
+     "f60": 40,
+     "f60_lo": 15,
+     "f60_hi": 50,
+     "score60_mae": 8.7,
+     "score60_in5": 53,
+     "score60_in10": 75,
+     "score60_pairs": 627,
+     "d60": 25,
+     "d60_lo": -25,
+     "d60_hi": 10,
+     "f90": 50,
+     "f90_lo": 20,
+     "f90_hi": 55,
+     "score90_mae": 8.1,
+     "score90_in5": 57,
+     "score90_in10": 77,
+     "score90_pairs": 584,
+     "d90": 35,
+     "d90_lo": -30,
+     "d90_hi": 5,
+     "f120": 60,
+     "f120_lo": 20,
+     "f120_hi": 65,
+     "score120_mae": 8.2,
+     "score120_in5": 57,
+     "score120_in10": 77,
+     "score120_pairs": 543,
+     "d120": 45,
+     "d120_lo": -40,
+     "d120_hi": 5,
+     "people": null
+    },
+    {
      "name": "Expedition Everest - Legend of the Forbidden Mountain",
      "now": 5,
      "trend30": 0,
@@ -533,22 +590,22 @@
       "lag120": null,
       "lag_yday": 5,
       "down60": 15,
-      "reopened": true,
+      "reopened": false,
       "park_mean": 14,
-      "park_busy": 0,
-      "mins_open": 0,
-      "mins_close": 660
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
      },
      "f30": 5,
      "f30_lo": 5,
-     "f30_hi": 10,
-     "score30_mae": 5.3,
+     "f30_hi": 15,
+     "score30_mae": 5.5,
      "score30_in5": 72,
      "score30_in10": 90,
-     "score30_pairs": 849,
+     "score30_pairs": 847,
      "d30": 0,
      "d30_lo": 0,
-     "d30_hi": 5,
+     "d30_hi": 10,
      "f60": 5,
      "f60_lo": 5,
      "f60_hi": 20,
@@ -559,25 +616,25 @@
      "d60": 0,
      "d60_lo": 0,
      "d60_hi": 15,
-     "f90": 15,
+     "f90": 20,
      "f90_lo": 5,
      "f90_hi": 25,
      "score90_mae": 5.8,
      "score90_in5": 68,
      "score90_in10": 90,
      "score90_pairs": 754,
-     "d90": 10,
-     "d90_lo": -10,
-     "d90_hi": 10,
-     "f120": 20,
+     "d90": 15,
+     "d90_lo": -15,
+     "d90_hi": 5,
+     "f120": 25,
      "f120_lo": 5,
-     "f120_hi": 25,
+     "f120_hi": 30,
      "score120_mae": 6.1,
      "score120_in5": 67,
      "score120_in10": 89,
      "score120_pairs": 708,
-     "d120": 15,
-     "d120_lo": -15,
+     "d120": 20,
+     "d120_lo": -20,
      "d120_hi": 5,
      "people": null
     },
@@ -588,23 +645,23 @@
      "why": {
       "lag60": null,
       "lag120": null,
-      "lag_yday": 10,
+      "lag_yday": 20,
       "down60": 0,
       "reopened": false,
       "park_mean": 14,
-      "park_busy": 0,
-      "mins_open": 0,
-      "mins_close": 660
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
      },
-     "f30": 15,
+     "f30": 20,
      "f30_lo": 5,
-     "f30_hi": 20,
-     "score30_mae": 7.0,
+     "f30_hi": 25,
+     "score30_mae": 7.1,
      "score30_in5": 62,
-     "score30_in10": 85,
-     "score30_pairs": 904,
-     "d30": 10,
-     "d30_lo": -10,
+     "score30_in10": 83,
+     "score30_pairs": 905,
+     "d30": 15,
+     "d30_lo": -15,
      "d30_hi": 5,
      "f60": 25,
      "f60_lo": 5,
@@ -628,40 +685,97 @@
      "d90_hi": 0,
      "f120": 40,
      "f120_lo": 5,
-     "f120_hi": 45,
+     "f120_hi": 50,
      "score120_mae": 7.1,
      "score120_in5": 63,
      "score120_in10": 84,
      "score120_pairs": 775,
      "d120": 35,
      "d120_lo": -35,
+     "d120_hi": 10,
+     "people": null
+    },
+    {
+     "name": "Gorilla Falls Exploration Trail",
+     "now": 5,
+     "trend30": 0,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 5,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 14,
+      "park_busy": 6,
+      "mins_open": 25,
+      "mins_close": 635
+     },
+     "f30": 5,
+     "f30_lo": 5,
+     "f30_hi": 5,
+     "score30_mae": 0.0,
+     "score30_in5": 100,
+     "score30_in10": 100,
+     "score30_pairs": 605,
+     "d30": 0,
+     "d30_lo": 0,
+     "d30_hi": 0,
+     "f60": 5,
+     "f60_lo": 5,
+     "f60_hi": 5,
+     "score60_mae": 0.0,
+     "score60_in5": 100,
+     "score60_in10": 100,
+     "score60_pairs": 563,
+     "d60": 0,
+     "d60_lo": 0,
+     "d60_hi": 0,
+     "f90": 5,
+     "f90_lo": 5,
+     "f90_hi": 5,
+     "score90_mae": 0.0,
+     "score90_in5": 100,
+     "score90_in10": 100,
+     "score90_pairs": 520,
+     "d90": 0,
+     "d90_lo": 0,
+     "d90_hi": 0,
+     "f120": 5,
+     "f120_lo": 5,
+     "f120_hi": 10,
+     "score120_mae": 0.0,
+     "score120_in5": 100,
+     "score120_in10": 100,
+     "score120_pairs": 479,
+     "d120": 0,
+     "d120_lo": 0,
      "d120_hi": 5,
      "people": null
     }
    ],
    "metrics": {
     "30": {
-     "available_pairs": 34203,
-     "train_rows": 27153,
-     "test_rows": 7008,
+     "available_pairs": 34215,
+     "train_rows": 27177,
+     "test_rows": 6981,
      "model": "gradient boosting (delta+round5 + change gate)",
-     "mae": 4.2,
-     "rmse": 8.0,
-     "within10": 90,
-     "within5": 79,
-     "mape_ge20": 21.0,
-     "bias": -0.6,
+     "mae": 4.3,
+     "rmse": 8.2,
+     "within10": 89,
+     "within5": 78,
+     "mape_ge20": 21.1,
+     "bias": -0.9,
      "baseline_mae": 5.0,
-     "baseline_mape_ge20": 24.9,
-     "improvement_pct": 15.5,
+     "baseline_mape_ge20": 24.8,
+     "improvement_pct": 13.3,
      "evaluation": "chronological holdout with horizon embargo",
      "top_features": [
       "wait",
       "ride_code",
       "hour_sin",
-      "roll_mean_30",
-      "lag_yday",
-      "diff_30"
+      "lag_60",
+      "diff_30",
+      "lag_yday"
      ],
      "gate_tau": 0.7
     },
@@ -760,6 +874,14 @@
      {
       "t": "07:50",
       "actual": 30
+     },
+     {
+      "t": "08:05",
+      "actual": 30
+     },
+     {
+      "t": "08:20",
+      "actual": 30
      }
     ],
     "Zootopia: Better Zoogether!": [
@@ -770,6 +892,32 @@
      {
       "t": "07:50",
       "closed": 1
+     },
+     {
+      "t": "08:05",
+      "actual": 15
+     },
+     {
+      "t": "08:20",
+      "actual": 15
+     }
+    ],
+    "Kilimanjaro Safaris": [
+     {
+      "t": "07:35",
+      "closed": 1
+     },
+     {
+      "t": "07:50",
+      "closed": 1
+     },
+     {
+      "t": "08:05",
+      "closed": 1
+     },
+     {
+      "t": "08:20",
+      "actual": 15
      }
     ],
     "Expedition Everest - Legend of the Forbidden Mountain": [
@@ -779,6 +927,14 @@
      },
      {
       "t": "07:50",
+      "actual": 5
+     },
+     {
+      "t": "08:05",
+      "actual": 5
+     },
+     {
+      "t": "08:20",
       "actual": 5
      }
     ],
@@ -790,6 +946,32 @@
      {
       "t": "07:50",
       "actual": 5
+     },
+     {
+      "t": "08:05",
+      "actual": 5
+     },
+     {
+      "t": "08:20",
+      "actual": 5
+     }
+    ],
+    "Gorilla Falls Exploration Trail": [
+     {
+      "t": "07:35",
+      "closed": 1
+     },
+     {
+      "t": "07:50",
+      "closed": 1
+     },
+     {
+      "t": "08:05",
+      "closed": 1
+     },
+     {
+      "t": "08:20",
+      "closed": 1
      }
     ]
    },
