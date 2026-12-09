@@ -1,20 +1,13 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-09T14:03:22.916179+00:00",
+ "updated": "2026-12-09T14:07:10.017684+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-08 17:05:00-05:00",
-  "Country Bear Musical Jamboree": "2026-12-08 18:05:00-05:00",
-  "Enchanted Tales with Belle": "2026-12-08 17:40:00-05:00",
-  "Main Street Vehicles": "2026-12-08 16:10:00-05:00",
-  "Monsters, Inc. Laugh Floor": "2026-12-09 00:10:00-05:00",
-  "The Hall of Presidents": "2026-12-08 18:05:00-05:00",
-  "Walt Disney World Railroad - Fantasyland": "2026-12-08 17:05:00-05:00",
-  "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-08 17:05:00-05:00",
-  "Walt Disney's Enchanted Tiki Room": "2026-12-08 18:05:00-05:00"
+  "Enchanted Tales with Belle": "2026-12-08 17:40:00-05:00"
  },
- "decisions_open": 1,
+ "decisions_open": 4,
  "graded_all": {
   "n": 2000,
   "wins": 396,
@@ -41,8 +34,39 @@
    "mae_shadow": 5.52
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 3,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-2790",
+   "type": "D2",
+   "event_ride": "Country Bear Musical Jamboree",
+   "ride": "Country Bear Musical Jamboree",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 905 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-2791",
+   "type": "D2",
+   "event_ride": "The Hall of Presidents",
+   "ride": "The Hall of Presidents",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 15.0,
+   "reason": "reopened after 905 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-2792",
+   "type": "D2",
+   "event_ride": "Walt Disney's Enchanted Tiki Room",
+   "ride": "Walt Disney's Enchanted Tiki Room",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 905 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
