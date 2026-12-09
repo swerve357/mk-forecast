@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T12:58:07.749042+00:00",
- "last_sample": "2026-12-09T12:55:32+00:00",
- "samples": 381901,
+ "updated": "2026-12-09T13:02:57.628468+00:00",
+ "last_sample": "2026-12-09T13:00:42+00:00",
+ "samples": 381937,
  "history_samples": 11713,
  "rides": [
   {
@@ -16,20 +16,20 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
-   "f30": 35,
+   "f30": 40,
    "f30_lo": 25,
    "f30_hi": 50,
    "f60": 35,
    "f60_lo": 30,
    "f60_hi": 50,
-   "f90": 35,
+   "f90": 40,
    "f90_lo": 35,
    "f90_hi": 50,
    "f120": 45,
-   "f120_lo": 30,
+   "f120_lo": 35,
    "f120_hi": 55,
    "score30_mae": 5.2,
    "score30_in10": 92,
@@ -64,8 +64,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 35,
    "f30_lo": 25,
@@ -112,8 +112,8 @@
     "reopened": true,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 20,
    "f30_lo": 10,
@@ -124,7 +124,7 @@
    "f90": 25,
    "f90_lo": 15,
    "f90_hi": 35,
-   "f120": 30,
+   "f120": 35,
    "f120_lo": 15,
    "f120_hi": 40,
    "score30_mae": 5.5,
@@ -149,6 +149,99 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "TRON Lightcycle / Run",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": null,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 10,
+    "park_busy": 0,
+    "mins_open": 5,
+    "mins_close": 895
+   },
+   "f30": 40,
+   "f30_lo": 15,
+   "f30_hi": 50,
+   "f60": 40,
+   "f60_lo": 15,
+   "f60_hi": 50,
+   "f90": 45,
+   "f90_lo": 15,
+   "f90_hi": 50,
+   "f120": 50,
+   "f120_lo": 15,
+   "f120_hi": 55,
+   "score30_mae": 8.3,
+   "score30_in10": 75,
+   "score30_in5": 55,
+   "score30_pairs": 1251,
+   "score60_mae": 8.9,
+   "score60_in10": 74,
+   "score60_in5": 54,
+   "score60_pairs": 1199,
+   "score90_mae": 9.1,
+   "score90_in10": 74,
+   "score90_in5": 51,
+   "score90_pairs": 1151,
+   "score120_mae": 9.1,
+   "score120_in10": 76,
+   "score120_in5": 51,
+   "score120_pairs": 1105,
+   "people": null,
+   "people_lo": 75,
+   "people_hi": 252,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Mickey's PhilharMagic",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": null,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 10,
+    "park_busy": 0,
+    "mins_open": 5,
+    "mins_close": 895
+   },
+   "f30": 15,
+   "f30_lo": 10,
+   "f30_hi": 20,
+   "f60": 15,
+   "f60_lo": 10,
+   "f60_hi": 20,
+   "f90": 15,
+   "f90_lo": 10,
+   "f90_hi": 20,
+   "f120": 15,
+   "f120_lo": 10,
+   "f120_hi": 20,
+   "score30_mae": 1.4,
+   "score30_in10": 100,
+   "score30_in5": 99,
+   "score30_pairs": 976,
+   "score60_mae": 2.0,
+   "score60_in10": 100,
+   "score60_in5": 97,
+   "score60_pairs": 930,
+   "score90_mae": 2.4,
+   "score90_in10": 100,
+   "score90_in5": 96,
+   "score90_pairs": 883,
+   "score120_mae": 2.4,
+   "score120_in10": 100,
+   "score120_in5": 97,
+   "score120_pairs": 836,
+   "people": null
+  },
+  {
    "name": "Mad Tea Party",
    "now": 5,
    "trend30": 0,
@@ -160,8 +253,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -174,7 +267,7 @@
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 15,
+   "f120_hi": 20,
    "score30_mae": 2.5,
    "score30_in10": 99,
    "score30_in5": 94,
@@ -208,8 +301,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +349,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -304,8 +397,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -352,8 +445,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -400,8 +493,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -412,7 +505,7 @@
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 15,
-   "f120": 10,
+   "f120": 15,
    "f120_lo": 5,
    "f120_hi": 25,
    "score30_mae": 3.0,
@@ -448,8 +541,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -496,8 +589,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -510,7 +603,7 @@
    "f90_hi": 25,
    "f120": 20,
    "f120_lo": 5,
-   "f120_hi": 25,
+   "f120_hi": 30,
    "score30_mae": 4.7,
    "score30_in10": 91,
    "score30_in5": 76,
@@ -544,8 +637,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 10,
    "f30_lo": 5,
@@ -592,8 +685,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -606,7 +699,7 @@
    "f90_hi": 15,
    "f120": 15,
    "f120_lo": 5,
-   "f120_hi": 20,
+   "f120_hi": 25,
    "score30_mae": 3.4,
    "score30_in10": 97,
    "score30_in5": 84,
@@ -640,8 +733,8 @@
     "reopened": false,
     "park_mean": 10,
     "park_busy": 0,
-    "mins_open": 0,
-    "mins_close": 900
+    "mins_open": 5,
+    "mins_close": 895
    },
    "f30": 5,
    "f30_lo": 5,
@@ -654,7 +747,7 @@
    "f90_hi": 10,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 15,
+   "f120_hi": 20,
    "score30_mae": 2.8,
    "score30_in10": 98,
    "score30_in5": 88,
@@ -812,6 +905,26 @@
     "closed": 1
    }
   ],
+  "TRON Lightcycle / Run": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   }
+  ],
+  "Mickey's PhilharMagic": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   }
+  ],
   "Mad Tea Party": [
    {
     "t": "07:55",
@@ -957,7 +1070,7 @@
    }
   }
  },
- "lookback_debug": "log rows 17772; act (6981, 31) idx 2026-10-30 04:00:00+00:00..2026-12-09 13:00:00+00:00; slots 2; lookback rides 14; today graded 173",
+ "lookback_debug": "log rows 17836; act (6982, 31) idx 2026-10-30 04:00:00+00:00..2026-12-09 13:05:00+00:00; slots 2; lookback rides 16; today graded 173",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-09T12:53:20.530133+00:00",
@@ -1204,8 +1317,8 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-09T12:58:09.588817+00:00",
-   "last_sample": "2026-12-09T12:55:32+00:00",
+   "updated": "2026-12-09T13:02:59.283506+00:00",
+   "last_sample": "2026-12-09T13:00:42+00:00",
    "samples": 164432,
    "history_samples": 0,
    "rides": [
