@@ -1,7 +1,7 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-09T13:07:49.082820+00:00",
+ "updated": "2026-12-09T13:12:42.711704+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-08 17:05:00-05:00",
@@ -10,20 +10,19 @@
   "Haunted Mansion": "2026-12-09 00:10:00-05:00",
   "Main Street Vehicles": "2026-12-08 16:10:00-05:00",
   "Monsters, Inc. Laugh Floor": "2026-12-09 00:10:00-05:00",
-  "Pirates of the Caribbean": "2026-12-09 00:10:00-05:00",
   "The Hall of Presidents": "2026-12-08 18:05:00-05:00",
   "Walt Disney World Railroad - Fantasyland": "2026-12-08 17:05:00-05:00",
   "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-08 17:05:00-05:00",
   "Walt Disney's Enchanted Tiki Room": "2026-12-08 18:05:00-05:00"
  },
- "decisions_open": 17,
+ "decisions_open": 7,
  "graded_all": {
-  "n": 2000,
+  "n": 2011,
   "wins": 399,
-  "losses": 898,
-  "ties": 703,
-  "mae_base": 4.46,
-  "mae_shadow": 6.27
+  "losses": 899,
+  "ties": 713,
+  "mae_base": 4.43,
+  "mae_shadow": 6.24
  },
  "by_type": {
   "D1": {
@@ -35,56 +34,26 @@
    "mae_shadow": 6.94
   },
   "D2": {
-   "n": 994,
+   "n": 1005,
    "wins": 93,
-   "losses": 199,
-   "ties": 702,
-   "mae_base": 3.9,
-   "mae_shadow": 5.59
+   "losses": 200,
+   "ties": 712,
+   "mae_base": 3.86,
+   "mae_shadow": 5.54
   }
  },
- "new_decisions_this_run": 4,
- "graded_this_run": 0,
+ "new_decisions_this_run": 1,
+ "graded_this_run": 11,
  "last_decisions": [
   {
-   "id": "cb-2784",
+   "id": "cb-2788",
    "type": "D2",
-   "event_ride": "Big Thunder Mountain Railroad",
-   "ride": "Big Thunder Mountain Railroad",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "Pirates of the Caribbean",
    "horizon": 30,
    "base": 5.0,
    "shadow": 5.0,
-   "reason": "reopened after 480 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-2785",
-   "type": "D2",
-   "event_ride": "Jingle Cruise",
-   "ride": "Jingle Cruise",
-   "horizon": 30,
-   "base": 5.0,
-   "shadow": 5.0,
-   "reason": "reopened after 480 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-2786",
-   "type": "D2",
-   "event_ride": "Swiss Family Treehouse",
-   "ride": "Swiss Family Treehouse",
-   "horizon": 30,
-   "base": 5.0,
-   "shadow": 5.0,
-   "reason": "reopened after 480 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-2787",
-   "type": "D2",
-   "event_ride": "The Magic Carpets of Aladdin",
-   "ride": "The Magic Carpets of Aladdin",
-   "horizon": 30,
-   "base": 5.0,
-   "shadow": 5.0,
-   "reason": "reopened after 480 min down; shadow = first posted wait at reopen"
+   "reason": "reopened after 485 min down; shadow = first posted wait at reopen"
   }
  ],
  "debug": ""
