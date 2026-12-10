@@ -1,46 +1,65 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-10T14:26:44.582578+00:00",
+ "updated": "2026-12-10T14:32:35.293763+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-09 17:10:00-05:00",
-  "Big Thunder Mountain Railroad": "2026-12-10 09:15:00-05:00",
   "Enchanted Tales with Belle": "2026-12-09 19:35:00-05:00",
   "TRON Lightcycle / Run": "2026-12-09 23:10:00-05:00",
   "The Hall of Presidents": "2026-12-09 21:10:00-05:00",
-  "Tomorrowland Transit Authority PeopleMover": "2026-12-09 23:10:00-05:00",
-  "Walt Disney's Enchanted Tiki Room": "2026-12-10 09:15:00-05:00"
+  "Tomorrowland Transit Authority PeopleMover": "2026-12-09 23:10:00-05:00"
  },
- "decisions_open": 8,
+ "decisions_open": 9,
  "graded_all": {
-  "n": 2002,
-  "wins": 386,
+  "n": 2001,
+  "wins": 385,
   "losses": 878,
   "ties": 738,
   "mae_base": 4.36,
-  "mae_shadow": 6.14
+  "mae_shadow": 6.15
  },
  "by_type": {
   "D1": {
-   "n": 973,
-   "wins": 293,
-   "losses": 679,
+   "n": 971,
+   "wins": 292,
+   "losses": 678,
    "ties": 1,
    "mae_base": 4.98,
    "mae_shadow": 6.95
   },
   "D2": {
-   "n": 1029,
+   "n": 1030,
    "wins": 93,
-   "losses": 199,
+   "losses": 200,
    "ties": 737,
    "mae_base": 3.78,
-   "mae_shadow": 5.38
+   "mae_shadow": 5.39
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 2,
- "last_decisions": [],
+ "new_decisions_this_run": 2,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-2859",
+   "type": "D2",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Big Thunder Mountain Railroad",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 5.0,
+   "reason": "reopened after 20 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-2860",
+   "type": "D2",
+   "event_ride": "Walt Disney's Enchanted Tiki Room",
+   "ride": "Walt Disney's Enchanted Tiki Room",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 20 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
