@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T14:17:18.087672+00:00",
- "last_sample": "2026-12-11T14:15:38+00:00",
- "samples": 403213,
+ "updated": "2026-12-11T14:21:58.450268+00:00",
+ "last_sample": "2026-12-11T14:20:35+00:00",
+ "samples": 403249,
  "history_samples": 11713,
  "rides": [
   {
@@ -11,16 +11,16 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 25,
-    "down60": 40,
+    "lag_yday": 20,
+    "down60": 35,
     "reopened": true,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 40,
-   "f30_lo": 30,
+   "f30_lo": 35,
    "f30_hi": 60,
    "f60": 40,
    "f60_lo": 35,
@@ -31,18 +31,18 @@
    "f120": 45,
    "f120_lo": 40,
    "f120_hi": 60,
-   "score30_mae": 4.4,
-   "score30_in10": 97,
+   "score30_mae": 4.5,
+   "score30_in10": 96,
    "score30_in5": 82,
-   "score30_pairs": 1319,
-   "score60_mae": 4.5,
+   "score30_pairs": 1318,
+   "score60_mae": 4.6,
    "score60_in10": 96,
    "score60_in5": 81,
    "score60_pairs": 1268,
-   "score90_mae": 4.6,
+   "score90_mae": 4.4,
    "score90_in10": 96,
-   "score90_in5": 79,
-   "score90_pairs": 1219,
+   "score90_in5": 81,
+   "score90_pairs": 1218,
    "score120_mae": 4.8,
    "score120_in10": 95,
    "score120_in5": 79,
@@ -57,40 +57,40 @@
    "now": 35,
    "trend30": 0,
    "why": {
-    "lag60": 30,
+    "lag60": 35,
     "lag120": null,
     "lag_yday": null,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
-   "f30": 40,
+   "f30": 45,
    "f30_lo": 30,
    "f30_hi": 50,
    "f60": 45,
-   "f60_lo": 30,
-   "f60_hi": 50,
-   "f90": 45,
+   "f60_lo": 35,
+   "f60_hi": 55,
+   "f90": 50,
    "f90_lo": 30,
-   "f90_hi": 55,
+   "f90_hi": 60,
    "f120": 50,
    "f120_lo": 30,
    "f120_hi": 60,
-   "score30_mae": 8.2,
-   "score30_in10": 78,
-   "score30_in5": 55,
-   "score30_pairs": 1267,
-   "score60_mae": 8.4,
-   "score60_in10": 76,
-   "score60_in5": 55,
-   "score60_pairs": 1211,
-   "score90_mae": 8.6,
+   "score30_mae": 8.1,
+   "score30_in10": 77,
+   "score30_in5": 57,
+   "score30_pairs": 1268,
+   "score60_mae": 8.6,
+   "score60_in10": 75,
+   "score60_in5": 54,
+   "score60_pairs": 1212,
+   "score90_mae": 8.7,
    "score90_in10": 76,
-   "score90_in5": 50,
-   "score90_pairs": 1158,
+   "score90_in5": 52,
+   "score90_pairs": 1157,
    "score120_mae": 9.7,
    "score120_in10": 71,
    "score120_in5": 48,
@@ -101,104 +101,56 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
-   "name": "Peter Pan's Flight",
-   "now": 25,
-   "trend30": 0,
+   "name": "The Many Adventures of Winnie the Pooh",
+   "now": 30,
+   "trend30": 10,
    "why": {
-    "lag60": 20,
+    "lag60": 10,
     "lag120": null,
-    "lag_yday": 30,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
-   },
-   "f30": 30,
-   "f30_lo": 20,
-   "f30_hi": 40,
-   "f60": 30,
-   "f60_lo": 20,
-   "f60_hi": 40,
-   "f90": 35,
-   "f90_lo": 25,
-   "f90_hi": 45,
-   "f120": 40,
-   "f120_lo": 25,
-   "f120_hi": 45,
-   "score30_mae": 5.2,
-   "score30_in10": 92,
-   "score30_in5": 75,
-   "score30_pairs": 1381,
-   "score60_mae": 5.2,
-   "score60_in10": 92,
-   "score60_in5": 75,
-   "score60_pairs": 1330,
-   "score90_mae": 5.4,
-   "score90_in10": 92,
-   "score90_in5": 73,
-   "score90_pairs": 1280,
-   "score120_mae": 5.9,
-   "score120_in10": 89,
-   "score120_in5": 70,
-   "score120_pairs": 1230,
-   "people": null,
-   "people_lo": 67,
-   "people_hi": 225,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Buzz Lightyear\u2019s Space Ranger Spin",
-   "now": 20,
-   "trend30": -10,
-   "why": {
-    "lag60": 5,
-    "lag120": null,
-    "lag_yday": 5,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 25,
-   "f30_lo": 15,
-   "f30_hi": 40,
+   "f30_lo": 20,
+   "f30_hi": 35,
    "f60": 30,
-   "f60_lo": 20,
-   "f60_hi": 45,
-   "f90": 40,
-   "f90_lo": 20,
-   "f90_hi": 45,
-   "f120": 35,
-   "f120_lo": 20,
-   "f120_hi": 50,
-   "score30_mae": 6.9,
-   "score30_in10": 85,
-   "score30_in5": 63,
-   "score30_pairs": 1376,
-   "score60_mae": 7.2,
-   "score60_in10": 83,
-   "score60_in5": 61,
-   "score60_pairs": 1325,
-   "score90_mae": 7.3,
-   "score90_in10": 82,
-   "score90_in5": 62,
-   "score90_pairs": 1275,
-   "score120_mae": 7.5,
-   "score120_in10": 82,
-   "score120_in5": 59,
-   "score120_pairs": 1228,
+   "f60_lo": 25,
+   "f60_hi": 35,
+   "f90": 30,
+   "f90_lo": 25,
+   "f90_hi": 40,
+   "f120": 30,
+   "f120_lo": 25,
+   "f120_hi": 40,
+   "score30_mae": 5.6,
+   "score30_in10": 92,
+   "score30_in5": 72,
+   "score30_pairs": 1299,
+   "score60_mae": 6.0,
+   "score60_in10": 89,
+   "score60_in5": 69,
+   "score60_pairs": 1252,
+   "score90_mae": 5.7,
+   "score90_in10": 90,
+   "score90_in5": 72,
+   "score90_pairs": 1201,
+   "score120_mae": 5.8,
+   "score120_in10": 89,
+   "score120_in5": 72,
+   "score120_pairs": 1158,
    "people": null,
-   "people_lo": 133,
-   "people_hi": 440,
+   "people_lo": 90,
+   "people_hi": 300,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
    "name": "Jingle Cruise",
-   "now": 20,
+   "now": 25,
    "trend30": 0,
    "why": {
     "lag60": 10,
@@ -206,40 +158,88 @@
     "lag_yday": 15,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
-   "f30": 35,
-   "f30_lo": 15,
-   "f30_hi": 40,
+   "f30": 40,
+   "f30_lo": 20,
+   "f30_hi": 45,
    "f60": 40,
-   "f60_lo": 20,
-   "f60_hi": 45,
-   "f90": 40,
+   "f60_lo": 25,
+   "f60_hi": 50,
+   "f90": 45,
    "f90_lo": 20,
-   "f90_hi": 50,
-   "f120": 35,
-   "f120_lo": 20,
+   "f90_hi": 55,
+   "f120": 40,
+   "f120_lo": 25,
    "f120_hi": 55,
-   "score30_mae": 8.3,
-   "score30_in10": 79,
-   "score30_in5": 54,
+   "score30_mae": 8.0,
+   "score30_in10": 80,
+   "score30_in5": 55,
    "score30_pairs": 1299,
-   "score60_mae": 8.2,
-   "score60_in10": 79,
+   "score60_mae": 8.1,
+   "score60_in10": 80,
    "score60_in5": 57,
-   "score60_pairs": 1248,
-   "score90_mae": 8.0,
+   "score60_pairs": 1249,
+   "score90_mae": 8.2,
    "score90_in10": 79,
-   "score90_in5": 55,
-   "score90_pairs": 1200,
+   "score90_in5": 56,
+   "score90_pairs": 1199,
    "score120_mae": 7.4,
    "score120_in10": 82,
    "score120_in5": 61,
    "score120_pairs": 1155,
    "people": null
+  },
+  {
+   "name": "Peter Pan's Flight",
+   "now": 20,
+   "trend30": 0,
+   "why": {
+    "lag60": 20,
+    "lag120": null,
+    "lag_yday": 25,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 14,
+    "park_busy": 3,
+    "mins_open": 85,
+    "mins_close": 515
+   },
+   "f30": 25,
+   "f30_lo": 20,
+   "f30_hi": 35,
+   "f60": 30,
+   "f60_lo": 20,
+   "f60_hi": 40,
+   "f90": 35,
+   "f90_lo": 20,
+   "f90_hi": 40,
+   "f120": 35,
+   "f120_lo": 20,
+   "f120_hi": 45,
+   "score30_mae": 5.2,
+   "score30_in10": 92,
+   "score30_in5": 75,
+   "score30_pairs": 1381,
+   "score60_mae": 5.2,
+   "score60_in10": 92,
+   "score60_in5": 76,
+   "score60_pairs": 1331,
+   "score90_mae": 5.4,
+   "score90_in10": 91,
+   "score90_in5": 75,
+   "score90_pairs": 1280,
+   "score120_mae": 5.9,
+   "score120_in10": 89,
+   "score120_in5": 70,
+   "score120_pairs": 1230,
+   "people": null,
+   "people_lo": 53,
+   "people_hi": 180,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
    "name": "Walt Disney World Railroad - Main Street, U.S.A.",
@@ -251,10 +251,10 @@
     "lag_yday": 20,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 20,
    "f30_lo": 20,
@@ -271,7 +271,7 @@
    "score30_mae": 0.1,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 691,
+   "score30_pairs": 690,
    "score60_mae": 0.1,
    "score60_in10": 100,
    "score60_in5": 100,
@@ -279,7 +279,7 @@
    "score90_mae": 0.2,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 606,
+   "score90_pairs": 605,
    "score120_mae": 0.2,
    "score120_in10": 100,
    "score120_in5": 100,
@@ -296,10 +296,10 @@
     "lag_yday": 20,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 20,
    "f30_lo": 20,
@@ -316,7 +316,7 @@
    "score30_mae": 0.2,
    "score30_in10": 99,
    "score30_in5": 98,
-   "score30_pairs": 691,
+   "score30_pairs": 690,
    "score60_mae": 0.3,
    "score60_in10": 99,
    "score60_in5": 98,
@@ -324,7 +324,7 @@
    "score90_mae": 0.3,
    "score90_in10": 99,
    "score90_in5": 99,
-   "score90_pairs": 606,
+   "score90_pairs": 605,
    "score120_mae": 0.3,
    "score120_in10": 99,
    "score120_in5": 99,
@@ -332,51 +332,51 @@
    "people": null
   },
   {
-   "name": "The Many Adventures of Winnie the Pooh",
+   "name": "Buzz Lightyear\u2019s Space Ranger Spin",
    "now": 15,
-   "trend30": -5,
+   "trend30": -15,
    "why": {
-    "lag60": 10,
+    "lag60": 5,
     "lag120": null,
-    "lag_yday": 20,
+    "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
-   "f30": 20,
-   "f30_lo": 10,
-   "f30_hi": 25,
+   "f30": 25,
+   "f30_lo": 15,
+   "f30_hi": 40,
    "f60": 25,
-   "f60_lo": 10,
-   "f60_hi": 30,
-   "f90": 25,
-   "f90_lo": 10,
-   "f90_hi": 35,
-   "f120": 30,
+   "f60_lo": 15,
+   "f60_hi": 40,
+   "f90": 35,
+   "f90_lo": 15,
+   "f90_hi": 45,
+   "f120": 35,
    "f120_lo": 15,
-   "f120_hi": 30,
-   "score30_mae": 5.6,
-   "score30_in10": 91,
-   "score30_in5": 74,
-   "score30_pairs": 1299,
-   "score60_mae": 6.1,
-   "score60_in10": 89,
-   "score60_in5": 68,
-   "score60_pairs": 1251,
-   "score90_mae": 5.7,
-   "score90_in10": 91,
-   "score90_in5": 73,
-   "score90_pairs": 1201,
-   "score120_mae": 5.8,
-   "score120_in10": 89,
-   "score120_in5": 72,
-   "score120_pairs": 1158,
+   "f120_hi": 45,
+   "score30_mae": 7.0,
+   "score30_in10": 85,
+   "score30_in5": 63,
+   "score30_pairs": 1376,
+   "score60_mae": 7.3,
+   "score60_in10": 83,
+   "score60_in5": 61,
+   "score60_pairs": 1326,
+   "score90_mae": 7.4,
+   "score90_in10": 82,
+   "score90_in5": 62,
+   "score90_pairs": 1275,
+   "score120_mae": 7.5,
+   "score120_in10": 82,
+   "score120_in5": 59,
+   "score120_pairs": 1228,
    "people": null,
-   "people_lo": 45,
-   "people_hi": 150,
+   "people_lo": 100,
+   "people_hi": 330,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -389,10 +389,10 @@
     "lag_yday": 15,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 15,
    "f30_lo": 10,
@@ -413,11 +413,11 @@
    "score60_mae": 2.1,
    "score60_in10": 99,
    "score60_in5": 95,
-   "score60_pairs": 986,
+   "score60_pairs": 987,
    "score90_mae": 2.4,
    "score90_in10": 99,
    "score90_in5": 95,
-   "score90_pairs": 938,
+   "score90_pairs": 937,
    "score120_mae": 2.5,
    "score120_in10": 99,
    "score120_in5": 94,
@@ -434,10 +434,10 @@
     "lag_yday": 13,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 13,
    "f30_lo": 15,
@@ -451,18 +451,18 @@
    "f120": 25,
    "f120_lo": 15,
    "f120_hi": 30,
-   "score30_mae": 3.3,
-   "score30_in10": 97,
+   "score30_mae": 3.2,
+   "score30_in10": 98,
    "score30_in5": 87,
    "score30_pairs": 1271,
-   "score60_mae": 3.9,
+   "score60_mae": 3.8,
    "score60_in10": 96,
    "score60_in5": 83,
-   "score60_pairs": 1215,
+   "score60_pairs": 1216,
    "score90_mae": 3.8,
    "score90_in10": 97,
    "score90_in5": 85,
-   "score90_pairs": 1164,
+   "score90_pairs": 1163,
    "score120_mae": 4.0,
    "score120_in10": 96,
    "score120_in5": 83,
@@ -470,6 +470,54 @@
    "people": null,
    "people_lo": 104,
    "people_hi": 338,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Pirates of the Caribbean",
+   "now": 10,
+   "trend30": 5,
+   "why": {
+    "lag60": 5,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 14,
+    "park_busy": 3,
+    "mins_open": 85,
+    "mins_close": 515
+   },
+   "f30": 10,
+   "f30_lo": 5,
+   "f30_hi": 20,
+   "f60": 15,
+   "f60_lo": 5,
+   "f60_hi": 25,
+   "f90": 20,
+   "f90_lo": 10,
+   "f90_hi": 30,
+   "f120": 25,
+   "f120_lo": 10,
+   "f120_hi": 30,
+   "score30_mae": 3.5,
+   "score30_in10": 97,
+   "score30_in5": 84,
+   "score30_pairs": 1096,
+   "score60_mae": 4.2,
+   "score60_in10": 93,
+   "score60_in5": 80,
+   "score60_pairs": 1020,
+   "score90_mae": 4.4,
+   "score90_in10": 95,
+   "score90_in5": 79,
+   "score90_pairs": 950,
+   "score120_mae": 4.6,
+   "score120_in10": 93,
+   "score120_in5": 77,
+   "score120_pairs": 900,
+   "people": null,
+   "people_lo": 93,
+   "people_hi": 320,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -482,10 +530,10 @@
     "lag_yday": null,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 10,
    "f30_lo": 10,
@@ -527,34 +575,34 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 15,
    "f30_lo": 5,
    "f30_hi": 25,
    "f60": 15,
-   "f60_lo": 5,
-   "f60_hi": 25,
+   "f60_lo": 10,
+   "f60_hi": 30,
    "f90": 20,
    "f90_lo": 10,
    "f90_hi": 30,
    "f120": 20,
    "f120_lo": 10,
    "f120_hi": 35,
-   "score30_mae": 6.4,
+   "score30_mae": 6.5,
    "score30_in10": 89,
-   "score30_in5": 66,
+   "score30_in5": 65,
    "score30_pairs": 1217,
    "score60_mae": 6.4,
-   "score60_in10": 88,
-   "score60_in5": 66,
-   "score60_pairs": 1152,
-   "score90_mae": 6.8,
-   "score90_in10": 84,
-   "score90_in5": 61,
+   "score60_in10": 86,
+   "score60_in5": 67,
+   "score60_pairs": 1153,
+   "score90_mae": 6.7,
+   "score90_in10": 85,
+   "score90_in5": 63,
    "score90_pairs": 1097,
    "score120_mae": 7.4,
    "score120_in10": 82,
@@ -575,10 +623,10 @@
     "lag_yday": null,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 10,
    "f30_lo": 10,
@@ -595,7 +643,7 @@
    "score30_mae": 0.1,
    "score30_in10": 100,
    "score30_in5": 99,
-   "score30_pairs": 1161,
+   "score30_pairs": 1160,
    "score60_mae": 0.1,
    "score60_in10": 100,
    "score60_in5": 99,
@@ -603,7 +651,7 @@
    "score90_mae": 0.1,
    "score90_in10": 100,
    "score90_in5": 99,
-   "score90_pairs": 1037,
+   "score90_pairs": 1036,
    "score120_mae": 0.1,
    "score120_in10": 100,
    "score120_in5": 99,
@@ -615,15 +663,15 @@
    "now": 5,
    "trend30": 0,
    "why": {
-    "lag60": 5,
+    "lag60": 0,
     "lag120": null,
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -631,7 +679,7 @@
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
-   "f90": 10,
+   "f90": 5,
    "f90_lo": 5,
    "f90_hi": 10,
    "f120": 10,
@@ -641,13 +689,13 @@
    "score30_in10": 99,
    "score30_in5": 94,
    "score30_pairs": 1382,
-   "score60_mae": 3.0,
+   "score60_mae": 2.9,
    "score60_in10": 99,
    "score60_in5": 91,
-   "score60_pairs": 1331,
-   "score90_mae": 2.7,
+   "score60_pairs": 1332,
+   "score90_mae": 2.8,
    "score90_in10": 99,
-   "score90_in5": 93,
+   "score90_in5": 92,
    "score90_pairs": 1281,
    "score120_mae": 3.2,
    "score120_in10": 100,
@@ -668,10 +716,10 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -691,11 +739,11 @@
    "score30_pairs": 1251,
    "score60_mae": 2.1,
    "score60_in10": 97,
-   "score60_in5": 92,
-   "score60_pairs": 1191,
-   "score90_mae": 2.8,
+   "score60_in5": 93,
+   "score60_pairs": 1192,
+   "score90_mae": 2.6,
    "score90_in10": 97,
-   "score90_in5": 91,
+   "score90_in5": 92,
    "score90_pairs": 1141,
    "score120_mae": 3.1,
    "score120_in10": 97,
@@ -716,10 +764,10 @@
     "lag_yday": null,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -740,64 +788,16 @@
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 1135,
+   "score60_pairs": 1136,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 1094,
+   "score90_pairs": 1093,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
    "score120_pairs": 1053,
    "people": null
-  },
-  {
-   "name": "Pirates of the Caribbean",
-   "now": 5,
-   "trend30": 0,
-   "why": {
-    "lag60": 5,
-    "lag120": null,
-    "lag_yday": 5,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
-   },
-   "f30": 5,
-   "f30_lo": 5,
-   "f30_hi": 10,
-   "f60": 10,
-   "f60_lo": 5,
-   "f60_hi": 20,
-   "f90": 15,
-   "f90_lo": 5,
-   "f90_hi": 25,
-   "f120": 20,
-   "f120_lo": 5,
-   "f120_hi": 25,
-   "score30_mae": 3.5,
-   "score30_in10": 97,
-   "score30_in5": 84,
-   "score30_pairs": 1095,
-   "score60_mae": 4.0,
-   "score60_in10": 94,
-   "score60_in5": 81,
-   "score60_pairs": 1019,
-   "score90_mae": 4.4,
-   "score90_in10": 95,
-   "score90_in5": 78,
-   "score90_pairs": 950,
-   "score120_mae": 4.6,
-   "score120_in10": 93,
-   "score120_in5": 77,
-   "score120_pairs": 900,
-   "people": null,
-   "people_lo": 47,
-   "people_hi": 160,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
    "name": "Under the Sea - Journey of The Little Mermaid",
@@ -809,10 +809,10 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -820,23 +820,23 @@
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 15,
-   "f90": 10,
+   "f90": 5,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 20,
-   "score30_mae": 3.7,
-   "score30_in10": 95,
-   "score30_in5": 81,
+   "score30_mae": 3.6,
+   "score30_in10": 94,
+   "score30_in5": 80,
    "score30_pairs": 1353,
-   "score60_mae": 4.5,
-   "score60_in10": 93,
+   "score60_mae": 4.6,
+   "score60_in10": 92,
    "score60_in5": 74,
-   "score60_pairs": 1301,
-   "score90_mae": 4.5,
+   "score60_pairs": 1302,
+   "score90_mae": 4.4,
    "score90_in10": 92,
-   "score90_in5": 75,
+   "score90_in5": 76,
    "score90_pairs": 1251,
    "score120_mae": 4.4,
    "score120_in10": 92,
@@ -857,10 +857,10 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -870,19 +870,19 @@
    "f60_hi": 15,
    "f90": 10,
    "f90_lo": 5,
-   "f90_hi": 15,
+   "f90_hi": 20,
    "f120": 10,
    "f120_lo": 5,
    "f120_hi": 20,
-   "score30_mae": 3.2,
+   "score30_mae": 3.3,
    "score30_in10": 95,
-   "score30_in5": 86,
+   "score30_in5": 85,
    "score30_pairs": 1388,
    "score60_mae": 4.0,
    "score60_in10": 92,
-   "score60_in5": 81,
-   "score60_pairs": 1337,
-   "score90_mae": 4.3,
+   "score60_in5": 80,
+   "score60_pairs": 1338,
+   "score90_mae": 4.1,
    "score90_in10": 93,
    "score90_in5": 79,
    "score90_pairs": 1287,
@@ -905,10 +905,10 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -924,15 +924,15 @@
    "f120_hi": 20,
    "score30_mae": 2.8,
    "score30_in10": 98,
-   "score30_in5": 90,
+   "score30_in5": 89,
    "score30_pairs": 1390,
-   "score60_mae": 3.3,
+   "score60_mae": 3.4,
    "score60_in10": 97,
    "score60_in5": 86,
-   "score60_pairs": 1339,
-   "score90_mae": 3.3,
-   "score90_in10": 98,
-   "score90_in5": 88,
+   "score60_pairs": 1340,
+   "score90_mae": 3.4,
+   "score90_in10": 97,
+   "score90_in5": 87,
    "score90_pairs": 1289,
    "score120_mae": 3.6,
    "score120_in10": 96,
@@ -953,35 +953,35 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 10,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 15,
+   "f60_hi": 10,
    "f90": 10,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 10,
    "f120_lo": 5,
    "f120_hi": 15,
-   "score30_mae": 2.4,
+   "score30_mae": 2.3,
    "score30_in10": 97,
    "score30_in5": 90,
    "score30_pairs": 1339,
-   "score60_mae": 3.0,
+   "score60_mae": 3.1,
    "score60_in10": 97,
-   "score60_in5": 87,
-   "score60_pairs": 1288,
-   "score90_mae": 2.9,
+   "score60_in5": 85,
+   "score60_pairs": 1289,
+   "score90_mae": 2.8,
    "score90_in10": 99,
-   "score90_in5": 90,
-   "score90_pairs": 1241,
+   "score90_in5": 89,
+   "score90_pairs": 1240,
    "score120_mae": 2.8,
    "score120_in10": 99,
    "score120_in5": 91,
@@ -1001,15 +1001,15 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 15,
-   "f60": 10,
+   "f60": 5,
    "f60_lo": 5,
    "f60_hi": 20,
    "f90": 15,
@@ -1018,17 +1018,17 @@
    "f120": 15,
    "f120_lo": 5,
    "f120_hi": 20,
-   "score30_mae": 4.5,
-   "score30_in10": 90,
+   "score30_mae": 4.7,
+   "score30_in10": 89,
    "score30_in5": 75,
    "score30_pairs": 1357,
    "score60_mae": 5.6,
-   "score60_in10": 87,
+   "score60_in10": 86,
    "score60_in5": 68,
-   "score60_pairs": 1304,
-   "score90_mae": 5.5,
-   "score90_in10": 90,
-   "score90_in5": 69,
+   "score60_pairs": 1305,
+   "score90_mae": 5.6,
+   "score90_in10": 89,
+   "score90_in5": 68,
    "score90_pairs": 1258,
    "score120_mae": 5.5,
    "score120_in10": 90,
@@ -1040,91 +1040,43 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
-   "name": "Big Thunder Mountain Railroad",
-   "now": 5,
-   "trend30": 0,
-   "why": {
-    "lag60": null,
-    "lag120": null,
-    "lag_yday": null,
-    "down60": 30,
-    "reopened": true,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
-   },
-   "f30": 20,
-   "f30_lo": 5,
-   "f30_hi": 30,
-   "f60": 20,
-   "f60_lo": 5,
-   "f60_hi": 30,
-   "f90": 30,
-   "f90_lo": 5,
-   "f90_hi": 35,
-   "f120": 30,
-   "f120_lo": 5,
-   "f120_hi": 40,
-   "score30_mae": 6.2,
-   "score30_in10": 88,
-   "score30_in5": 66,
-   "score30_pairs": 1241,
-   "score60_mae": 6.3,
-   "score60_in10": 87,
-   "score60_in5": 67,
-   "score60_pairs": 1184,
-   "score90_mae": 6.5,
-   "score90_in10": 86,
-   "score90_in5": 64,
-   "score90_pairs": 1129,
-   "score120_mae": 6.5,
-   "score120_in10": 88,
-   "score120_in5": 64,
-   "score120_pairs": 1087,
-   "people": null,
-   "people_lo": 35,
-   "people_hi": 120,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
    "name": "Tomorrowland Speedway",
    "now": 5,
    "trend30": -5,
    "why": {
-    "lag60": 10,
+    "lag60": 5,
     "lag120": null,
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 10,
    "f30_lo": 5,
    "f30_hi": 15,
    "f60": 10,
    "f60_lo": 5,
-   "f60_hi": 20,
-   "f90": 15,
+   "f60_hi": 15,
+   "f90": 10,
    "f90_lo": 5,
-   "f90_hi": 15,
+   "f90_hi": 20,
    "f120": 10,
    "f120_lo": 5,
    "f120_hi": 15,
    "score30_mae": 3.8,
    "score30_in10": 98,
-   "score30_in5": 87,
+   "score30_in5": 88,
    "score30_pairs": 1380,
-   "score60_mae": 4.4,
+   "score60_mae": 4.5,
    "score60_in10": 96,
-   "score60_in5": 82,
-   "score60_pairs": 1329,
+   "score60_in5": 81,
+   "score60_pairs": 1330,
    "score90_mae": 4.0,
-   "score90_in10": 99,
-   "score90_in5": 87,
+   "score90_in10": 98,
+   "score90_in5": 85,
    "score90_pairs": 1279,
    "score120_mae": 4.2,
    "score120_in10": 98,
@@ -1145,10 +1097,10 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 13,
+    "park_mean": 14,
     "park_busy": 3,
-    "mins_open": 80,
-    "mins_close": 520
+    "mins_open": 85,
+    "mins_close": 515
    },
    "f30": 5,
    "f30_lo": 5,
@@ -1158,21 +1110,21 @@
    "f60_hi": 15,
    "f90": 10,
    "f90_lo": 5,
-   "f90_hi": 15,
+   "f90_hi": 20,
    "f120": 10,
    "f120_lo": 5,
    "f120_hi": 20,
-   "score30_mae": 3.7,
-   "score30_in10": 95,
+   "score30_mae": 3.6,
+   "score30_in10": 96,
    "score30_in5": 84,
    "score30_pairs": 1362,
-   "score60_mae": 3.9,
-   "score60_in10": 95,
-   "score60_in5": 82,
-   "score60_pairs": 1310,
-   "score90_mae": 4.1,
+   "score60_mae": 4.0,
+   "score60_in10": 94,
+   "score60_in5": 81,
+   "score60_pairs": 1311,
+   "score90_mae": 4.0,
    "score90_in10": 95,
-   "score90_in5": 80,
+   "score90_in5": 81,
    "score90_pairs": 1261,
    "score120_mae": 4.3,
    "score120_in10": 95,
@@ -1186,44 +1138,44 @@
  ],
  "metrics": {
   "30": {
-   "available_pairs": 167593,
-   "train_rows": 133273,
-   "test_rows": 34177,
+   "available_pairs": 167612,
+   "train_rows": 133296,
+   "test_rows": 34172,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 3.5,
    "rmse": 6.1,
    "within10": 94,
    "within5": 83,
-   "mape_ge20": 17.3,
-   "bias": -0.6,
+   "mape_ge20": 17.4,
+   "bias": -0.4,
    "baseline_mae": 4.5,
    "baseline_mape_ge20": 23.1,
-   "improvement_pct": 21.6,
+   "improvement_pct": 21.8,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
     "ride_code",
     "hour_cos",
-    "diff_30",
+    "park_mean",
     "lag_60",
-    "park_mean"
+    "lag_120"
    ],
    "gate_tau": 0.6
   },
   "60": {
-   "available_pairs": 159878,
+   "available_pairs": 159897,
    "train_rows": 126961,
-   "test_rows": 32642,
+   "test_rows": 32661,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 3.9,
-   "rmse": 6.5,
+   "rmse": 6.6,
    "within10": 93,
    "within5": 81,
-   "mape_ge20": 18.9,
-   "bias": -0.6,
+   "mape_ge20": 19.1,
+   "bias": -0.7,
    "baseline_mae": 5.5,
    "baseline_mape_ge20": 26.4,
-   "improvement_pct": 28.6,
+   "improvement_pct": 28.0,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
@@ -1231,24 +1183,24 @@
     "hour_cos",
     "hour_sin",
     "diff_30",
-    "park_mean"
+    "lag_60"
    ],
    "gate_tau": 0.7
   },
   "90": {
-   "available_pairs": 152592,
-   "train_rows": 121008,
-   "test_rows": 31203,
+   "available_pairs": 152604,
+   "train_rows": 121028,
+   "test_rows": 31191,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 4.0,
    "rmse": 6.5,
-   "within10": 94,
+   "within10": 93,
    "within5": 81,
    "mape_ge20": 18.7,
-   "bias": -0.3,
+   "bias": -0.5,
    "baseline_mae": 6.2,
    "baseline_mape_ge20": 29.0,
-   "improvement_pct": 35.6,
+   "improvement_pct": 35.9,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
@@ -1256,9 +1208,9 @@
     "hour_cos",
     "hour_sin",
     "diff_30",
-    "mins_to_party_start"
+    "lag_60"
    ],
-   "gate_tau": 0.5
+   "gate_tau": 0.6
   },
   "120": {
    "available_pairs": 145877,
@@ -1326,6 +1278,10 @@
    {
     "t": "09:10",
     "actual": 30
+   },
+   {
+    "t": "09:25",
+    "actual": 50
    }
   ],
   "TRON Lightcycle / Run": [
@@ -1360,167 +1316,12 @@
     "actual": 40,
     "p30": 40,
     "p60": 35
-   }
-  ],
-  "Peter Pan's Flight": [
-   {
-    "t": "07:40",
-    "actual": 10
    },
    {
-    "t": "07:55",
-    "actual": 15
-   },
-   {
-    "t": "08:10",
-    "actual": 20,
-    "p30": 15
-   },
-   {
-    "t": "08:25",
-    "actual": 20,
-    "p30": 20
-   },
-   {
-    "t": "08:40",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20
-   },
-   {
-    "t": "08:55",
-    "actual": 20,
-    "p30": 25,
-    "p60": 25
-   },
-   {
-    "t": "09:10",
-    "actual": 25,
-    "p30": 25,
-    "p60": 30,
-    "p90": 25
-   }
-  ],
-  "Buzz Lightyear\u2019s Space Ranger Spin": [
-   {
-    "t": "07:55",
-    "actual": 5
-   },
-   {
-    "t": "08:10",
-    "actual": 5
-   },
-   {
-    "t": "08:25",
-    "actual": 5,
-    "p30": 5
-   },
-   {
-    "t": "08:40",
-    "actual": 20,
-    "p30": 5
-   },
-   {
-    "t": "08:55",
-    "actual": 30,
-    "p30": 5,
-    "p60": 5
-   },
-   {
-    "t": "09:10",
-    "actual": 30,
-    "p30": 20,
-    "p60": 5
-   }
-  ],
-  "Jingle Cruise": [
-   {
-    "t": "07:40",
-    "closed": 1
-   },
-   {
-    "t": "07:55",
-    "closed": 1
-   },
-   {
-    "t": "08:10",
-    "actual": 10
-   },
-   {
-    "t": "08:25",
-    "actual": 10
-   },
-   {
-    "t": "08:40",
-    "actual": 5,
-    "p30": 20
-   },
-   {
-    "t": "08:55",
-    "actual": 25,
-    "p30": 20
-   },
-   {
-    "t": "09:10",
-    "actual": 30,
-    "p30": 20,
-    "p60": 30
-   }
-  ],
-  "Walt Disney World Railroad - Main Street, U.S.A.": [
-   {
-    "t": "07:40",
-    "closed": 1
-   },
-   {
-    "t": "07:55",
-    "closed": 1
-   },
-   {
-    "t": "08:10",
-    "closed": 1
-   },
-   {
-    "t": "08:25",
-    "closed": 1
-   },
-   {
-    "t": "08:40",
-    "closed": 1
-   },
-   {
-    "t": "08:55",
-    "closed": 1
-   }
-  ],
-  "Walt Disney World Railroad - Fantasyland": [
-   {
-    "t": "07:40",
-    "closed": 1
-   },
-   {
-    "t": "07:55",
-    "closed": 1
-   },
-   {
-    "t": "08:10",
-    "closed": 1
-   },
-   {
-    "t": "08:25",
-    "closed": 1
-   },
-   {
-    "t": "08:40",
-    "closed": 1
-   },
-   {
-    "t": "08:55",
-    "closed": 1
-   },
-   {
-    "t": "09:10",
-    "actual": 20
+    "t": "09:25",
+    "actual": 35,
+    "p30": 40,
+    "p60": 35
    }
   ],
   "The Many Adventures of Winnie the Pooh": [
@@ -1560,6 +1361,202 @@
     "p30": 20,
     "p60": 20,
     "p90": 25
+   },
+   {
+    "t": "09:25",
+    "actual": 30,
+    "p30": 20,
+    "p60": 20,
+    "p90": 25
+   }
+  ],
+  "Jingle Cruise": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   },
+   {
+    "t": "08:10",
+    "actual": 10
+   },
+   {
+    "t": "08:25",
+    "actual": 10
+   },
+   {
+    "t": "08:40",
+    "actual": 5,
+    "p30": 20
+   },
+   {
+    "t": "08:55",
+    "actual": 25,
+    "p30": 20
+   },
+   {
+    "t": "09:10",
+    "actual": 30,
+    "p30": 20,
+    "p60": 30
+   },
+   {
+    "t": "09:25",
+    "actual": 25,
+    "p30": 30,
+    "p60": 30
+   }
+  ],
+  "Peter Pan's Flight": [
+   {
+    "t": "07:40",
+    "actual": 10
+   },
+   {
+    "t": "07:55",
+    "actual": 15
+   },
+   {
+    "t": "08:10",
+    "actual": 20,
+    "p30": 15
+   },
+   {
+    "t": "08:25",
+    "actual": 20,
+    "p30": 20
+   },
+   {
+    "t": "08:40",
+    "actual": 20,
+    "p30": 20,
+    "p60": 20
+   },
+   {
+    "t": "08:55",
+    "actual": 20,
+    "p30": 25,
+    "p60": 25
+   },
+   {
+    "t": "09:10",
+    "actual": 25,
+    "p30": 25,
+    "p60": 30,
+    "p90": 25
+   },
+   {
+    "t": "09:25",
+    "actual": 20,
+    "p30": 25,
+    "p60": 30,
+    "p90": 30
+   }
+  ],
+  "Walt Disney World Railroad - Main Street, U.S.A.": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   },
+   {
+    "t": "08:10",
+    "closed": 1
+   },
+   {
+    "t": "08:25",
+    "closed": 1
+   },
+   {
+    "t": "08:40",
+    "closed": 1
+   },
+   {
+    "t": "08:55",
+    "closed": 1
+   },
+   {
+    "t": "09:25",
+    "actual": 20
+   }
+  ],
+  "Walt Disney World Railroad - Fantasyland": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   },
+   {
+    "t": "08:10",
+    "closed": 1
+   },
+   {
+    "t": "08:25",
+    "closed": 1
+   },
+   {
+    "t": "08:40",
+    "closed": 1
+   },
+   {
+    "t": "08:55",
+    "closed": 1
+   },
+   {
+    "t": "09:10",
+    "actual": 20
+   },
+   {
+    "t": "09:25",
+    "actual": 20
+   }
+  ],
+  "Buzz Lightyear\u2019s Space Ranger Spin": [
+   {
+    "t": "07:55",
+    "actual": 5
+   },
+   {
+    "t": "08:10",
+    "actual": 5
+   },
+   {
+    "t": "08:25",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:40",
+    "actual": 20,
+    "p30": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 30,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "09:10",
+    "actual": 30,
+    "p30": 20,
+    "p60": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 15,
+    "p30": 25,
+    "p60": 15,
+    "p90": 20
    }
   ],
   "Mickey's PhilharMagic": [
@@ -1594,6 +1591,12 @@
     "actual": 15,
     "p30": 15,
     "p60": 15
+   },
+   {
+    "t": "09:25",
+    "actual": 15,
+    "p30": 15,
+    "p60": 15
    }
   ],
   "Haunted Mansion": [
@@ -1622,6 +1625,46 @@
     "t": "09:10",
     "actual": 13,
     "p30": 13
+   },
+   {
+    "t": "09:25",
+    "actual": 13,
+    "p30": 13,
+    "p60": 13
+   }
+  ],
+  "Pirates of the Caribbean": [
+   {
+    "t": "07:40",
+    "closed": 1
+   },
+   {
+    "t": "07:55",
+    "closed": 1
+   },
+   {
+    "t": "08:25",
+    "actual": 5
+   },
+   {
+    "t": "08:40",
+    "actual": 5
+   },
+   {
+    "t": "08:55",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "09:10",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 10,
+    "p30": 5,
+    "p60": 5
    }
   ],
   "Walt Disney's Enchanted Tiki Room": [
@@ -1651,6 +1694,10 @@
    },
    {
     "t": "09:10",
+    "actual": 10
+   },
+   {
+    "t": "09:25",
     "actual": 10
    }
   ],
@@ -1691,6 +1738,13 @@
     "p30": 15,
     "p60": 15,
     "p90": 15
+   },
+   {
+    "t": "09:25",
+    "actual": 10,
+    "p30": 15,
+    "p60": 15,
+    "p90": 15
    }
   ],
   "Monsters, Inc. Laugh Floor": [
@@ -1717,6 +1771,10 @@
    {
     "t": "08:55",
     "closed": 1
+   },
+   {
+    "t": "09:25",
+    "actual": 10
    }
   ],
   "Mad Tea Party": [
@@ -1752,6 +1810,13 @@
    },
    {
     "t": "09:10",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
+   },
+   {
+    "t": "09:25",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -1795,6 +1860,13 @@
     "p30": 5,
     "p60": 5,
     "p90": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ],
   "Swiss Family Treehouse": [
@@ -1829,34 +1901,12 @@
     "actual": 5,
     "p30": 5,
     "p60": 5
-   }
-  ],
-  "Pirates of the Caribbean": [
-   {
-    "t": "07:40",
-    "closed": 1
    },
    {
-    "t": "07:55",
-    "closed": 1
-   },
-   {
-    "t": "08:25",
-    "actual": 5
-   },
-   {
-    "t": "08:40",
-    "actual": 5
-   },
-   {
-    "t": "08:55",
+    "t": "09:25",
     "actual": 5,
-    "p30": 5
-   },
-   {
-    "t": "09:10",
-    "actual": 5,
-    "p30": 5
+    "p30": 5,
+    "p60": 5
    }
   ],
   "Under the Sea - Journey of The Little Mermaid": [
@@ -1892,6 +1942,13 @@
    },
    {
     "t": "09:10",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
+   },
+   {
+    "t": "09:25",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -1935,6 +1992,13 @@
     "p30": 5,
     "p60": 5,
     "p90": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ],
   "The Barnstormer": [
@@ -1974,6 +2038,13 @@
     "p30": 5,
     "p60": 5,
     "p90": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ],
   "The Magic Carpets of Aladdin": [
@@ -2005,6 +2076,12 @@
    },
    {
     "t": "09:10",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5
+   },
+   {
+    "t": "09:25",
     "actual": 5,
     "p30": 5,
     "p60": 5
@@ -2044,36 +2121,13 @@
     "actual": 5,
     "p30": 5,
     "p60": 5
-   }
-  ],
-  "Big Thunder Mountain Railroad": [
-   {
-    "t": "07:40",
-    "closed": 1
    },
    {
-    "t": "07:55",
-    "closed": 1
-   },
-   {
-    "t": "08:10",
-    "closed": 1
-   },
-   {
-    "t": "08:25",
-    "closed": 1
-   },
-   {
-    "t": "08:40",
-    "closed": 1
-   },
-   {
-    "t": "08:55",
-    "actual": 10
-   },
-   {
-    "t": "09:10",
-    "actual": 5
+    "t": "09:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ],
   "Tomorrowland Speedway": [
@@ -2110,6 +2164,13 @@
    {
     "t": "09:10",
     "actual": 10,
+    "p30": 10,
+    "p60": 5,
+    "p90": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 5,
     "p30": 10,
     "p60": 5,
     "p90": 5
@@ -2152,34 +2213,41 @@
     "p30": 5,
     "p60": 5,
     "p90": 5
+   },
+   {
+    "t": "09:25",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5
    }
   ]
  },
  "today": {
   "date": "2026-12-11",
-  "graded": 477,
-  "exact": 73,
-  "in5": 92,
-  "in10": 96,
+  "graded": 527,
+  "exact": 72,
+  "in5": 91,
+  "in10": 97,
   "in15": 98,
   "by_horizon": {
    "30": {
-    "graded": 260,
-    "exact": 75,
+    "graded": 279,
+    "exact": 73,
     "in5": 90,
     "in10": 96,
     "in15": 98
    },
    "60": {
-    "graded": 146,
+    "graded": 165,
     "exact": 70,
     "in5": 93,
     "in10": 96,
     "in15": 97
    },
    "90": {
-    "graded": 53,
-    "exact": 74,
+    "graded": 65,
+    "exact": 72,
     "in5": 92,
     "in10": 100,
     "in15": 100
@@ -2193,11 +2261,11 @@
    }
   }
  },
- "lookback_debug": "log rows 18312; act (7362, 31) idx 2026-10-30 04:00:00+00:00..2026-12-11 14:20:00+00:00; slots 7; lookback rides 25; today graded 477",
+ "lookback_debug": "log rows 18408; act (7363, 31) idx 2026-10-30 04:00:00+00:00..2026-12-11 14:25:00+00:00; slots 8; lookback rides 24; today graded 527",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-11T14:17:20.027281+00:00",
-   "last_sample": "2026-12-11T14:15:38+00:00",
+   "updated": "2026-12-11T14:21:59.945871+00:00",
+   "last_sample": "2026-12-11T14:20:35+00:00",
    "samples": 360251,
    "history_samples": 0,
    "rides": [
@@ -2374,8 +2442,8 @@
     },
     {
      "name": "Remy's Ratatouille Adventure",
-     "now": 45,
-     "trend30": 0,
+     "now": 35,
+     "trend30": -10,
      "why": {
       "lag60": null,
       "lag120": null,
@@ -2387,9 +2455,9 @@
       "mins_open": 0,
       "mins_close": 720
      },
-     "f30": 35,
-     "f30_lo": 30,
-     "f30_hi": 55,
+     "f30": 25,
+     "f30_lo": 20,
+     "f30_hi": 45,
      "score30_mae": 7.3,
      "score30_in5": 63,
      "score30_in10": 81,
@@ -2397,9 +2465,9 @@
      "d30": -10,
      "d30_lo": -5,
      "d30_hi": 20,
-     "f60": 35,
-     "f60_lo": 30,
-     "f60_hi": 60,
+     "f60": 25,
+     "f60_lo": 20,
+     "f60_hi": 50,
      "score60_mae": 7.9,
      "score60_in5": 58,
      "score60_in10": 80,
@@ -2407,9 +2475,9 @@
      "d60": -10,
      "d60_lo": -5,
      "d60_hi": 25,
-     "f90": 40,
-     "f90_lo": 30,
-     "f90_hi": 60,
+     "f90": 30,
+     "f90_lo": 20,
+     "f90_hi": 50,
      "score90_mae": 7.7,
      "score90_in5": 59,
      "score90_in10": 81,
@@ -2417,9 +2485,9 @@
      "d90": -5,
      "d90_lo": -10,
      "d90_hi": 20,
-     "f120": 50,
-     "f120_lo": 45,
-     "f120_hi": 60,
+     "f120": 40,
+     "f120_lo": 35,
+     "f120_hi": 50,
      "score120_mae": 7.3,
      "score120_in5": 59,
      "score120_in10": 84,
@@ -2781,11 +2849,68 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-11T14:17:20.205329+00:00",
-   "last_sample": "2026-12-11T14:15:38+00:00",
+   "updated": "2026-12-11T14:22:00.084234+00:00",
+   "last_sample": "2026-12-11T14:20:35+00:00",
    "samples": 141258,
    "history_samples": 0,
    "rides": [
+    {
+     "name": "Toy Story Mania!",
+     "now": 50,
+     "trend30": 30,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 10,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 24,
+      "park_busy": 15,
+      "mins_open": 30,
+      "mins_close": 720
+     },
+     "f30": 55,
+     "f30_lo": 50,
+     "f30_hi": 65,
+     "score30_mae": 8.4,
+     "score30_in5": 58,
+     "score30_in10": 80,
+     "score30_pairs": 1077,
+     "d30": 5,
+     "d30_lo": -5,
+     "d30_hi": 10,
+     "f60": 65,
+     "f60_lo": 50,
+     "f60_hi": 80,
+     "score60_mae": 8.8,
+     "score60_in5": 57,
+     "score60_in10": 80,
+     "score60_pairs": 1031,
+     "d60": 15,
+     "d60_lo": -15,
+     "d60_hi": 15,
+     "f90": 75,
+     "f90_lo": 55,
+     "f90_hi": 85,
+     "score90_mae": 8.8,
+     "score90_in5": 57,
+     "score90_in10": 79,
+     "score90_pairs": 992,
+     "d90": 25,
+     "d90_lo": -20,
+     "d90_hi": 10,
+     "f120": 70,
+     "f120_lo": 60,
+     "f120_hi": 75,
+     "score120_mae": 9.2,
+     "score120_in5": 56,
+     "score120_in10": 78,
+     "score120_pairs": 953,
+     "d120": 20,
+     "d120_lo": -10,
+     "d120_hi": 5,
+     "people": null
+    },
     {
      "name": "Slinky Dog Dash",
      "now": 45,
@@ -3015,63 +3140,6 @@
      "people": null
     },
     {
-     "name": "Toy Story Mania!",
-     "now": 35,
-     "trend30": 20,
-     "why": {
-      "lag60": null,
-      "lag120": null,
-      "lag_yday": 10,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 24,
-      "park_busy": 15,
-      "mins_open": 30,
-      "mins_close": 720
-     },
-     "f30": 40,
-     "f30_lo": 35,
-     "f30_hi": 50,
-     "score30_mae": 8.4,
-     "score30_in5": 58,
-     "score30_in10": 80,
-     "score30_pairs": 1077,
-     "d30": 5,
-     "d30_lo": -5,
-     "d30_hi": 10,
-     "f60": 50,
-     "f60_lo": 35,
-     "f60_hi": 65,
-     "score60_mae": 8.8,
-     "score60_in5": 57,
-     "score60_in10": 80,
-     "score60_pairs": 1031,
-     "d60": 15,
-     "d60_lo": -15,
-     "d60_hi": 15,
-     "f90": 60,
-     "f90_lo": 40,
-     "f90_hi": 70,
-     "score90_mae": 8.8,
-     "score90_in5": 57,
-     "score90_in10": 79,
-     "score90_pairs": 992,
-     "d90": 25,
-     "d90_lo": -20,
-     "d90_hi": 10,
-     "f120": 55,
-     "f120_lo": 45,
-     "f120_hi": 60,
-     "score120_mae": 9.2,
-     "score120_in5": 56,
-     "score120_in10": 78,
-     "score120_pairs": 953,
-     "d120": 20,
-     "d120_lo": -10,
-     "d120_hi": 5,
-     "people": null
-    },
-    {
      "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
      "now": 25,
      "trend30": 5,
@@ -3125,6 +3193,63 @@
      "score120_pairs": 887,
      "d120": 30,
      "d120_lo": -20,
+     "d120_hi": 0,
+     "people": null
+    },
+    {
+     "name": "Alien Swirling Saucers",
+     "now": 25,
+     "trend30": 15,
+     "why": {
+      "lag60": null,
+      "lag120": null,
+      "lag_yday": 5,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 24,
+      "park_busy": 15,
+      "mins_open": 30,
+      "mins_close": 720
+     },
+     "f30": 30,
+     "f30_lo": 20,
+     "f30_hi": 40,
+     "score30_mae": 6.2,
+     "score30_in5": 67,
+     "score30_in10": 88,
+     "score30_pairs": 1141,
+     "d30": 5,
+     "d30_lo": -10,
+     "d30_hi": 10,
+     "f60": 35,
+     "f60_lo": 25,
+     "f60_hi": 45,
+     "score60_mae": 6.4,
+     "score60_in5": 66,
+     "score60_in10": 89,
+     "score60_pairs": 1094,
+     "d60": 10,
+     "d60_lo": -10,
+     "d60_hi": 10,
+     "f90": 40,
+     "f90_lo": 25,
+     "f90_hi": 45,
+     "score90_mae": 6.6,
+     "score90_in5": 65,
+     "score90_in10": 86,
+     "score90_pairs": 1050,
+     "d90": 15,
+     "d90_lo": -15,
+     "d90_hi": 5,
+     "f120": 45,
+     "f120_lo": 30,
+     "f120_hi": 45,
+     "score120_mae": 7.4,
+     "score120_in5": 55,
+     "score120_in10": 83,
+     "score120_pairs": 1005,
+     "d120": 20,
+     "d120_lo": -15,
      "d120_hi": 0,
      "people": null
     },
@@ -3183,63 +3308,6 @@
      "d120": 20,
      "d120_lo": -10,
      "d120_hi": 5,
-     "people": null
-    },
-    {
-     "name": "Alien Swirling Saucers",
-     "now": 15,
-     "trend30": 5,
-     "why": {
-      "lag60": null,
-      "lag120": null,
-      "lag_yday": 5,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 24,
-      "park_busy": 15,
-      "mins_open": 30,
-      "mins_close": 720
-     },
-     "f30": 20,
-     "f30_lo": 10,
-     "f30_hi": 30,
-     "score30_mae": 6.2,
-     "score30_in5": 67,
-     "score30_in10": 88,
-     "score30_pairs": 1141,
-     "d30": 5,
-     "d30_lo": -10,
-     "d30_hi": 10,
-     "f60": 25,
-     "f60_lo": 15,
-     "f60_hi": 35,
-     "score60_mae": 6.4,
-     "score60_in5": 66,
-     "score60_in10": 89,
-     "score60_pairs": 1094,
-     "d60": 10,
-     "d60_lo": -10,
-     "d60_hi": 10,
-     "f90": 30,
-     "f90_lo": 15,
-     "f90_hi": 35,
-     "score90_mae": 6.6,
-     "score90_in5": 65,
-     "score90_in10": 86,
-     "score90_pairs": 1050,
-     "d90": 15,
-     "d90_lo": -15,
-     "d90_hi": 5,
-     "f120": 35,
-     "f120_lo": 20,
-     "f120_hi": 35,
-     "score120_mae": 7.4,
-     "score120_in5": 55,
-     "score120_in10": 83,
-     "score120_pairs": 1005,
-     "d120": 20,
-     "d120_lo": -15,
-     "d120_hi": 0,
      "people": null
     },
     {
@@ -3829,15 +3897,15 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-11T14:17:20.383115+00:00",
-   "last_sample": "2026-12-11T14:15:38+00:00",
+   "updated": "2026-12-11T14:22:00.220994+00:00",
+   "last_sample": "2026-12-11T14:20:35+00:00",
    "samples": 173856,
    "history_samples": 0,
    "rides": [
     {
      "name": "Avatar Flight of Passage",
-     "now": 45,
-     "trend30": 5,
+     "now": 40,
+     "trend30": 0,
      "why": {
       "lag60": 25,
       "lag120": null,
@@ -3849,9 +3917,9 @@
       "mins_open": 60,
       "mins_close": 600
      },
-     "f30": 50,
-     "f30_lo": 40,
-     "f30_hi": 65,
+     "f30": 45,
+     "f30_lo": 35,
+     "f30_hi": 60,
      "score30_mae": 9.3,
      "score30_in5": 50,
      "score30_in10": 72,
@@ -3859,9 +3927,9 @@
      "d30": 5,
      "d30_lo": -10,
      "d30_hi": 15,
-     "f60": 60,
-     "f60_lo": 45,
-     "f60_hi": 70,
+     "f60": 55,
+     "f60_lo": 40,
+     "f60_hi": 65,
      "score60_mae": 11.2,
      "score60_in5": 39,
      "score60_in10": 63,
@@ -3869,9 +3937,9 @@
      "d60": 15,
      "d60_lo": -15,
      "d60_hi": 10,
-     "f90": 65,
-     "f90_lo": 40,
-     "f90_hi": 75,
+     "f90": 60,
+     "f90_lo": 35,
+     "f90_hi": 70,
      "score90_mae": 10.7,
      "score90_in5": 40,
      "score90_in10": 64,
@@ -3879,9 +3947,9 @@
      "d90": 20,
      "d90_lo": -25,
      "d90_hi": 10,
-     "f120": 65,
-     "f120_lo": 50,
-     "f120_hi": 75,
+     "f120": 60,
+     "f120_lo": 45,
+     "f120_hi": 70,
      "score120_mae": 10.8,
      "score120_in5": 42,
      "score120_in10": 65,
@@ -3893,8 +3961,8 @@
     },
     {
      "name": "Na'vi River Journey",
-     "now": 40,
-     "trend30": 15,
+     "now": 35,
+     "trend30": 10,
      "why": {
       "lag60": 10,
       "lag120": null,
@@ -3906,9 +3974,9 @@
       "mins_open": 60,
       "mins_close": 600
      },
-     "f30": 45,
-     "f30_lo": 35,
-     "f30_hi": 50,
+     "f30": 40,
+     "f30_lo": 30,
+     "f30_hi": 45,
      "score30_mae": 6.6,
      "score30_in5": 64,
      "score30_in10": 86,
@@ -3916,9 +3984,9 @@
      "d30": 5,
      "d30_lo": -10,
      "d30_hi": 5,
-     "f60": 40,
-     "f60_lo": 35,
-     "f60_hi": 60,
+     "f60": 35,
+     "f60_lo": 30,
+     "f60_hi": 55,
      "score60_mae": 7.2,
      "score60_in5": 60,
      "score60_in10": 84,
@@ -3926,9 +3994,9 @@
      "d60": 0,
      "d60_lo": -5,
      "d60_hi": 20,
-     "f90": 50,
-     "f90_lo": 35,
-     "f90_hi": 60,
+     "f90": 45,
+     "f90_lo": 30,
+     "f90_hi": 55,
      "score90_mae": 7.4,
      "score90_in5": 59,
      "score90_in10": 83,
@@ -3936,9 +4004,9 @@
      "d90": 10,
      "d90_lo": -15,
      "d90_hi": 10,
-     "f120": 60,
-     "f120_lo": 45,
-     "f120_hi": 70,
+     "f120": 55,
+     "f120_lo": 40,
+     "f120_hi": 65,
      "score120_mae": 7.6,
      "score120_in5": 57,
      "score120_in10": 84,
@@ -3950,8 +4018,8 @@
     },
     {
      "name": "Kilimanjaro Safaris",
-     "now": 20,
-     "trend30": -10,
+     "now": 15,
+     "trend30": -15,
      "why": {
       "lag60": null,
       "lag120": null,
@@ -3963,9 +4031,9 @@
       "mins_open": 60,
       "mins_close": 600
      },
-     "f30": 30,
-     "f30_lo": 15,
-     "f30_hi": 35,
+     "f30": 25,
+     "f30_lo": 10,
+     "f30_hi": 30,
      "score30_mae": 6.8,
      "score30_in5": 62,
      "score30_in10": 85,
@@ -3973,9 +4041,9 @@
      "d30": 10,
      "d30_lo": -15,
      "d30_hi": 5,
-     "f60": 35,
-     "f60_lo": 20,
-     "f60_hi": 45,
+     "f60": 30,
+     "f60_lo": 15,
+     "f60_hi": 40,
      "score60_mae": 8.2,
      "score60_in5": 53,
      "score60_in10": 77,
@@ -3983,9 +4051,9 @@
      "d60": 15,
      "d60_lo": -15,
      "d60_hi": 10,
-     "f90": 40,
-     "f90_lo": 15,
-     "f90_hi": 50,
+     "f90": 35,
+     "f90_lo": 10,
+     "f90_hi": 45,
      "score90_mae": 8.5,
      "score90_in5": 53,
      "score90_in10": 76,
@@ -3993,9 +4061,9 @@
      "d90": 20,
      "d90_lo": -25,
      "d90_hi": 10,
-     "f120": 45,
-     "f120_lo": 25,
-     "f120_hi": 55,
+     "f120": 40,
+     "f120_lo": 20,
+     "f120_hi": 50,
      "score120_mae": 9.6,
      "score120_in5": 47,
      "score120_in10": 73,
