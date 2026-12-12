@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T12:52:29.080590+00:00",
- "last_sample": "2026-12-12T12:50:35+00:00",
- "samples": 412933,
+ "updated": "2026-12-12T12:57:34.418361+00:00",
+ "last_sample": "2026-12-12T12:55:37+00:00",
+ "samples": 412969,
  "history_samples": 11713,
  "rides": [
   {
    "name": "Peter Pan's Flight",
-   "now": 15,
+   "now": 20,
    "trend30": 0,
    "why": {
     "lag60": null,
@@ -16,21 +16,21 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
-   "f30": 20,
-   "f30_lo": 10,
-   "f30_hi": 30,
-   "f60": 25,
-   "f60_lo": 10,
+   "f30": 25,
+   "f30_lo": 15,
+   "f30_hi": 35,
+   "f60": 30,
+   "f60_lo": 20,
    "f60_hi": 35,
    "f90": 35,
-   "f90_lo": 15,
+   "f90_lo": 20,
    "f90_hi": 40,
-   "f120": 35,
-   "f120_lo": 15,
-   "f120_hi": 40,
+   "f120": 40,
+   "f120_lo": 20,
+   "f120_hi": 45,
    "score30_mae": 5.0,
    "score30_in10": 92,
    "score30_in5": 76,
@@ -48,56 +48,8 @@
    "score120_in5": 71,
    "score120_pairs": 1266,
    "people": null,
-   "people_lo": 40,
-   "people_hi": 135,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Space Mountain",
-   "now": 15,
-   "trend30": 0,
-   "why": {
-    "lag60": null,
-    "lag120": null,
-    "lag_yday": 10,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 7,
-    "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
-   },
-   "f30": 20,
-   "f30_lo": 10,
-   "f30_hi": 30,
-   "f60": 20,
-   "f60_lo": 10,
-   "f60_hi": 35,
-   "f90": 25,
-   "f90_lo": 10,
-   "f90_hi": 40,
-   "f120": 30,
-   "f120_lo": 10,
-   "f120_hi": 45,
-   "score30_mae": 6.4,
-   "score30_in10": 89,
-   "score30_in5": 65,
-   "score30_pairs": 1320,
-   "score60_mae": 6.5,
-   "score60_in10": 87,
-   "score60_in5": 65,
-   "score60_pairs": 1261,
-   "score90_mae": 6.8,
-   "score90_in10": 85,
-   "score90_in5": 62,
-   "score90_pairs": 1212,
-   "score120_mae": 7.3,
-   "score120_in10": 83,
-   "score120_in5": 60,
-   "score120_pairs": 1166,
-   "people": null,
-   "people_lo": 90,
-   "people_hi": 300,
+   "people_lo": 53,
+   "people_hi": 180,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -107,13 +59,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 20,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 15,
    "f30_lo": 10,
@@ -149,6 +101,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Space Mountain",
+   "now": 10,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 10,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 7,
+    "park_busy": 0,
+    "mins_open": 0,
+    "mins_close": 900
+   },
+   "f30": 15,
+   "f30_lo": 5,
+   "f30_hi": 25,
+   "f60": 20,
+   "f60_lo": 10,
+   "f60_hi": 30,
+   "f90": 25,
+   "f90_lo": 10,
+   "f90_hi": 40,
+   "f120": 30,
+   "f120_lo": 10,
+   "f120_hi": 45,
+   "score30_mae": 6.4,
+   "score30_in10": 89,
+   "score30_in5": 65,
+   "score30_pairs": 1320,
+   "score60_mae": 6.5,
+   "score60_in10": 87,
+   "score60_in5": 65,
+   "score60_pairs": 1261,
+   "score90_mae": 6.8,
+   "score90_in10": 85,
+   "score90_in5": 62,
+   "score90_pairs": 1212,
+   "score120_mae": 7.3,
+   "score120_in10": 83,
+   "score120_in5": 60,
+   "score120_pairs": 1166,
+   "people": null,
+   "people_lo": 60,
+   "people_hi": 200,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Mad Tea Party",
    "now": 5,
    "trend30": 0,
@@ -160,8 +160,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -208,8 +208,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +256,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -270,7 +270,7 @@
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 20,
+   "f120_hi": 25,
    "score30_mae": 3.6,
    "score30_in10": 93,
    "score30_in5": 82,
@@ -304,13 +304,13 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 25,
-   "f60": 15,
+   "f60": 20,
    "f60_lo": 5,
    "f60_hi": 30,
    "f90": 25,
@@ -318,7 +318,7 @@
    "f90_hi": 40,
    "f120": 30,
    "f120_lo": 5,
-   "f120_hi": 40,
+   "f120_hi": 45,
    "score30_mae": 6.5,
    "score30_in10": 86,
    "score30_in5": 66,
@@ -352,8 +352,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -400,8 +400,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -448,8 +448,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -460,9 +460,9 @@
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 20,
-   "f120": 15,
+   "f120": 20,
    "f120_lo": 5,
-   "f120_hi": 25,
+   "f120_hi": 30,
    "score30_mae": 4.5,
    "score30_in10": 91,
    "score30_in5": 74,
@@ -496,8 +496,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 10,
    "f30_lo": 5,
@@ -533,54 +533,6 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
-   "name": "\"it's a small world\"",
-   "now": 5,
-   "trend30": 0,
-   "why": {
-    "lag60": null,
-    "lag120": null,
-    "lag_yday": 5,
-    "down60": 10,
-    "reopened": true,
-    "park_mean": 7,
-    "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
-   },
-   "f30": 5,
-   "f30_lo": 5,
-   "f30_hi": 10,
-   "f60": 5,
-   "f60_lo": 5,
-   "f60_hi": 10,
-   "f90": 5,
-   "f90_lo": 5,
-   "f90_hi": 15,
-   "f120": 10,
-   "f120_lo": 5,
-   "f120_hi": 20,
-   "score30_mae": 3.5,
-   "score30_in10": 95,
-   "score30_in5": 85,
-   "score30_pairs": 1394,
-   "score60_mae": 3.5,
-   "score60_in10": 95,
-   "score60_in5": 84,
-   "score60_pairs": 1341,
-   "score90_mae": 3.9,
-   "score90_in10": 96,
-   "score90_in5": 82,
-   "score90_pairs": 1291,
-   "score120_mae": 3.9,
-   "score120_in10": 95,
-   "score120_in5": 84,
-   "score120_pairs": 1242,
-   "people": null,
-   "people_lo": 47,
-   "people_hi": 150,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
    "name": "Tomorrowland Transit Authority PeopleMover",
    "now": 5,
    "trend30": 0,
@@ -592,8 +544,8 @@
     "reopened": false,
     "park_mean": 7,
     "park_busy": 0,
-    "mins_open": -5,
-    "mins_close": 905
+    "mins_open": 0,
+    "mins_close": 900
    },
    "f30": 5,
    "f30_lo": 5,
@@ -626,6 +578,54 @@
    "people": null,
    "people_lo": 267,
    "people_hi": 300,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "\"it's a small world\"",
+   "now": 0,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 10,
+    "reopened": true,
+    "park_mean": 7,
+    "park_busy": 0,
+    "mins_open": 0,
+    "mins_close": 900
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 5,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 15,
+   "f120": 10,
+   "f120_lo": 5,
+   "f120_hi": 15,
+   "score30_mae": 3.5,
+   "score30_in10": 95,
+   "score30_in5": 85,
+   "score30_pairs": 1394,
+   "score60_mae": 3.5,
+   "score60_in10": 95,
+   "score60_in5": 84,
+   "score60_pairs": 1341,
+   "score90_mae": 3.9,
+   "score90_in10": 96,
+   "score90_in5": 82,
+   "score90_pairs": 1291,
+   "score120_mae": 3.9,
+   "score120_in10": 95,
+   "score120_in5": 84,
+   "score120_pairs": 1242,
+   "people": null,
+   "people_lo": 0,
+   "people_hi": 0,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   }
  ],
@@ -752,16 +752,6 @@
     "actual": 15
    }
   ],
-  "Space Mountain": [
-   {
-    "t": "07:35",
-    "closed": 1
-   },
-   {
-    "t": "07:50",
-    "actual": 25
-   }
-  ],
   "The Many Adventures of Winnie the Pooh": [
    {
     "t": "07:35",
@@ -770,6 +760,16 @@
    {
     "t": "07:50",
     "actual": 5
+   }
+  ],
+  "Space Mountain": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 25
    }
   ],
   "Mad Tea Party": [
@@ -852,7 +852,7 @@
     "actual": 5
    }
   ],
-  "\"it's a small world\"": [
+  "Tomorrowland Transit Authority PeopleMover": [
    {
     "t": "07:35",
     "closed": 1
@@ -862,7 +862,7 @@
     "actual": 5
    }
   ],
-  "Tomorrowland Transit Authority PeopleMover": [
+  "\"it's a small world\"": [
    {
     "t": "07:35",
     "closed": 1
@@ -911,7 +911,7 @@
    }
   }
  },
- "lookback_debug": "log rows 18140; act (7535, 31) idx 2026-10-30 04:00:00+00:00..2026-12-12 12:55:00+00:00; slots 2; lookback rides 13; today graded 82",
+ "lookback_debug": "log rows 18192; act (7536, 31) idx 2026-10-30 04:00:00+00:00..2026-12-12 13:00:00+00:00; slots 2; lookback rides 13; today graded 82",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-12T12:37:27.926280+00:00",
@@ -1158,14 +1158,14 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-12T12:52:31.204957+00:00",
-   "last_sample": "2026-12-12T12:50:35+00:00",
+   "updated": "2026-12-12T12:57:35.818609+00:00",
+   "last_sample": "2026-12-12T12:55:37+00:00",
    "samples": 178192,
    "history_samples": 0,
    "rides": [
     {
      "name": "Avatar Flight of Passage",
-     "now": 35,
+     "now": 45,
      "trend30": 0,
      "why": {
       "lag60": null,
@@ -1178,9 +1178,9 @@
       "mins_open": -20,
       "mins_close": 740
      },
-     "f30": 50,
-     "f30_lo": 30,
-     "f30_hi": 60,
+     "f30": 60,
+     "f30_lo": 40,
+     "f30_hi": 70,
      "score30_mae": 9.5,
      "score30_in5": 51,
      "score30_in10": 72,
@@ -1188,9 +1188,9 @@
      "d30": 15,
      "d30_lo": -20,
      "d30_hi": 10,
-     "f60": 45,
-     "f60_lo": 30,
-     "f60_hi": 60,
+     "f60": 55,
+     "f60_lo": 40,
+     "f60_hi": 70,
      "score60_mae": 10.4,
      "score60_in5": 49,
      "score60_in10": 68,
@@ -1198,9 +1198,9 @@
      "d60": 10,
      "d60_lo": -15,
      "d60_hi": 15,
-     "f90": 55,
-     "f90_lo": 35,
-     "f90_hi": 65,
+     "f90": 65,
+     "f90_lo": 45,
+     "f90_hi": 75,
      "score90_mae": 10.7,
      "score90_in5": 45,
      "score90_in10": 65,
@@ -1208,9 +1208,9 @@
      "d90": 20,
      "d90_lo": -20,
      "d90_hi": 10,
-     "f120": 60,
-     "f120_lo": 40,
-     "f120_hi": 65,
+     "f120": 70,
+     "f120_lo": 50,
+     "f120_hi": 75,
      "score120_mae": 11.5,
      "score120_in5": 40,
      "score120_in10": 64,
