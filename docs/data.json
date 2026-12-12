@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-12T03:52:08.107470+00:00",
- "last_sample": "2026-12-12T03:50:32+00:00",
+ "updated": "2026-12-12T03:54:37.057087+00:00",
+ "last_sample": "2026-12-12T03:52:51+00:00",
  "samples": 409045,
  "history_samples": 11713,
  "rides": [
   {
    "name": "TRON Lightcycle / Run",
-   "now": 30,
-   "trend30": 0,
+   "now": 25,
+   "trend30": -5,
    "why": {
     "lag60": 35,
     "lag120": 50,
@@ -23,14 +23,14 @@
    "f30_lo": 15,
    "f30_hi": 35,
    "f60": 25,
-   "f60_lo": 20,
+   "f60_lo": 15,
    "f60_hi": 35,
-   "f90": 25,
+   "f90": 20,
    "f90_lo": 15,
-   "f90_hi": 35,
-   "f120": 25,
+   "f90_hi": 30,
+   "f120": 20,
    "f120_lo": 10,
-   "f120_hi": 35,
+   "f120_hi": 30,
    "score30_mae": 7.9,
    "score30_in10": 80,
    "score30_in5": 57,
@@ -48,56 +48,8 @@
    "score120_in5": 56,
    "score120_pairs": 1139,
    "people": null,
-   "people_lo": 150,
-   "people_hi": 504,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Seven Dwarfs Mine Train",
-   "now": 30,
-   "trend30": 0,
-   "why": {
-    "lag60": 30,
-    "lag120": 30,
-    "lag_yday": 20,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 11,
-    "park_busy": 0,
-    "mins_open": 895,
-    "mins_close": -295
-   },
-   "f30": 20,
-   "f30_lo": 15,
-   "f30_hi": 30,
-   "f60": 20,
-   "f60_lo": 15,
-   "f60_hi": 30,
-   "f90": 20,
-   "f90_lo": 15,
-   "f90_hi": 30,
-   "f120": 15,
-   "f120_lo": 10,
-   "f120_hi": 25,
-   "score30_mae": 4.4,
-   "score30_in10": 96,
-   "score30_in5": 82,
-   "score30_pairs": 1319,
-   "score60_mae": 4.4,
-   "score60_in10": 96,
-   "score60_in5": 81,
-   "score60_pairs": 1257,
-   "score90_mae": 4.4,
-   "score90_in10": 96,
-   "score90_in5": 81,
-   "score90_pairs": 1195,
-   "score120_mae": 4.4,
-   "score120_in10": 95,
-   "score120_in5": 83,
-   "score120_pairs": 1144,
-   "people": null,
-   "people_lo": 150,
-   "people_hi": 495,
+   "people_lo": 125,
+   "people_hi": 420,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -117,8 +69,8 @@
    },
    "f30": 20,
    "f30_lo": 15,
-   "f30_hi": 40,
-   "f60": 20,
+   "f30_hi": 35,
+   "f60": 25,
    "f60_lo": 10,
    "f60_hi": 35,
    "f90": 15,
@@ -146,6 +98,54 @@
    "people": null
   },
   {
+   "name": "Seven Dwarfs Mine Train",
+   "now": 25,
+   "trend30": -5,
+   "why": {
+    "lag60": 30,
+    "lag120": 30,
+    "lag_yday": 20,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 11,
+    "park_busy": 0,
+    "mins_open": 895,
+    "mins_close": -295
+   },
+   "f30": 20,
+   "f30_lo": 15,
+   "f30_hi": 30,
+   "f60": 20,
+   "f60_lo": 15,
+   "f60_hi": 30,
+   "f90": 15,
+   "f90_lo": 10,
+   "f90_hi": 25,
+   "f120": 15,
+   "f120_lo": 10,
+   "f120_hi": 25,
+   "score30_mae": 4.4,
+   "score30_in10": 96,
+   "score30_in5": 82,
+   "score30_pairs": 1319,
+   "score60_mae": 4.4,
+   "score60_in10": 96,
+   "score60_in5": 81,
+   "score60_pairs": 1257,
+   "score90_mae": 4.4,
+   "score90_in10": 96,
+   "score90_in5": 81,
+   "score90_pairs": 1195,
+   "score120_mae": 4.4,
+   "score120_in10": 95,
+   "score120_in5": 83,
+   "score120_pairs": 1144,
+   "people": null,
+   "people_lo": 125,
+   "people_hi": 412,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Peter Pan's Flight",
    "now": 20,
    "trend30": 0,
@@ -163,7 +163,7 @@
    "f30": 15,
    "f30_lo": 10,
    "f30_hi": 20,
-   "f60": 15,
+   "f60": 10,
    "f60_lo": 5,
    "f60_hi": 20,
    "f90": 10,
@@ -171,7 +171,7 @@
    "f90_hi": 20,
    "f120": 10,
    "f120_lo": 5,
-   "f120_hi": 20,
+   "f120_hi": 15,
    "score30_mae": 5.2,
    "score30_in10": 92,
    "score30_in5": 75,
@@ -195,8 +195,8 @@
   },
   {
    "name": "Space Mountain",
-   "now": 15,
-   "trend30": 0,
+   "now": 20,
+   "trend30": 5,
    "why": {
     "lag60": 15,
     "lag120": 25,
@@ -213,10 +213,10 @@
    "f30_hi": 20,
    "f60": 15,
    "f60_lo": 5,
-   "f60_hi": 20,
-   "f90": 10,
+   "f60_hi": 25,
+   "f90": 15,
    "f90_lo": 5,
-   "f90_hi": 20,
+   "f90_hi": 25,
    "f120": 10,
    "f120_lo": 5,
    "f120_hi": 20,
@@ -237,8 +237,8 @@
    "score120_in5": 60,
    "score120_pairs": 1163,
    "people": null,
-   "people_lo": 90,
-   "people_hi": 300,
+   "people_lo": 120,
+   "people_hi": 400,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -267,7 +267,7 @@
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 15,
+   "f120_hi": 10,
    "score30_mae": 6.0,
    "score30_in10": 89,
    "score30_in5": 67,
@@ -354,13 +354,13 @@
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 10,
+   "f30_hi": 15,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 10,
+   "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 10,
@@ -1242,109 +1242,11 @@
    },
    {
     "t": "22:55",
-    "actual": 30,
+    "actual": 25,
     "p30": 30,
     "p60": 25,
     "p90": 35,
     "p120": 30
-   }
-  ],
-  "Seven Dwarfs Mine Train": [
-   {
-    "t": "18:55",
-    "closed": 1
-   },
-   {
-    "t": "19:10",
-    "closed": 1
-   },
-   {
-    "t": "19:25",
-    "closed": 1
-   },
-   {
-    "t": "19:40",
-    "closed": 1
-   },
-   {
-    "t": "19:55",
-    "closed": 1
-   },
-   {
-    "t": "20:10",
-    "actual": 40
-   },
-   {
-    "t": "20:25",
-    "actual": 20
-   },
-   {
-    "t": "20:40",
-    "actual": 40,
-    "p30": 40
-   },
-   {
-    "t": "20:55",
-    "actual": 30,
-    "p30": 30
-   },
-   {
-    "t": "21:10",
-    "actual": 40,
-    "p30": 35,
-    "p60": 40
-   },
-   {
-    "t": "21:25",
-    "actual": 30,
-    "p30": 25,
-    "p60": 30
-   },
-   {
-    "t": "21:40",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 45
-   },
-   {
-    "t": "21:55",
-    "actual": 30,
-    "p30": 25,
-    "p60": 25,
-    "p90": 30
-   },
-   {
-    "t": "22:10",
-    "actual": 30,
-    "p30": 25,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "22:25",
-    "actual": 30,
-    "p30": 25,
-    "p60": 30,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "22:40",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "22:55",
-    "actual": 30,
-    "p30": 25,
-    "p60": 30,
-    "p90": 25,
-    "p120": 15
    }
   ],
   "Jingle Cruise": [
@@ -1476,6 +1378,104 @@
     "p60": 20,
     "p90": 15,
     "p120": 20
+   }
+  ],
+  "Seven Dwarfs Mine Train": [
+   {
+    "t": "18:55",
+    "closed": 1
+   },
+   {
+    "t": "19:10",
+    "closed": 1
+   },
+   {
+    "t": "19:25",
+    "closed": 1
+   },
+   {
+    "t": "19:40",
+    "closed": 1
+   },
+   {
+    "t": "19:55",
+    "closed": 1
+   },
+   {
+    "t": "20:10",
+    "actual": 40
+   },
+   {
+    "t": "20:25",
+    "actual": 20
+   },
+   {
+    "t": "20:40",
+    "actual": 40,
+    "p30": 40
+   },
+   {
+    "t": "20:55",
+    "actual": 30,
+    "p30": 30
+   },
+   {
+    "t": "21:10",
+    "actual": 40,
+    "p30": 35,
+    "p60": 40
+   },
+   {
+    "t": "21:25",
+    "actual": 30,
+    "p30": 25,
+    "p60": 30
+   },
+   {
+    "t": "21:40",
+    "actual": 30,
+    "p30": 35,
+    "p60": 35,
+    "p90": 45
+   },
+   {
+    "t": "21:55",
+    "actual": 30,
+    "p30": 25,
+    "p60": 25,
+    "p90": 30
+   },
+   {
+    "t": "22:10",
+    "actual": 30,
+    "p30": 25,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "22:25",
+    "actual": 30,
+    "p30": 25,
+    "p60": 30,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "22:40",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "22:55",
+    "actual": 25,
+    "p30": 25,
+    "p60": 30,
+    "p90": 25,
+    "p120": 15
    }
   ],
   "Peter Pan's Flight": [
@@ -1733,7 +1733,7 @@
    },
    {
     "t": "22:55",
-    "actual": 15,
+    "actual": 20,
     "p30": 15,
     "p60": 15,
     "p90": 15,
@@ -3821,7 +3821,7 @@
  "today": {
   "date": "2026-12-11",
   "graded": 14403,
-  "exact": 53,
+  "exact": 52,
   "in5": 86,
   "in10": 96,
   "in15": 99,
