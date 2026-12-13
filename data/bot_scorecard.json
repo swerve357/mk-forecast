@@ -1,18 +1,16 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-13T19:32:37.403109+00:00",
+ "updated": "2026-12-13T19:37:33.615694+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
- "active_spells": {
-  "Haunted Mansion": "2026-12-13 13:40:00-05:00"
- },
- "decisions_open": 4,
+ "active_spells": {},
+ "decisions_open": 5,
  "graded_all": {
-  "n": 2001,
+  "n": 2000,
   "wins": 367,
   "losses": 848,
-  "ties": 786,
-  "mae_base": 4.16,
+  "ties": 785,
+  "mae_base": 4.15,
   "mae_shadow": 5.91
  },
  "by_type": {
@@ -25,16 +23,27 @@
    "mae_shadow": 6.85
   },
   "D2": {
-   "n": 1059,
+   "n": 1058,
    "wins": 88,
    "losses": 186,
-   "ties": 785,
-   "mae_base": 3.55,
-   "mae_shadow": 5.08
+   "ties": 784,
+   "mae_base": 3.53,
+   "mae_shadow": 5.06
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 1,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-3245",
+   "type": "D2",
+   "event_ride": "Haunted Mansion",
+   "ride": "Haunted Mansion",
+   "horizon": 30,
+   "base": 40.0,
+   "shadow": 45.0,
+   "reason": "reopened after 60 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
