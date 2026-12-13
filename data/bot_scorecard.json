@@ -1,13 +1,12 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-13T21:52:15.499228+00:00",
+ "updated": "2026-12-13T21:57:21.596491+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "Main Street Vehicles": "2026-12-13 16:05:00-05:00",
-  "Space Mountain": "2026-12-13 16:15:00-05:00"
+  "Main Street Vehicles": "2026-12-13 16:05:00-05:00"
  },
- "decisions_open": 0,
+ "decisions_open": 1,
  "graded_all": {
   "n": 2000,
   "wins": 367,
@@ -34,8 +33,19 @@
    "mae_shadow": 5.07
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 1,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-3246",
+   "type": "D2",
+   "event_ride": "Space Mountain",
+   "ride": "Space Mountain",
+   "horizon": 30,
+   "base": 40.0,
+   "shadow": 15.0,
+   "reason": "reopened after 45 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
