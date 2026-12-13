@@ -1,21 +1,15 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-13T13:57:34.719658+00:00",
+ "updated": "2026-12-13T14:01:50.709609+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-12 17:10:00-05:00",
-  "Country Bear Musical Jamboree": "2026-12-12 23:10:00-05:00",
   "Enchanted Tales with Belle": "2026-12-12 19:40:00-05:00",
-  "Main Street Vehicles": "2026-12-12 16:05:00-05:00",
-  "Monsters, Inc. Laugh Floor": "2026-12-12 22:10:00-05:00",
   "The Hall of Presidents": "2026-12-12 21:10:00-05:00",
-  "Under the Sea - Journey of The Little Mermaid": "2026-12-12 23:10:00-05:00",
-  "Walt Disney World Railroad - Fantasyland": "2026-12-12 18:40:00-05:00",
-  "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-12 18:40:00-05:00",
-  "Walt Disney's Enchanted Tiki Room": "2026-12-12 23:10:00-05:00"
+  "Under the Sea - Journey of The Little Mermaid": "2026-12-12 23:10:00-05:00"
  },
- "decisions_open": 4,
+ "decisions_open": 6,
  "graded_all": {
   "n": 2000,
   "wins": 360,
@@ -42,8 +36,29 @@
    "mae_shadow": 5.06
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 2,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-3202",
+   "type": "D2",
+   "event_ride": "Country Bear Musical Jamboree",
+   "ride": "Country Bear Musical Jamboree",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 595 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-3203",
+   "type": "D2",
+   "event_ride": "Monsters, Inc. Laugh Floor",
+   "ride": "Monsters, Inc. Laugh Floor",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 655 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
