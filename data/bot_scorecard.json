@@ -1,15 +1,14 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-13T14:57:28.626546+00:00",
+ "updated": "2026-12-13T15:01:50.148927+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-12 17:10:00-05:00",
   "Seven Dwarfs Mine Train": "2026-12-13 09:30:00-05:00",
-  "The Hall of Presidents": "2026-12-12 21:10:00-05:00",
   "Under the Sea - Journey of The Little Mermaid": "2026-12-12 23:10:00-05:00"
  },
- "decisions_open": 31,
+ "decisions_open": 32,
  "graded_all": {
   "n": 2000,
   "wins": 359,
@@ -36,8 +35,19 @@
    "mae_shadow": 5.07
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 1,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-3235",
+   "type": "D2",
+   "event_ride": "The Hall of Presidents",
+   "ride": "The Hall of Presidents",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 15.0,
+   "reason": "reopened after 775 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
