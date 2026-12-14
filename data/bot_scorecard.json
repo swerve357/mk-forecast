@@ -1,14 +1,14 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-14T15:52:46.492974+00:00",
+ "updated": "2026-12-14T15:57:20.918225+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-13 17:10:00-05:00",
   "Big Thunder Mountain Railroad": "2026-12-14 10:45:00-05:00",
   "Tomorrowland Transit Authority PeopleMover": "2026-12-14 09:15:00-05:00"
  },
- "decisions_open": 4,
+ "decisions_open": 7,
  "graded_all": {
   "n": 2000,
   "wins": 363,
@@ -35,8 +35,39 @@
    "mae_shadow": 5.09
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 3,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-3300",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Big Thunder Mountain Railroad (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3301",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 60,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Big Thunder Mountain Railroad (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3302",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 90,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Big Thunder Mountain Railroad (posted 40) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
