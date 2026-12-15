@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T23:27:17.043860+00:00",
- "last_sample": "2026-12-15T23:25:33+00:00",
- "samples": 448573,
+ "updated": "2026-12-15T23:32:25.673768+00:00",
+ "last_sample": "2026-12-15T23:30:36+00:00",
+ "samples": 448609,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -156,18 +156,18 @@
    }
   }
  },
- "lookback_debug": "log rows 25976; act (8215, 31) idx 2026-10-30 04:00:00+00:00..2026-12-15 23:00:00+00:00; slots 15; lookback rides 0; today graded 10689",
+ "lookback_debug": "log rows 25860; act (8215, 31) idx 2026-10-30 04:00:00+00:00..2026-12-15 23:00:00+00:00; slots 14; lookback rides 0; today graded 10689",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-15T23:27:19.038356+00:00",
-   "last_sample": "2026-12-15T23:25:33+00:00",
+   "updated": "2026-12-15T23:32:27.921352+00:00",
+   "last_sample": "2026-12-15T23:30:36+00:00",
    "samples": 401864,
    "history_samples": 0,
    "rides": [
     {
      "name": "Guardians of the Galaxy: Cosmic Rewind",
-     "now": 115,
-     "trend30": 50,
+     "now": 135,
+     "trend30": 70,
      "why": {
       "lag60": 65,
       "lag120": 70,
@@ -179,9 +179,9 @@
       "mins_open": 555,
       "mins_close": 165
      },
-     "f30": 115,
-     "f30_lo": 105,
-     "f30_hi": 125,
+     "f30": 135,
+     "f30_lo": 125,
+     "f30_hi": 145,
      "score30_mae": 10.6,
      "score30_in5": 42,
      "score30_in10": 66,
@@ -189,9 +189,9 @@
      "d30": 0,
      "d30_lo": -10,
      "d30_hi": 10,
-     "f60": 110,
-     "f60_lo": 95,
-     "f60_hi": 130,
+     "f60": 130,
+     "f60_lo": 115,
+     "f60_hi": 150,
      "score60_mae": 12.7,
      "score60_in5": 36,
      "score60_in10": 58,
@@ -199,9 +199,9 @@
      "d60": -5,
      "d60_lo": -15,
      "d60_hi": 20,
-     "f90": 105,
-     "f90_lo": 95,
-     "f90_hi": 125,
+     "f90": 125,
+     "f90_lo": 115,
+     "f90_hi": 145,
      "score90_mae": 13.0,
      "score90_in5": 37,
      "score90_in10": 59,
@@ -209,9 +209,9 @@
      "d90": -10,
      "d90_lo": -10,
      "d90_hi": 20,
-     "f120": 105,
-     "f120_lo": 95,
-     "f120_hi": 120,
+     "f120": 125,
+     "f120_lo": 115,
+     "f120_hi": 140,
      "score120_mae": 12.4,
      "score120_in5": 40,
      "score120_in10": 61,
@@ -224,7 +224,7 @@
     {
      "name": "Test Track",
      "now": 65,
-     "trend30": -10,
+     "trend30": -25,
      "why": {
       "lag60": null,
       "lag120": null,
@@ -6438,8 +6438,8 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-15T23:27:19.250512+00:00",
-   "last_sample": "2026-12-15T23:25:33+00:00",
+   "updated": "2026-12-15T23:32:28.162343+00:00",
+   "last_sample": "2026-12-15T23:30:36+00:00",
    "samples": 157651,
    "history_samples": 0,
    "rides": [
@@ -6560,7 +6560,7 @@
     {
      "name": "Slinky Dog Dash",
      "now": 40,
-     "trend30": 5,
+     "trend30": 0,
      "why": {
       "lag60": 30,
       "lag120": 45,
@@ -6616,8 +6616,8 @@
     },
     {
      "name": "The Twilight Zone\u2122 Tower of Terror",
-     "now": 35,
-     "trend30": 0,
+     "now": 40,
+     "trend30": 5,
      "why": {
       "lag60": 35,
       "lag120": 25,
@@ -6629,9 +6629,9 @@
       "mins_open": 555,
       "mins_close": 165
      },
-     "f30": 35,
-     "f30_lo": 15,
-     "f30_hi": 45,
+     "f30": 40,
+     "f30_lo": 20,
+     "f30_hi": 50,
      "score30_mae": 10.2,
      "score30_in5": 52,
      "score30_in10": 70,
@@ -6639,9 +6639,9 @@
      "d30": 0,
      "d30_lo": -20,
      "d30_hi": 10,
-     "f60": 30,
-     "f60_lo": 15,
-     "f60_hi": 45,
+     "f60": 35,
+     "f60_lo": 20,
+     "f60_hi": 50,
      "score60_mae": 10.8,
      "score60_in5": 50,
      "score60_in10": 69,
@@ -6649,9 +6649,9 @@
      "d60": -5,
      "d60_lo": -15,
      "d60_hi": 15,
-     "f90": 30,
-     "f90_lo": 15,
-     "f90_hi": 45,
+     "f90": 35,
+     "f90_lo": 20,
+     "f90_hi": 50,
      "score90_mae": 11.1,
      "score90_in5": 49,
      "score90_in10": 68,
@@ -6659,9 +6659,9 @@
      "d90": -5,
      "d90_lo": -15,
      "d90_hi": 15,
-     "f120": 25,
-     "f120_lo": 10,
-     "f120_hi": 45,
+     "f120": 30,
+     "f120_lo": 15,
+     "f120_hi": 50,
      "score120_mae": 11.4,
      "score120_in5": 46,
      "score120_in10": 65,
@@ -11076,8 +11076,8 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-15T23:27:19.444125+00:00",
-   "last_sample": "2026-12-15T23:25:33+00:00",
+   "updated": "2026-12-15T23:32:28.377756+00:00",
+   "last_sample": "2026-12-15T23:30:36+00:00",
    "samples": 194032,
    "history_samples": 0,
    "rides": [
@@ -11198,7 +11198,7 @@
     {
      "name": "Na'vi River Journey",
      "now": 10,
-     "trend30": 0,
+     "trend30": -5,
      "why": {
       "lag60": 10,
       "lag120": 10,
