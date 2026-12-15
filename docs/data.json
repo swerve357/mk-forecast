@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T21:12:42.908109+00:00",
- "last_sample": "2026-12-15T21:10:36+00:00",
- "samples": 447601,
+ "updated": "2026-12-15T21:17:14.227533+00:00",
+ "last_sample": "2026-12-15T21:15:42+00:00",
+ "samples": 447637,
  "history_samples": 11713,
  "rides": [
   {
    "name": "TRON Lightcycle / Run",
-   "now": 50,
-   "trend30": 15,
+   "now": 55,
+   "trend30": 20,
    "why": {
     "lag60": 30,
     "lag120": 30,
@@ -16,88 +16,40 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
-   "f30": 40,
+   "f30": 45,
    "f30_lo": 30,
-   "f30_hi": 55,
+   "f30_hi": 60,
    "f60": 40,
-   "f60_lo": 30,
-   "f60_hi": 55,
+   "f60_lo": 35,
+   "f60_hi": 60,
    "f90": 40,
    "f90_lo": 30,
-   "f90_hi": 50,
+   "f90_hi": 60,
    "f120": 35,
    "f120_lo": 30,
    "f120_hi": 55,
-   "score30_mae": 8.0,
-   "score30_in10": 80,
-   "score30_in5": 56,
-   "score30_pairs": 1404,
-   "score60_mae": 8.5,
-   "score60_in10": 76,
+   "score30_mae": 8.3,
+   "score30_in10": 79,
+   "score30_in5": 53,
+   "score30_pairs": 1405,
+   "score60_mae": 8.4,
+   "score60_in10": 77,
    "score60_in5": 53,
    "score60_pairs": 1344,
    "score90_mae": 8.5,
-   "score90_in10": 77,
-   "score90_in5": 51,
-   "score90_pairs": 1283,
-   "score120_mae": 8.9,
-   "score120_in10": 75,
-   "score120_in5": 49,
+   "score90_in10": 78,
+   "score90_in5": 50,
+   "score90_pairs": 1284,
+   "score120_mae": 8.6,
+   "score120_in10": 76,
+   "score120_in5": 52,
    "score120_pairs": 1227,
    "people": null,
-   "people_lo": 250,
-   "people_hi": 840,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Seven Dwarfs Mine Train",
-   "now": 35,
-   "trend30": 0,
-   "why": {
-    "lag60": 35,
-    "lag120": 35,
-    "lag_yday": 50,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
-   },
-   "f30": 35,
-   "f30_lo": 25,
-   "f30_hi": 45,
-   "f60": 35,
-   "f60_lo": 25,
-   "f60_hi": 45,
-   "f90": 35,
-   "f90_lo": 25,
-   "f90_hi": 40,
-   "f120": 30,
-   "f120_lo": 25,
-   "f120_hi": 40,
-   "score30_mae": 4.8,
-   "score30_in10": 94,
-   "score30_in5": 78,
-   "score30_pairs": 1283,
-   "score60_mae": 4.8,
-   "score60_in10": 93,
-   "score60_in5": 79,
-   "score60_pairs": 1211,
-   "score90_mae": 4.8,
-   "score90_in10": 92,
-   "score90_in5": 80,
-   "score90_pairs": 1136,
-   "score120_mae": 5.0,
-   "score120_in10": 93,
-   "score120_in5": 78,
-   "score120_pairs": 1082,
-   "people": null,
-   "people_lo": 175,
-   "people_hi": 578,
+   "people_lo": 275,
+   "people_hi": 924,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -107,93 +59,45 @@
    "why": {
     "lag60": 25,
     "lag120": 35,
-    "lag_yday": 50,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
-   },
-   "f30": 30,
-   "f30_lo": 20,
-   "f30_hi": 40,
-   "f60": 30,
-   "f60_lo": 25,
-   "f60_hi": 40,
-   "f90": 30,
-   "f90_lo": 25,
-   "f90_hi": 40,
-   "f120": 30,
-   "f120_lo": 20,
-   "f120_hi": 35,
-   "score30_mae": 5.3,
-   "score30_in10": 91,
-   "score30_in5": 74,
-   "score30_pairs": 1524,
-   "score60_mae": 5.2,
-   "score60_in10": 93,
-   "score60_in5": 74,
-   "score60_pairs": 1469,
-   "score90_mae": 5.7,
-   "score90_in10": 92,
-   "score90_in5": 70,
-   "score90_pairs": 1416,
-   "score120_mae": 5.9,
-   "score120_in10": 91,
-   "score120_in5": 69,
-   "score120_pairs": 1361,
-   "people": null,
-   "people_lo": 80,
-   "people_hi": 270,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "The Many Adventures of Winnie the Pooh",
-   "now": 25,
-   "trend30": 10,
-   "why": {
-    "lag60": 25,
-    "lag120": 20,
     "lag_yday": 45,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
-   "f30": 20,
-   "f30_lo": 15,
-   "f30_hi": 30,
-   "f60": 25,
-   "f60_lo": 15,
-   "f60_hi": 30,
-   "f90": 20,
-   "f90_lo": 15,
-   "f90_hi": 30,
-   "f120": 20,
-   "f120_lo": 10,
-   "f120_hi": 30,
-   "score30_mae": 5.7,
+   "f30": 30,
+   "f30_lo": 20,
+   "f30_hi": 40,
+   "f60": 30,
+   "f60_lo": 20,
+   "f60_hi": 40,
+   "f90": 30,
+   "f90_lo": 20,
+   "f90_hi": 40,
+   "f120": 30,
+   "f120_lo": 20,
+   "f120_hi": 35,
+   "score30_mae": 5.4,
    "score30_in10": 92,
-   "score30_in5": 70,
-   "score30_pairs": 1381,
-   "score60_mae": 5.6,
-   "score60_in10": 91,
-   "score60_in5": 72,
-   "score60_pairs": 1335,
-   "score90_mae": 5.7,
+   "score30_in5": 72,
+   "score30_pairs": 1525,
+   "score60_mae": 5.2,
+   "score60_in10": 93,
+   "score60_in5": 74,
+   "score60_pairs": 1469,
+   "score90_mae": 5.5,
    "score90_in10": 92,
    "score90_in5": 72,
-   "score90_pairs": 1290,
-   "score120_mae": 6.0,
-   "score120_in10": 89,
-   "score120_in5": 69,
-   "score120_pairs": 1232,
+   "score90_pairs": 1417,
+   "score120_mae": 5.7,
+   "score120_in10": 92,
+   "score120_in5": 70,
+   "score120_pairs": 1361,
    "people": null,
-   "people_lo": 75,
-   "people_hi": 250,
+   "people_lo": 80,
+   "people_hi": 270,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -202,14 +106,14 @@
    "trend30": -10,
    "why": {
     "lag60": 25,
-    "lag120": 25,
-    "lag_yday": 30,
+    "lag120": 30,
+    "lag_yday": 35,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 30,
    "f30_lo": 20,
@@ -219,27 +123,75 @@
    "f60_hi": 45,
    "f90": 30,
    "f90_lo": 20,
-   "f90_hi": 45,
+   "f90_hi": 40,
    "f120": 30,
    "f120_lo": 15,
    "f120_hi": 40,
    "score30_mae": 8.0,
    "score30_in10": 80,
-   "score30_in5": 55,
-   "score30_pairs": 1451,
-   "score60_mae": 8.1,
-   "score60_in10": 80,
-   "score60_in5": 55,
+   "score30_in5": 57,
+   "score30_pairs": 1452,
+   "score60_mae": 8.2,
+   "score60_in10": 79,
+   "score60_in5": 54,
    "score60_pairs": 1397,
-   "score90_mae": 8.0,
-   "score90_in10": 81,
-   "score90_in5": 54,
-   "score90_pairs": 1341,
-   "score120_mae": 8.0,
+   "score90_mae": 8.1,
+   "score90_in10": 80,
+   "score90_in5": 53,
+   "score90_pairs": 1342,
+   "score120_mae": 7.8,
    "score120_in10": 81,
-   "score120_in5": 55,
+   "score120_in5": 57,
    "score120_pairs": 1286,
    "people": null
+  },
+  {
+   "name": "Seven Dwarfs Mine Train",
+   "now": 25,
+   "trend30": -10,
+   "why": {
+    "lag60": 40,
+    "lag120": 40,
+    "lag_yday": 50,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 13,
+    "park_busy": 3,
+    "mins_open": 440,
+    "mins_close": 100
+   },
+   "f30": 35,
+   "f30_lo": 20,
+   "f30_hi": 45,
+   "f60": 35,
+   "f60_lo": 25,
+   "f60_hi": 40,
+   "f90": 35,
+   "f90_lo": 20,
+   "f90_hi": 40,
+   "f120": 30,
+   "f120_lo": 20,
+   "f120_hi": 40,
+   "score30_mae": 4.8,
+   "score30_in10": 94,
+   "score30_in5": 78,
+   "score30_pairs": 1284,
+   "score60_mae": 5.0,
+   "score60_in10": 93,
+   "score60_in5": 77,
+   "score60_pairs": 1211,
+   "score90_mae": 4.7,
+   "score90_in10": 93,
+   "score90_in5": 80,
+   "score90_pairs": 1137,
+   "score120_mae": 5.0,
+   "score120_in10": 93,
+   "score120_in5": 77,
+   "score120_pairs": 1082,
+   "people": null,
+   "people_lo": 125,
+   "people_hi": 412,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
    "name": "Walt Disney World Railroad - Main Street, U.S.A.",
@@ -253,8 +205,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 20,
    "f30_lo": 20,
@@ -271,19 +223,19 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 792,
+   "score30_pairs": 793,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 738,
+   "score60_pairs": 739,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 685,
+   "score90_pairs": 686,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
-   "score120_pairs": 631,
+   "score120_pairs": 632,
    "people": null
   },
   {
@@ -298,8 +250,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 20,
    "f30_lo": 20,
@@ -316,20 +268,68 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 792,
+   "score30_pairs": 793,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 738,
+   "score60_pairs": 739,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 685,
+   "score90_pairs": 686,
    "score120_mae": 0.2,
    "score120_in10": 100,
    "score120_in5": 100,
-   "score120_pairs": 631,
+   "score120_pairs": 632,
    "people": null
+  },
+  {
+   "name": "The Many Adventures of Winnie the Pooh",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": 25,
+    "lag120": 20,
+    "lag_yday": 45,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 13,
+    "park_busy": 3,
+    "mins_open": 440,
+    "mins_close": 100
+   },
+   "f30": 20,
+   "f30_lo": 10,
+   "f30_hi": 30,
+   "f60": 20,
+   "f60_lo": 10,
+   "f60_hi": 30,
+   "f90": 20,
+   "f90_lo": 5,
+   "f90_hi": 30,
+   "f120": 15,
+   "f120_lo": 5,
+   "f120_hi": 30,
+   "score30_mae": 5.9,
+   "score30_in10": 91,
+   "score30_in5": 68,
+   "score30_pairs": 1382,
+   "score60_mae": 5.6,
+   "score60_in10": 91,
+   "score60_in5": 73,
+   "score60_pairs": 1335,
+   "score90_mae": 5.8,
+   "score90_in10": 91,
+   "score90_in5": 70,
+   "score90_pairs": 1291,
+   "score120_mae": 5.9,
+   "score120_in10": 89,
+   "score120_in5": 70,
+   "score120_pairs": 1232,
+   "people": null,
+   "people_lo": 45,
+   "people_hi": 150,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
    "name": "The Hall of Presidents",
@@ -343,8 +343,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 15,
    "f30_lo": 15,
@@ -361,19 +361,19 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 831,
+   "score30_pairs": 832,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 783,
+   "score60_pairs": 784,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 735,
+   "score90_pairs": 736,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
-   "score120_pairs": 687,
+   "score120_pairs": 688,
    "people": null
   },
   {
@@ -388,36 +388,36 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 25,
    "f30_lo": 10,
    "f30_hi": 30,
-   "f60": 25,
+   "f60": 20,
    "f60_lo": 10,
    "f60_hi": 35,
-   "f90": 25,
+   "f90": 20,
    "f90_lo": 10,
-   "f90_hi": 35,
+   "f90_hi": 30,
    "f120": 20,
    "f120_lo": 10,
    "f120_hi": 35,
-   "score30_mae": 6.0,
+   "score30_mae": 6.1,
    "score30_in10": 88,
-   "score30_in5": 67,
-   "score30_pairs": 1530,
-   "score60_mae": 6.8,
-   "score60_in10": 85,
-   "score60_in5": 62,
+   "score30_in5": 68,
+   "score30_pairs": 1531,
+   "score60_mae": 6.6,
+   "score60_in10": 86,
+   "score60_in5": 63,
    "score60_pairs": 1475,
-   "score90_mae": 7.0,
+   "score90_mae": 6.9,
    "score90_in10": 84,
-   "score90_in5": 63,
-   "score90_pairs": 1419,
-   "score120_mae": 7.1,
+   "score90_in5": 62,
+   "score90_pairs": 1420,
+   "score120_mae": 7.3,
    "score120_in10": 84,
-   "score120_in5": 60,
+   "score120_in5": 59,
    "score120_pairs": 1365,
    "people": null,
    "people_lo": 100,
@@ -427,21 +427,21 @@
   {
    "name": "Big Thunder Mountain Railroad",
    "now": 15,
-   "trend30": 0,
+   "trend30": 5,
    "why": {
     "lag60": 20,
     "lag120": 10,
-    "lag_yday": 30,
+    "lag_yday": 25,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 15,
    "f30_lo": 10,
-   "f30_hi": 30,
+   "f30_hi": 25,
    "f60": 15,
    "f60_lo": 5,
    "f60_hi": 25,
@@ -454,18 +454,18 @@
    "score30_mae": 5.9,
    "score30_in10": 89,
    "score30_in5": 68,
-   "score30_pairs": 1331,
+   "score30_pairs": 1332,
    "score60_mae": 5.9,
    "score60_in10": 89,
    "score60_in5": 69,
    "score60_pairs": 1264,
-   "score90_mae": 6.4,
+   "score90_mae": 6.3,
    "score90_in10": 89,
-   "score90_in5": 64,
-   "score90_pairs": 1211,
-   "score120_mae": 6.5,
+   "score90_in5": 65,
+   "score90_pairs": 1212,
+   "score120_mae": 6.6,
    "score120_in10": 87,
-   "score120_in5": 65,
+   "score120_in5": 64,
    "score120_pairs": 1172,
    "people": null,
    "people_lo": 105,
@@ -484,11 +484,11 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 15,
-   "f30_lo": 10,
+   "f30_lo": 5,
    "f30_hi": 20,
    "f60": 15,
    "f60_lo": 10,
@@ -498,23 +498,23 @@
    "f90_hi": 20,
    "f120": 10,
    "f120_lo": 5,
-   "f120_hi": 15,
+   "f120_hi": 20,
    "score30_mae": 4.4,
    "score30_in10": 92,
-   "score30_in5": 79,
-   "score30_pairs": 809,
+   "score30_in5": 78,
+   "score30_pairs": 810,
    "score60_mae": 5.2,
-   "score60_in10": 90,
+   "score60_in10": 91,
    "score60_in5": 75,
-   "score60_pairs": 756,
-   "score90_mae": 5.8,
-   "score90_in10": 90,
-   "score90_in5": 70,
-   "score90_pairs": 702,
+   "score60_pairs": 757,
+   "score90_mae": 5.9,
+   "score90_in10": 92,
+   "score90_in5": 71,
+   "score90_pairs": 703,
    "score120_mae": 5.8,
    "score120_in10": 90,
-   "score120_in5": 70,
-   "score120_pairs": 649,
+   "score120_in5": 69,
+   "score120_pairs": 650,
    "people": null
   },
   {
@@ -529,11 +529,11 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 13,
-   "f30_lo": 10,
+   "f30_lo": 15,
    "f30_hi": 20,
    "f60": 13,
    "f60_lo": 10,
@@ -545,20 +545,20 @@
    "f120_lo": 10,
    "f120_hi": 20,
    "score30_mae": 3.7,
-   "score30_in10": 96,
+   "score30_in10": 95,
    "score30_in5": 81,
-   "score30_pairs": 1423,
-   "score60_mae": 3.9,
+   "score30_pairs": 1424,
+   "score60_mae": 4.0,
    "score60_in10": 96,
    "score60_in5": 81,
    "score60_pairs": 1365,
    "score90_mae": 4.2,
-   "score90_in10": 95,
+   "score90_in10": 96,
    "score90_in5": 79,
-   "score90_pairs": 1309,
-   "score120_mae": 4.1,
+   "score90_pairs": 1310,
+   "score120_mae": 4.2,
    "score120_in10": 96,
-   "score120_in5": 80,
+   "score120_in5": 79,
    "score120_pairs": 1255,
    "people": null,
    "people_lo": 104,
@@ -577,8 +577,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 10,
    "f30_lo": 10,
@@ -595,19 +595,19 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 878,
+   "score30_pairs": 879,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 834,
+   "score60_pairs": 835,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 792,
+   "score90_pairs": 793,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
-   "score120_pairs": 750,
+   "score120_pairs": 751,
    "people": null
   },
   {
@@ -622,8 +622,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 10,
    "f30_lo": 10,
@@ -640,19 +640,19 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 1116,
+   "score30_pairs": 1117,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
-   "score60_pairs": 1062,
+   "score60_pairs": 1063,
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 1009,
+   "score90_pairs": 1010,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
-   "score120_pairs": 955,
+   "score120_pairs": 956,
    "people": null
   },
   {
@@ -667,12 +667,12 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 10,
    "f30_lo": 10,
-   "f30_hi": 15,
+   "f30_hi": 10,
    "f60": 10,
    "f60_lo": 10,
    "f60_hi": 10,
@@ -681,23 +681,23 @@
    "f90_hi": 10,
    "f120": 10,
    "f120_lo": 10,
-   "f120_hi": 10,
+   "f120_hi": 15,
    "score30_mae": 1.3,
    "score30_in10": 99,
    "score30_in5": 96,
-   "score30_pairs": 1187,
+   "score30_pairs": 1188,
    "score60_mae": 1.8,
    "score60_in10": 99,
    "score60_in5": 95,
-   "score60_pairs": 1133,
-   "score90_mae": 2.2,
+   "score60_pairs": 1134,
+   "score90_mae": 2.1,
    "score90_in10": 99,
    "score90_in5": 94,
-   "score90_pairs": 1080,
+   "score90_pairs": 1081,
    "score120_mae": 2.4,
    "score120_in10": 98,
    "score120_in5": 94,
-   "score120_pairs": 1026,
+   "score120_pairs": 1027,
    "people": null
   },
   {
@@ -712,8 +712,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 10,
    "f30_lo": 10,
@@ -730,15 +730,15 @@
    "score30_mae": 0.1,
    "score30_in10": 100,
    "score30_in5": 99,
-   "score30_pairs": 1297,
+   "score30_pairs": 1298,
    "score60_mae": 0.1,
    "score60_in10": 100,
    "score60_in5": 99,
-   "score60_pairs": 1219,
+   "score60_pairs": 1220,
    "score90_mae": 0.1,
    "score90_in10": 100,
    "score90_in5": 99,
-   "score90_pairs": 1156,
+   "score90_pairs": 1157,
    "score120_mae": 0.1,
    "score120_in10": 100,
    "score120_in5": 100,
@@ -746,23 +746,71 @@
    "people": null
   },
   {
-   "name": "Mad Tea Party",
-   "now": 5,
-   "trend30": 0,
+   "name": "Tomorrowland Speedway",
+   "now": 10,
+   "trend30": 5,
    "why": {
-    "lag60": 0,
+    "lag60": 5,
     "lag120": 5,
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
+   },
+   "f30": 10,
+   "f30_lo": 5,
+   "f30_hi": 15,
+   "f60": 10,
+   "f60_lo": 5,
+   "f60_hi": 15,
+   "f90": 10,
+   "f90_lo": 5,
+   "f90_hi": 15,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 15,
+   "score30_mae": 3.5,
+   "score30_in10": 98,
+   "score30_in5": 87,
+   "score30_pairs": 1502,
+   "score60_mae": 3.8,
+   "score60_in10": 99,
+   "score60_in5": 86,
+   "score60_pairs": 1455,
+   "score90_mae": 3.8,
+   "score90_in10": 99,
+   "score90_in5": 87,
+   "score90_pairs": 1402,
+   "score120_mae": 3.8,
+   "score120_in10": 99,
+   "score120_in5": 87,
+   "score120_pairs": 1346,
+   "people": null,
+   "people_lo": 37,
+   "people_hi": 130,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Mad Tea Party",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": 5,
+    "lag120": 5,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 13,
+    "park_busy": 3,
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 10,
+   "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
@@ -775,18 +823,18 @@
    "score30_mae": 2.2,
    "score30_in10": 99,
    "score30_in5": 94,
-   "score30_pairs": 1522,
-   "score60_mae": 2.2,
-   "score60_in10": 99,
+   "score30_pairs": 1523,
+   "score60_mae": 2.3,
+   "score60_in10": 100,
    "score60_in5": 93,
    "score60_pairs": 1471,
-   "score90_mae": 2.6,
-   "score90_in10": 99,
+   "score90_mae": 2.5,
+   "score90_in10": 100,
    "score90_in5": 93,
-   "score90_pairs": 1413,
-   "score120_mae": 2.9,
-   "score120_in10": 100,
-   "score120_in5": 91,
+   "score90_pairs": 1414,
+   "score120_mae": 2.8,
+   "score120_in10": 99,
+   "score120_in5": 92,
    "score120_pairs": 1356,
    "people": null,
    "people_lo": 17,
@@ -805,8 +853,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -823,15 +871,15 @@
    "score30_mae": 1.1,
    "score30_in10": 99,
    "score30_in5": 97,
-   "score30_pairs": 1415,
+   "score30_pairs": 1416,
    "score60_mae": 1.9,
-   "score60_in10": 97,
+   "score60_in10": 98,
    "score60_in5": 94,
    "score60_pairs": 1355,
    "score90_mae": 2.3,
    "score90_in10": 98,
    "score90_in5": 92,
-   "score90_pairs": 1299,
+   "score90_pairs": 1300,
    "score120_mae": 2.6,
    "score120_in10": 97,
    "score120_in5": 90,
@@ -853,8 +901,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -871,7 +919,7 @@
    "score30_mae": 0.0,
    "score30_in10": 100,
    "score30_in5": 100,
-   "score30_pairs": 1228,
+   "score30_pairs": 1229,
    "score60_mae": 0.0,
    "score60_in10": 100,
    "score60_in5": 100,
@@ -879,7 +927,7 @@
    "score90_mae": 0.0,
    "score90_in10": 100,
    "score90_in5": 100,
-   "score90_pairs": 1134,
+   "score90_pairs": 1135,
    "score120_mae": 0.0,
    "score120_in10": 100,
    "score120_in5": 100,
@@ -898,37 +946,37 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 10,
-   "f60": 5,
+   "f60": 10,
    "f60_lo": 5,
    "f60_hi": 15,
-   "f90": 5,
+   "f90": 10,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 10,
-   "score30_mae": 3.1,
+   "f120_hi": 15,
+   "score30_mae": 3.2,
    "score30_in10": 97,
-   "score30_in5": 87,
-   "score30_pairs": 1185,
-   "score60_mae": 3.2,
+   "score30_in5": 86,
+   "score30_pairs": 1186,
+   "score60_mae": 3.1,
    "score60_in10": 98,
-   "score60_in5": 88,
+   "score60_in5": 87,
    "score60_pairs": 1112,
-   "score90_mae": 3.6,
+   "score90_mae": 3.7,
    "score90_in10": 97,
    "score90_in5": 84,
-   "score90_pairs": 1042,
+   "score90_pairs": 1043,
    "score120_mae": 3.9,
    "score120_in10": 97,
    "score120_in5": 84,
-   "score120_pairs": 986,
+   "score120_pairs": 987,
    "people": null,
    "people_lo": 47,
    "people_hi": 160,
@@ -941,13 +989,13 @@
    "why": {
     "lag60": 5,
     "lag120": 5,
-    "lag_yday": 15,
+    "lag_yday": 20,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -963,19 +1011,19 @@
    "f120_hi": 10,
    "score30_mae": 3.5,
    "score30_in10": 93,
-   "score30_in5": 82,
-   "score30_pairs": 1484,
-   "score60_mae": 3.9,
-   "score60_in10": 93,
-   "score60_in5": 79,
+   "score30_in5": 81,
+   "score30_pairs": 1485,
+   "score60_mae": 3.8,
+   "score60_in10": 94,
+   "score60_in5": 80,
    "score60_pairs": 1428,
-   "score90_mae": 4.1,
+   "score90_mae": 4.2,
    "score90_in10": 92,
    "score90_in5": 78,
-   "score90_pairs": 1372,
+   "score90_pairs": 1373,
    "score120_mae": 4.4,
    "score120_in10": 91,
-   "score120_in5": 77,
+   "score120_in5": 78,
    "score120_pairs": 1317,
    "people": null,
    "people_lo": 33,
@@ -994,37 +1042,37 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 10,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 10,
+   "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 10,
+   "f120_hi": 15,
    "score30_mae": 4.1,
    "score30_in10": 91,
-   "score30_in5": 80,
-   "score30_pairs": 502,
-   "score60_mae": 6.2,
-   "score60_in10": 86,
-   "score60_in5": 58,
-   "score60_pairs": 481,
+   "score30_in5": 81,
+   "score30_pairs": 503,
+   "score60_mae": 5.8,
+   "score60_in10": 87,
+   "score60_in5": 62,
+   "score60_pairs": 482,
    "score90_mae": 6.4,
    "score90_in10": 83,
-   "score90_in5": 56,
-   "score90_pairs": 457,
-   "score120_mae": 7.5,
-   "score120_in10": 82,
-   "score120_in5": 51,
-   "score120_pairs": 433,
+   "score90_in5": 58,
+   "score90_pairs": 458,
+   "score120_mae": 8.0,
+   "score120_in10": 80,
+   "score120_in5": 49,
+   "score120_pairs": 434,
    "people": null,
    "people_lo": 27,
    "people_hi": 90,
@@ -1042,35 +1090,35 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 10,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 10,
+   "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 10,
+   "f90_hi": 15,
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 15,
    "score30_mae": 3.0,
-   "score30_in10": 95,
+   "score30_in10": 96,
    "score30_in5": 85,
-   "score30_pairs": 1510,
-   "score60_mae": 3.3,
+   "score30_pairs": 1511,
+   "score60_mae": 3.4,
    "score60_in10": 96,
    "score60_in5": 84,
    "score60_pairs": 1462,
-   "score90_mae": 3.4,
-   "score90_in10": 96,
-   "score90_in5": 83,
-   "score90_pairs": 1409,
+   "score90_mae": 3.7,
+   "score90_in10": 95,
+   "score90_in5": 82,
+   "score90_pairs": 1410,
    "score120_mae": 3.7,
-   "score120_in10": 94,
+   "score120_in10": 93,
    "score120_in5": 82,
    "score120_pairs": 1354,
    "people": null,
@@ -1090,12 +1138,12 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 10,
+   "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
@@ -1108,18 +1156,18 @@
    "score30_mae": 2.7,
    "score30_in10": 98,
    "score30_in5": 89,
-   "score30_pairs": 1478,
-   "score60_mae": 3.0,
+   "score30_pairs": 1479,
+   "score60_mae": 3.1,
    "score60_in10": 98,
    "score60_in5": 89,
    "score60_pairs": 1427,
-   "score90_mae": 3.1,
+   "score90_mae": 3.2,
    "score90_in10": 98,
-   "score90_in5": 88,
-   "score90_pairs": 1377,
-   "score120_mae": 3.3,
+   "score90_in5": 87,
+   "score90_pairs": 1378,
+   "score120_mae": 3.4,
    "score120_in10": 98,
-   "score120_in5": 87,
+   "score120_in5": 86,
    "score120_pairs": 1322,
    "people": null,
    "people_lo": 12,
@@ -1138,8 +1186,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -1152,22 +1200,22 @@
    "f90_hi": 10,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 10,
+   "f120_hi": 5,
    "score30_mae": 2.1,
    "score30_in10": 96,
    "score30_in5": 90,
-   "score30_pairs": 1453,
-   "score60_mae": 2.4,
+   "score30_pairs": 1454,
+   "score60_mae": 2.3,
    "score60_in10": 98,
    "score60_in5": 91,
    "score60_pairs": 1401,
-   "score90_mae": 2.6,
+   "score90_mae": 2.5,
    "score90_in10": 99,
-   "score90_in5": 90,
-   "score90_pairs": 1346,
-   "score120_mae": 2.6,
-   "score120_in10": 100,
-   "score120_in5": 91,
+   "score90_in5": 92,
+   "score90_pairs": 1347,
+   "score120_mae": 2.5,
+   "score120_in10": 99,
+   "score120_in5": 93,
    "score120_pairs": 1291,
    "people": null,
    "people_lo": 8,
@@ -1186,36 +1234,36 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 15,
-   "f60": 5,
+   "f60": 15,
    "f60_lo": 5,
    "f60_hi": 20,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 20,
+   "f90_hi": 25,
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 25,
-   "score30_mae": 6.3,
-   "score30_in10": 87,
+   "score30_mae": 6.5,
+   "score30_in10": 85,
    "score30_in5": 65,
-   "score30_pairs": 1341,
-   "score60_mae": 6.6,
+   "score30_pairs": 1342,
+   "score60_mae": 6.7,
    "score60_in10": 87,
-   "score60_in5": 62,
+   "score60_in5": 61,
    "score60_pairs": 1257,
-   "score90_mae": 6.8,
-   "score90_in10": 84,
-   "score90_in5": 59,
-   "score90_pairs": 1191,
-   "score120_mae": 7.3,
-   "score120_in10": 82,
-   "score120_in5": 58,
+   "score90_mae": 7.0,
+   "score90_in10": 86,
+   "score90_in5": 58,
+   "score90_pairs": 1192,
+   "score120_mae": 7.4,
+   "score120_in10": 83,
+   "score120_in5": 55,
    "score120_pairs": 1128,
    "people": null,
    "people_lo": 30,
@@ -1229,13 +1277,13 @@
    "why": {
     "lag60": 5,
     "lag120": 5,
-    "lag_yday": 15,
+    "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -1245,77 +1293,29 @@
    "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 15,
+   "f90_hi": 20,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 15,
+   "f120_hi": 20,
    "score30_mae": 4.2,
    "score30_in10": 90,
    "score30_in5": 78,
-   "score30_pairs": 1498,
-   "score60_mae": 4.6,
+   "score30_pairs": 1499,
+   "score60_mae": 4.7,
    "score60_in10": 92,
-   "score60_in5": 74,
+   "score60_in5": 73,
    "score60_pairs": 1448,
    "score90_mae": 5.1,
-   "score90_in10": 90,
+   "score90_in10": 91,
    "score90_in5": 73,
-   "score90_pairs": 1396,
-   "score120_mae": 5.1,
+   "score90_pairs": 1397,
+   "score120_mae": 5.0,
    "score120_in10": 91,
-   "score120_in5": 75,
+   "score120_in5": 76,
    "score120_pairs": 1341,
    "people": null,
    "people_lo": 29,
    "people_hi": 38,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
-   "name": "Tomorrowland Speedway",
-   "now": 5,
-   "trend30": 0,
-   "why": {
-    "lag60": 5,
-    "lag120": 5,
-    "lag_yday": 5,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 13,
-    "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
-   },
-   "f30": 5,
-   "f30_lo": 5,
-   "f30_hi": 10,
-   "f60": 5,
-   "f60_lo": 5,
-   "f60_hi": 10,
-   "f90": 5,
-   "f90_lo": 5,
-   "f90_hi": 10,
-   "f120": 5,
-   "f120_lo": 5,
-   "f120_hi": 15,
-   "score30_mae": 3.5,
-   "score30_in10": 98,
-   "score30_in5": 87,
-   "score30_pairs": 1501,
-   "score60_mae": 3.8,
-   "score60_in10": 99,
-   "score60_in5": 86,
-   "score60_pairs": 1455,
-   "score90_mae": 3.9,
-   "score90_in10": 98,
-   "score90_in5": 86,
-   "score90_pairs": 1401,
-   "score120_mae": 3.8,
-   "score120_in10": 99,
-   "score120_in5": 86,
-   "score120_pairs": 1346,
-   "people": null,
-   "people_lo": 18,
-   "people_hi": 65,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -1324,18 +1324,18 @@
    "trend30": 0,
    "why": {
     "lag60": 5,
-    "lag120": 5,
+    "lag120": 10,
     "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
-   "f30_hi": 10,
+   "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
    "f60_hi": 10,
@@ -1348,16 +1348,16 @@
    "score30_mae": 3.2,
    "score30_in10": 97,
    "score30_in5": 86,
-   "score30_pairs": 1511,
+   "score30_pairs": 1512,
    "score60_mae": 3.4,
-   "score60_in10": 96,
-   "score60_in5": 85,
+   "score60_in10": 97,
+   "score60_in5": 86,
    "score60_pairs": 1454,
    "score90_mae": 3.7,
    "score90_in10": 96,
    "score90_in5": 84,
-   "score90_pairs": 1398,
-   "score120_mae": 3.8,
+   "score90_pairs": 1399,
+   "score120_mae": 3.7,
    "score120_in10": 95,
    "score120_in5": 85,
    "score120_pairs": 1344,
@@ -1373,13 +1373,13 @@
    "why": {
     "lag60": 5,
     "lag120": 5,
-    "lag_yday": 15,
+    "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": 435,
-    "mins_close": 105
+    "mins_open": 440,
+    "mins_close": 100
    },
    "f30": 5,
    "f30_lo": 5,
@@ -1392,23 +1392,23 @@
    "f90_hi": 10,
    "f120": 5,
    "f120_lo": 5,
-   "f120_hi": 10,
+   "f120_hi": 15,
    "score30_mae": 2.8,
    "score30_in10": 95,
    "score30_in5": 86,
-   "score30_pairs": 1319,
+   "score30_pairs": 1320,
    "score60_mae": 3.4,
    "score60_in10": 98,
-   "score60_in5": 84,
-   "score60_pairs": 1239,
+   "score60_in5": 85,
+   "score60_pairs": 1240,
    "score90_mae": 3.5,
    "score90_in10": 99,
-   "score90_in5": 83,
-   "score90_pairs": 1165,
-   "score120_mae": 3.7,
+   "score90_in5": 84,
+   "score90_pairs": 1166,
+   "score120_mae": 3.5,
    "score120_in10": 99,
    "score120_in5": 84,
-   "score120_pairs": 1119,
+   "score120_pairs": 1120,
    "people": null,
    "people_lo": 267,
    "people_hi": 300,
@@ -1417,69 +1417,44 @@
  ],
  "metrics": {
   "30": {
-   "available_pairs": 187382,
+   "available_pairs": 187412,
    "train_rows": 149280,
-   "test_rows": 37976,
+   "test_rows": 38006,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 3.4,
    "rmse": 6.1,
    "within10": 94,
    "within5": 83,
-   "mape_ge20": 17.5,
+   "mape_ge20": 17.7,
    "bias": 0.1,
    "baseline_mae": 4.3,
    "baseline_mape_ge20": 23.0,
-   "improvement_pct": 20.8,
+   "improvement_pct": 20.0,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
     "ride_code",
     "hour_cos",
-    "park_mean",
     "diff_30",
+    "park_mean",
     "lag_60"
    ],
    "gate_tau": 0.7
   },
   "60": {
-   "available_pairs": 178855,
-   "train_rows": 142436,
-   "test_rows": 36297,
+   "available_pairs": 178885,
+   "train_rows": 142457,
+   "test_rows": 36307,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 3.7,
    "rmse": 6.2,
    "within10": 94,
    "within5": 82,
-   "mape_ge20": 17.7,
-   "bias": 0.4,
+   "mape_ge20": 17.6,
+   "bias": 0.5,
    "baseline_mae": 5.2,
-   "baseline_mape_ge20": 26.3,
+   "baseline_mape_ge20": 26.2,
    "improvement_pct": 29.7,
-   "evaluation": "chronological holdout with horizon embargo",
-   "top_features": [
-    "wait",
-    "ride_code",
-    "hour_cos",
-    "hour_sin",
-    "diff_30",
-    "lag_60"
-   ],
-   "gate_tau": 0.6
-  },
-  "90": {
-   "available_pairs": 170808,
-   "train_rows": 135909,
-   "test_rows": 34649,
-   "model": "gradient boosting (delta+round5 + change gate)",
-   "mae": 3.9,
-   "rmse": 6.3,
-   "within10": 94,
-   "within5": 81,
-   "mape_ge20": 18.2,
-   "bias": 0.7,
-   "baseline_mae": 5.8,
-   "baseline_mape_ge20": 28.8,
-   "improvement_pct": 33.9,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
@@ -1491,20 +1466,20 @@
    ],
    "gate_tau": 0.6
   },
-  "120": {
-   "available_pairs": 163217,
-   "train_rows": 129733,
-   "test_rows": 33092,
+  "90": {
+   "available_pairs": 170838,
+   "train_rows": 135909,
+   "test_rows": 34679,
    "model": "gradient boosting (delta+round5 + change gate)",
-   "mae": 4.0,
-   "rmse": 6.5,
-   "within10": 93,
-   "within5": 80,
-   "mape_ge20": 18.5,
-   "bias": 0.9,
-   "baseline_mae": 6.4,
-   "baseline_mape_ge20": 30.9,
-   "improvement_pct": 37.0,
+   "mae": 3.9,
+   "rmse": 6.3,
+   "within10": 94,
+   "within5": 81,
+   "mape_ge20": 18.0,
+   "bias": 0.8,
+   "baseline_mae": 5.8,
+   "baseline_mape_ge20": 28.8,
+   "improvement_pct": 33.6,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
@@ -1513,6 +1488,31 @@
     "hour_sin",
     "mins_to_party_start",
     "diff_30"
+   ],
+   "gate_tau": 0.5
+  },
+  "120": {
+   "available_pairs": 163247,
+   "train_rows": 129757,
+   "test_rows": 33102,
+   "model": "gradient boosting (delta+round5 + change gate)",
+   "mae": 4.0,
+   "rmse": 6.5,
+   "within10": 93,
+   "within5": 80,
+   "mape_ge20": 18.4,
+   "bias": 0.9,
+   "baseline_mae": 6.4,
+   "baseline_mape_ge20": 30.9,
+   "improvement_pct": 37.3,
+   "evaluation": "chronological holdout with horizon embargo",
+   "top_features": [
+    "wait",
+    "ride_code",
+    "hour_cos",
+    "hour_sin",
+    "diff_30",
+    "mins_to_party_start"
    ],
    "gate_tau": 0.6
   }
@@ -1531,243 +1531,79 @@
  "lookback": {
   "TRON Lightcycle / Run": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 40
-   },
-   {
-    "t": "12:30",
-    "actual": 35,
-    "p30": 40,
-    "p60": 35,
-    "p90": 35,
-    "p120": 40
-   },
-   {
-    "t": "12:45",
-    "actual": 30,
-    "p30": 30,
-    "p60": 35,
-    "p90": 35,
-    "p120": 40
-   },
-   {
-    "t": "13:00",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "13:15",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "13:30",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "13:45",
-    "actual": 35,
-    "p30": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "14:00",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "14:15",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "14:30",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "14:45",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "15:00",
-    "actual": 30,
-    "p30": 35,
-    "p60": 35,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "15:15",
-    "actual": 30,
-    "p30": 30,
-    "p60": 35,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "15:30",
-    "actual": 35,
-    "p30": 30,
-    "p60": 35,
-    "p90": 35,
-    "p120": 30
-   },
-   {
-    "t": "15:45",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "16:00",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "16:15",
-    "actual": 50,
-    "p30": 30,
-    "p60": 30,
-    "p90": 35,
-    "p120": 30
-   }
-  ],
-  "Seven Dwarfs Mine Train": [
-   {
-    "t": "12:15",
-    "actual": 40,
-    "p30": 40,
-    "p60": 35
-   },
-   {
-    "t": "12:30",
-    "actual": 40,
-    "p30": 40,
-    "p60": 35
-   },
-   {
-    "t": "12:45",
-    "actual": 20,
-    "p30": 40,
-    "p60": 35,
-    "p90": 40
-   },
-   {
-    "t": "13:00",
-    "actual": 40,
-    "p30": 40,
-    "p60": 35,
-    "p90": 35
-   },
-   {
-    "t": "13:15",
-    "actual": 40,
     "p30": 35,
     "p60": 40,
     "p90": 35,
-    "p120": 35
+    "p120": 40
    },
    {
-    "t": "13:30",
+    "t": "12:35",
+    "actual": 35,
+    "p30": 40,
+    "p60": 35,
+    "p90": 35,
+    "p120": 40
+   },
+   {
+    "t": "12:50",
     "actual": 30,
-    "p30": 30,
-    "p60": 40,
+    "p30": 35,
+    "p60": 35,
     "p90": 35,
     "p120": 35
    },
    {
-    "t": "13:45",
+    "t": "13:05",
+    "actual": 30,
+    "p30": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "13:20",
+    "actual": 30,
+    "p30": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 40
+   },
+   {
+    "t": "13:35",
+    "actual": 35,
+    "p30": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "13:50",
+    "actual": 35,
+    "p30": 35,
+    "p60": 30,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "14:05",
+    "actual": 35,
+    "p30": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "14:20",
     "actual": 30,
     "p30": 30,
-    "p60": 35,
-    "p90": 35,
-    "p120": 35
-   },
-   {
-    "t": "14:00",
-    "actual": 35,
-    "p30": 35,
     "p60": 30,
     "p90": 35,
     "p120": 35
    },
    {
-    "t": "14:15",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "14:30",
-    "actual": 35,
-    "p30": 35,
-    "p60": 35,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "14:45",
-    "actual": 35,
-    "p30": 35,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "15:00",
-    "actual": 35,
-    "p30": 30,
-    "p60": 35,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "15:15",
-    "actual": 35,
-    "p30": 35,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "15:30",
+    "t": "14:35",
     "actual": 30,
     "p30": 35,
     "p60": 35,
@@ -1775,7 +1611,47 @@
     "p120": 35
    },
    {
-    "t": "15:45",
+    "t": "14:50",
+    "actual": 30,
+    "p30": 35,
+    "p60": 35,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "15:05",
+    "actual": 30,
+    "p30": 35,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "15:20",
+    "actual": 30,
+    "p30": 30,
+    "p60": 35,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "15:35",
+    "actual": 35,
+    "p30": 30,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "15:50",
+    "actual": 35,
+    "p30": 30,
+    "p60": 35,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "16:05",
     "actual": 35,
     "p30": 35,
     "p60": 30,
@@ -1783,65 +1659,33 @@
     "p120": 35
    },
    {
-    "t": "16:00",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "16:15",
-    "actual": 35,
+    "t": "16:20",
+    "actual": 55,
     "p30": 35,
-    "p60": 30,
-    "p90": 30,
+    "p60": 35,
+    "p90": 35,
     "p120": 30
    }
   ],
   "Peter Pan's Flight": [
    {
-    "t": "12:15",
-    "actual": 35,
+    "t": "12:20",
+    "actual": 30,
     "p30": 30,
     "p60": 30,
-    "p90": 35,
+    "p90": 30,
     "p120": 35
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 30,
     "p30": 25,
     "p60": 30,
     "p90": 35,
-    "p120": 35
+    "p120": 30
    },
    {
-    "t": "12:45",
-    "actual": 30,
-    "p30": 35,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "13:00",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "13:15",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "13:30",
+    "t": "12:50",
     "actual": 30,
     "p30": 30,
     "p60": 30,
@@ -1849,7 +1693,31 @@
     "p120": 30
    },
    {
-    "t": "13:45",
+    "t": "13:05",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 25
+   },
+   {
+    "t": "13:20",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "13:35",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "13:50",
     "actual": 40,
     "p30": 30,
     "p60": 30,
@@ -1857,15 +1725,7 @@
     "p120": 30
    },
    {
-    "t": "14:00",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "14:15",
+    "t": "14:05",
     "actual": 35,
     "p30": 30,
     "p60": 30,
@@ -1873,7 +1733,15 @@
     "p120": 30
    },
    {
-    "t": "14:30",
+    "t": "14:20",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "14:35",
     "actual": 30,
     "p30": 30,
     "p60": 30,
@@ -1881,31 +1749,23 @@
     "p120": 30
    },
    {
-    "t": "14:45",
-    "actual": 25,
-    "p30": 35,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "15:00",
+    "t": "14:50",
     "actual": 30,
     "p30": 35,
-    "p60": 35,
+    "p60": 30,
     "p90": 30,
     "p120": 35
    },
    {
-    "t": "15:15",
-    "actual": 25,
+    "t": "15:05",
+    "actual": 30,
     "p30": 35,
     "p60": 35,
     "p90": 30,
     "p120": 30
    },
    {
-    "t": "15:30",
+    "t": "15:20",
     "actual": 25,
     "p30": 30,
     "p60": 35,
@@ -1913,7 +1773,23 @@
     "p120": 30
    },
    {
-    "t": "15:45",
+    "t": "15:35",
+    "actual": 25,
+    "p30": 30,
+    "p60": 35,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "15:50",
+    "actual": 30,
+    "p30": 25,
+    "p60": 30,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "16:05",
     "actual": 30,
     "p30": 25,
     "p60": 30,
@@ -1921,179 +1797,25 @@
     "p120": 30
    },
    {
-    "t": "16:00",
-    "actual": 30,
-    "p30": 25,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 30,
     "p30": 30,
     "p60": 30,
     "p90": 30,
     "p120": 30
-   }
-  ],
-  "The Many Adventures of Winnie the Pooh": [
-   {
-    "t": "12:15",
-    "actual": 10,
-    "p30": 15,
-    "p60": 20,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "12:30",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "12:45",
-    "actual": 35,
-    "p30": 15,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "13:00",
-    "actual": 25,
-    "p30": 20,
-    "p60": 15,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "13:15",
-    "actual": 20,
-    "p30": 20,
-    "p60": 15,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "13:30",
-    "actual": 20,
-    "p30": 25,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "13:45",
-    "actual": 35,
-    "p30": 25,
-    "p60": 20,
-    "p90": 15,
-    "p120": 20
-   },
-   {
-    "t": "14:00",
-    "actual": 30,
-    "p30": 20,
-    "p60": 20,
-    "p90": 15,
-    "p120": 20
-   },
-   {
-    "t": "14:15",
-    "actual": 20,
-    "p30": 25,
-    "p60": 25,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "14:30",
-    "actual": 20,
-    "p30": 25,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "14:45",
-    "actual": 20,
-    "p30": 25,
-    "p60": 25,
-    "p90": 25,
-    "p120": 20
-   },
-   {
-    "t": "15:00",
-    "actual": 25,
-    "p30": 25,
-    "p60": 25,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "15:15",
-    "actual": 25,
-    "p30": 25,
-    "p60": 25,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "15:30",
-    "actual": 25,
-    "p30": 25,
-    "p60": 25,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "15:45",
-    "actual": 15,
-    "p30": 25,
-    "p60": 25,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "16:00",
-    "actual": 25,
-    "p30": 20,
-    "p60": 25,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "16:15",
-    "actual": 25,
-    "p30": 25,
-    "p60": 20,
-    "p90": 20,
-    "p120": 25
    }
   ],
   "Jingle Cruise": [
    {
-    "t": "12:15",
-    "actual": 25,
-    "p30": 35,
-    "p60": 35,
+    "t": "12:20",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
     "p90": 30,
     "p120": 35
    },
    {
-    "t": "12:30",
-    "actual": 40,
-    "p30": 35,
-    "p60": 35,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "12:45",
+    "t": "12:35",
     "actual": 35,
     "p30": 35,
     "p60": 35,
@@ -2101,121 +1823,261 @@
     "p120": 35
    },
    {
-    "t": "13:00",
+    "t": "12:50",
     "actual": 20,
-    "p30": 35,
+    "p30": 30,
     "p60": 35,
     "p90": 30,
     "p120": 30
    },
    {
-    "t": "13:15",
-    "actual": 20,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "13:30",
-    "actual": 25,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "13:45",
-    "actual": 25,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 35
-   },
-   {
-    "t": "14:00",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "14:15",
-    "actual": 25,
-    "p30": 25,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "14:30",
-    "actual": 30,
-    "p30": 25,
-    "p60": 25,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "14:45",
-    "actual": 30,
-    "p30": 30,
-    "p60": 25,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "15:00",
+    "t": "13:05",
     "actual": 20,
     "p30": 35,
+    "p60": 30,
+    "p90": 35,
+    "p120": 35
+   },
+   {
+    "t": "13:20",
+    "actual": 20,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "13:35",
+    "actual": 25,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "13:50",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "14:05",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "14:20",
+    "actual": 30,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 25
+   },
+   {
+    "t": "14:35",
+    "actual": 30,
+    "p30": 30,
+    "p60": 25,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "14:50",
+    "actual": 25,
+    "p30": 30,
+    "p60": 25,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "15:05",
+    "actual": 20,
+    "p30": 35,
+    "p60": 30,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "15:20",
+    "actual": 25,
+    "p30": 25,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "15:35",
+    "actual": 35,
+    "p30": 25,
+    "p60": 35,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "15:50",
+    "actual": 35,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "16:05",
+    "actual": 25,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "16:20",
+    "actual": 25,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   }
+  ],
+  "Seven Dwarfs Mine Train": [
+   {
+    "t": "12:20",
+    "actual": 40,
+    "p30": 30,
+    "p60": 35
+   },
+   {
+    "t": "12:35",
+    "actual": 40,
+    "p30": 35,
+    "p60": 35
+   },
+   {
+    "t": "12:50",
+    "actual": 20,
+    "p30": 40,
+    "p60": 30,
+    "p90": 40
+   },
+   {
+    "t": "13:05",
+    "actual": 40,
+    "p30": 40,
+    "p60": 35,
+    "p90": 45
+   },
+   {
+    "t": "13:20",
+    "actual": 35,
+    "p30": 35,
+    "p60": 35,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "13:35",
+    "actual": 30,
+    "p30": 35,
+    "p60": 40,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "13:50",
+    "actual": 30,
+    "p30": 30,
+    "p60": 35,
+    "p90": 30,
+    "p120": 25
+   },
+   {
+    "t": "14:05",
+    "actual": 35,
+    "p30": 35,
+    "p60": 30,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "14:20",
+    "actual": 40,
+    "p30": 30,
+    "p60": 30,
+    "p90": 30,
+    "p120": 30
+   },
+   {
+    "t": "14:35",
+    "actual": 35,
+    "p30": 35,
+    "p60": 35,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "14:50",
+    "actual": 35,
+    "p30": 30,
     "p60": 30,
     "p90": 25,
     "p120": 35
    },
    {
-    "t": "15:15",
-    "actual": 25,
+    "t": "15:05",
+    "actual": 35,
+    "p30": 35,
+    "p60": 30,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "15:20",
+    "actual": 40,
+    "p30": 35,
+    "p60": 30,
+    "p90": 30,
+    "p120": 35
+   },
+   {
+    "t": "15:35",
+    "actual": 30,
     "p30": 30,
     "p60": 30,
     "p90": 30,
     "p120": 35
    },
    {
-    "t": "15:30",
-    "actual": 30,
+    "t": "15:50",
+    "actual": 35,
+    "p30": 40,
+    "p60": 35,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "16:05",
+    "actual": 45,
+    "p30": 30,
+    "p60": 30,
+    "p90": 35,
+    "p120": 30
+   },
+   {
+    "t": "16:20",
+    "actual": 25,
     "p30": 30,
     "p60": 35,
     "p90": 30,
     "p120": 30
-   },
-   {
-    "t": "15:45",
-    "actual": 35,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "16:00",
-    "actual": 30,
-    "p30": 30,
-    "p60": 30,
-    "p90": 30,
-    "p120": 30
-   },
-   {
-    "t": "16:15",
-    "actual": 25,
-    "p30": 25,
-    "p60": 30,
-    "p90": 30,
-    "p120": 25
    }
   ],
   "Walt Disney World Railroad - Main Street, U.S.A.": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2223,7 +2085,7 @@
     "p120": 20
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2231,7 +2093,7 @@
     "p120": 20
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2239,7 +2101,7 @@
     "p120": 20
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2247,7 +2109,7 @@
     "p120": 20
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2255,7 +2117,7 @@
     "p120": 20
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2263,7 +2125,7 @@
     "p120": 20
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2271,7 +2133,7 @@
     "p120": 20
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2279,7 +2141,7 @@
     "p120": 20
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2287,7 +2149,7 @@
     "p120": 20
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2295,7 +2157,7 @@
     "p120": 20
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2303,7 +2165,7 @@
     "p120": 20
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2311,7 +2173,7 @@
     "p120": 20
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2319,7 +2181,7 @@
     "p120": 20
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2327,7 +2189,7 @@
     "p120": 20
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2335,7 +2197,7 @@
     "p120": 20
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2343,7 +2205,7 @@
     "p120": 20
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2353,7 +2215,7 @@
   ],
   "Walt Disney World Railroad - Fantasyland": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2361,7 +2223,7 @@
     "p120": 20
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2369,7 +2231,7 @@
     "p120": 20
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2377,7 +2239,7 @@
     "p120": 20
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2385,7 +2247,7 @@
     "p120": 20
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2393,7 +2255,7 @@
     "p120": 20
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2401,7 +2263,7 @@
     "p120": 20
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2409,7 +2271,7 @@
     "p120": 20
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2417,7 +2279,7 @@
     "p120": 20
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2425,7 +2287,7 @@
     "p120": 20
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2433,7 +2295,7 @@
     "p120": 20
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2441,7 +2303,7 @@
     "p120": 20
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2449,7 +2311,7 @@
     "p120": 20
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2457,7 +2319,7 @@
     "p120": 20
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2465,7 +2327,7 @@
     "p120": 20
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2473,7 +2335,7 @@
     "p120": 20
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2481,7 +2343,7 @@
     "p120": 20
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2489,45 +2351,183 @@
     "p120": 20
    }
   ],
+  "The Many Adventures of Winnie the Pooh": [
+   {
+    "t": "12:20",
+    "actual": 10,
+    "p30": 15,
+    "p60": 20,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "12:35",
+    "actual": 20,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "12:50",
+    "actual": 30,
+    "p30": 20,
+    "p60": 15,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "13:05",
+    "actual": 25,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 25
+   },
+   {
+    "t": "13:20",
+    "actual": 20,
+    "p30": 20,
+    "p60": 15,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "13:35",
+    "actual": 25,
+    "p30": 25,
+    "p60": 20,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "13:50",
+    "actual": 30,
+    "p30": 25,
+    "p60": 15,
+    "p90": 15,
+    "p120": 20
+   },
+   {
+    "t": "14:05",
+    "actual": 25,
+    "p30": 25,
+    "p60": 25,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "14:20",
+    "actual": 20,
+    "p30": 25,
+    "p60": 20,
+    "p90": 20,
+    "p120": 15
+   },
+   {
+    "t": "14:35",
+    "actual": 15,
+    "p30": 25,
+    "p60": 25,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "14:50",
+    "actual": 20,
+    "p30": 25,
+    "p60": 25,
+    "p90": 25,
+    "p120": 20
+   },
+   {
+    "t": "15:05",
+    "actual": 25,
+    "p30": 25,
+    "p60": 25,
+    "p90": 20,
+    "p120": 25
+   },
+   {
+    "t": "15:20",
+    "actual": 25,
+    "p30": 20,
+    "p60": 25,
+    "p90": 25,
+    "p120": 25
+   },
+   {
+    "t": "15:35",
+    "actual": 25,
+    "p30": 20,
+    "p60": 20,
+    "p90": 25,
+    "p120": 25
+   },
+   {
+    "t": "15:50",
+    "actual": 15,
+    "p30": 25,
+    "p60": 20,
+    "p90": 25,
+    "p120": 25
+   },
+   {
+    "t": "16:05",
+    "actual": 25,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 25
+   },
+   {
+    "t": "16:20",
+    "actual": 15,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 25
+   }
+  ],
   "The Hall of Presidents": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 15,
     "p30": 15
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 15,
     "p30": 15
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 15,
     "p30": 15,
     "p60": 15
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 15,
     "p30": 15,
     "p60": 15
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 15,
     "p30": 15,
     "p60": 15,
     "p90": 15
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 15,
     "p30": 15,
     "p60": 15,
     "p90": 15
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2535,7 +2535,7 @@
     "p120": 15
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2543,7 +2543,7 @@
     "p120": 15
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2551,7 +2551,7 @@
     "p120": 15
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2559,7 +2559,7 @@
     "p120": 15
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2567,7 +2567,7 @@
     "p120": 15
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2575,7 +2575,7 @@
     "p120": 15
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2583,7 +2583,7 @@
     "p120": 15
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2591,7 +2591,7 @@
     "p120": 15
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2599,7 +2599,7 @@
     "p120": 15
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2607,7 +2607,7 @@
     "p120": 15
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 15,
     "p30": 15,
     "p60": 15,
@@ -2617,79 +2617,103 @@
   ],
   "Buzz Lightyear\u2019s Space Ranger Spin": [
    {
-    "t": "12:15",
-    "actual": 25,
+    "t": "12:20",
+    "actual": 30,
     "p30": 15,
     "p60": 20,
     "p90": 20,
     "p120": 20
    },
    {
-    "t": "12:30",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "12:45",
-    "actual": 20,
-    "p30": 20,
-    "p60": 15,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "13:00",
-    "actual": 20,
+    "t": "12:35",
+    "actual": 15,
     "p30": 25,
-    "p60": 20,
+    "p60": 25,
     "p90": 20,
     "p120": 25
    },
    {
-    "t": "13:15",
+    "t": "12:50",
     "actual": 20,
+    "p30": 30,
+    "p60": 20,
+    "p90": 25,
+    "p120": 20
+   },
+   {
+    "t": "13:05",
+    "actual": 15,
     "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "13:20",
+    "actual": 25,
+    "p30": 25,
     "p60": 20,
     "p90": 15,
     "p120": 25
    },
    {
-    "t": "13:30",
-    "actual": 25,
+    "t": "13:35",
+    "actual": 20,
     "p30": 20,
     "p60": 20,
     "p90": 20,
     "p120": 25
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 20,
-    "p30": 20,
+    "p30": 25,
     "p60": 20,
     "p90": 20,
     "p120": 15
    },
    {
-    "t": "14:00",
-    "actual": 20,
-    "p30": 25,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "14:15",
-    "actual": 20,
+    "t": "14:05",
+    "actual": 25,
     "p30": 20,
     "p60": 20,
     "p90": 20,
     "p120": 20
    },
    {
-    "t": "14:30",
+    "t": "14:20",
+    "actual": 20,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 25
+   },
+   {
+    "t": "14:35",
+    "actual": 20,
+    "p30": 20,
+    "p60": 20,
+    "p90": 15,
+    "p120": 20
+   },
+   {
+    "t": "14:50",
+    "actual": 20,
+    "p30": 25,
+    "p60": 25,
+    "p90": 25,
+    "p120": 25
+   },
+   {
+    "t": "15:05",
+    "actual": 15,
+    "p30": 20,
+    "p60": 20,
+    "p90": 20,
+    "p120": 20
+   },
+   {
+    "t": "15:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -2697,39 +2721,15 @@
     "p120": 25
    },
    {
-    "t": "14:45",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20,
-    "p90": 20,
-    "p120": 25
-   },
-   {
-    "t": "15:00",
-    "actual": 15,
+    "t": "15:35",
+    "actual": 25,
     "p30": 20,
     "p60": 25,
     "p90": 25,
     "p120": 25
    },
    {
-    "t": "15:15",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "15:30",
-    "actual": 25,
-    "p30": 15,
-    "p60": 20,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 25,
     "p30": 20,
     "p60": 20,
@@ -2737,33 +2737,33 @@
     "p120": 25
    },
    {
-    "t": "16:00",
-    "actual": 20,
-    "p30": 20,
-    "p60": 20,
-    "p90": 25,
-    "p120": 25
-   },
-   {
-    "t": "16:15",
+    "t": "16:05",
     "actual": 15,
     "p30": 25,
     "p60": 20,
-    "p90": 20,
+    "p90": 25,
+    "p120": 25
+   },
+   {
+    "t": "16:20",
+    "actual": 15,
+    "p30": 20,
+    "p60": 20,
+    "p90": 25,
     "p120": 25
    }
   ],
   "Big Thunder Mountain Railroad": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 15,
     "p30": 10,
-    "p60": 15,
+    "p60": 20,
     "p90": 20,
-    "p120": 15
+    "p120": 20
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 10,
     "p60": 15,
@@ -2771,7 +2771,7 @@
     "p120": 25
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 10,
     "p30": 15,
     "p60": 15,
@@ -2779,15 +2779,15 @@
     "p120": 20
    },
    {
-    "t": "13:00",
-    "actual": 5,
+    "t": "13:05",
+    "actual": 10,
     "p30": 10,
     "p60": 15,
     "p90": 15,
     "p120": 15
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 10,
     "p30": 10,
     "p60": 15,
@@ -2795,31 +2795,31 @@
     "p120": 15
    },
    {
-    "t": "13:30",
-    "actual": 10,
-    "p30": 5,
+    "t": "13:35",
+    "actual": 5,
+    "p30": 10,
     "p60": 15,
     "p90": 10,
     "p120": 15
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 10,
     "p60": 10,
     "p90": 10,
-    "p120": 10
+    "p120": 15
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 10,
-    "p30": 10,
-    "p60": 10,
+    "p30": 5,
+    "p60": 15,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 10,
     "p30": 5,
     "p60": 10,
@@ -2827,7 +2827,7 @@
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -2835,7 +2835,7 @@
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 10,
     "p30": 10,
     "p60": 5,
@@ -2843,49 +2843,49 @@
     "p120": 10
    },
    {
-    "t": "15:00",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "15:15",
-    "actual": 20,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "15:30",
-    "actual": 20,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "15:45",
+    "t": "15:05",
     "actual": 15,
-    "p30": 20,
+    "p30": 10,
     "p60": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "16:00",
-    "actual": 10,
-    "p30": 20,
+    "t": "15:20",
+    "actual": 20,
+    "p30": 10,
     "p60": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "16:15",
+    "t": "15:35",
     "actual": 15,
     "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "15:50",
+    "actual": 10,
+    "p30": 20,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:05",
+    "actual": 15,
+    "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:20",
+    "actual": 15,
+    "p30": 10,
     "p60": 10,
     "p90": 10,
     "p120": 10
@@ -2893,7 +2893,7 @@
   ],
   "Enchanted Tales with Belle": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -2901,7 +2901,7 @@
     "p120": 15
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -2909,15 +2909,7 @@
     "p120": 15
    },
    {
-    "t": "12:45",
-    "actual": 15,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "13:00",
+    "t": "12:50",
     "closed": 1,
     "p30": 10,
     "p60": 10,
@@ -2925,37 +2917,37 @@
     "p120": 10
    },
    {
-    "t": "13:15",
+    "t": "13:05",
     "actual": 10,
-    "p30": 15,
+    "p30": 10,
     "p60": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "13:30",
-    "actual": 15,
+    "t": "13:20",
+    "actual": 10,
     "p60": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "13:45",
+    "t": "13:35",
     "actual": 15,
     "p30": 10,
-    "p60": 15,
+    "p60": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "14:00",
+    "t": "13:50",
     "actual": 15,
-    "p30": 15,
+    "p30": 10,
     "p90": 10,
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:05",
     "actual": 15,
     "p30": 15,
     "p60": 10,
@@ -2963,14 +2955,14 @@
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:20",
     "actual": 15,
     "p30": 15,
     "p60": 10,
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:35",
     "actual": 15,
     "p30": 15,
     "p60": 10,
@@ -2978,46 +2970,54 @@
     "p120": 10
    },
    {
-    "t": "15:00",
+    "t": "14:50",
     "actual": 15,
     "p30": 15,
     "p60": 10,
     "p90": 10
    },
    {
-    "t": "15:15",
-    "actual": 10,
-    "p30": 15,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "15:30",
-    "actual": 10,
-    "p30": 15,
-    "p60": 10,
-    "p90": 10,
-    "p120": 15
-   },
-   {
-    "t": "15:45",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "16:00",
+    "t": "15:05",
     "actual": 15,
-    "p30": 10,
+    "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "15:20",
+    "actual": 10,
+    "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "15:35",
+    "actual": 10,
+    "p30": 15,
     "p60": 15,
     "p90": 10,
     "p120": 15
    },
    {
-    "t": "16:15",
+    "t": "15:50",
+    "actual": 10,
+    "p30": 10,
+    "p60": 15,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:05",
+    "actual": 15,
+    "p30": 10,
+    "p60": 15,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:20",
     "actual": 15,
     "p30": 10,
     "p60": 10,
@@ -3027,7 +3027,7 @@
   ],
   "Haunted Mansion": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -3035,7 +3035,7 @@
     "p120": 20
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 20,
     "p30": 20,
     "p60": 20,
@@ -3043,15 +3043,15 @@
     "p120": 20
    },
    {
-    "t": "12:45",
-    "actual": 20,
+    "t": "12:50",
+    "actual": 13,
     "p30": 20,
     "p60": 20,
     "p90": 20,
     "p120": 13
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 13,
     "p30": 20,
     "p60": 20,
@@ -3059,31 +3059,31 @@
     "p120": 15
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 15,
-    "p30": 20,
-    "p60": 20,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "13:30",
-    "actual": 20,
     "p30": 13,
     "p60": 20,
     "p90": 20,
     "p120": 20
    },
    {
-    "t": "13:45",
+    "t": "13:35",
     "actual": 20,
-    "p30": 15,
+    "p30": 13,
     "p60": 20,
-    "p90": 20,
+    "p90": 15,
     "p120": 20
    },
    {
-    "t": "14:00",
+    "t": "13:50",
+    "actual": 20,
+    "p30": 15,
+    "p60": 13,
+    "p90": 20,
+    "p120": 15
+   },
+   {
+    "t": "14:05",
     "actual": 20,
     "p30": 20,
     "p60": 13,
@@ -3091,31 +3091,31 @@
     "p120": 20
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 20,
     "p30": 20,
     "p60": 15,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "14:30",
-    "actual": 15,
-    "p30": 20,
-    "p60": 20,
     "p90": 15,
     "p120": 20
    },
    {
-    "t": "14:45",
+    "t": "14:35",
+    "actual": 15,
+    "p30": 20,
+    "p60": 20,
+    "p90": 13,
+    "p120": 20
+   },
+   {
+    "t": "14:50",
     "actual": 20,
     "p30": 20,
     "p60": 20,
     "p90": 15,
-    "p120": 20
+    "p120": 13
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 15,
     "p30": 15,
     "p60": 20,
@@ -3123,7 +3123,7 @@
     "p120": 13
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 15,
     "p30": 20,
     "p60": 20,
@@ -3131,23 +3131,23 @@
     "p120": 15
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 15,
     "p30": 15,
-    "p60": 15,
-    "p90": 20,
-    "p120": 20
-   },
-   {
-    "t": "15:45",
-    "actual": 13,
-    "p30": 15,
     "p60": 20,
-    "p90": 20,
+    "p90": 15,
     "p120": 15
    },
    {
-    "t": "16:00",
+    "t": "15:50",
+    "actual": 13,
+    "p30": 15,
+    "p60": 20,
+    "p90": 15,
+    "p120": 15
+   },
+   {
+    "t": "16:05",
     "actual": 13,
     "p30": 15,
     "p60": 15,
@@ -3155,7 +3155,7 @@
     "p120": 20
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 13,
     "p30": 13,
     "p60": 15,
@@ -3165,7 +3165,7 @@
   ],
   "Country Bear Musical Jamboree": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3173,7 +3173,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3181,7 +3181,7 @@
     "p120": 10
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3189,7 +3189,7 @@
     "p120": 10
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3197,7 +3197,7 @@
     "p120": 10
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3205,7 +3205,7 @@
     "p120": 10
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3213,7 +3213,7 @@
     "p120": 10
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3221,7 +3221,7 @@
     "p120": 10
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3229,7 +3229,7 @@
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3237,7 +3237,7 @@
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3245,7 +3245,7 @@
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3253,7 +3253,7 @@
     "p120": 10
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3261,7 +3261,7 @@
     "p120": 10
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3269,7 +3269,7 @@
     "p120": 10
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3277,7 +3277,7 @@
     "p120": 10
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3285,7 +3285,7 @@
     "p120": 10
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3293,7 +3293,7 @@
     "p120": 10
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3303,7 +3303,7 @@
   ],
   "Walt Disney's Enchanted Tiki Room": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3311,7 +3311,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3319,7 +3319,7 @@
     "p120": 10
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3327,7 +3327,7 @@
     "p120": 10
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3335,7 +3335,7 @@
     "p120": 10
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3343,7 +3343,7 @@
     "p120": 10
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3351,7 +3351,7 @@
     "p120": 10
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3359,7 +3359,7 @@
     "p120": 10
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3367,7 +3367,7 @@
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3375,7 +3375,7 @@
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3383,7 +3383,7 @@
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3391,7 +3391,7 @@
     "p120": 10
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3399,7 +3399,7 @@
     "p120": 10
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3407,7 +3407,7 @@
     "p120": 10
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3415,7 +3415,7 @@
     "p120": 10
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3423,7 +3423,7 @@
     "p120": 10
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3431,7 +3431,7 @@
     "p120": 10
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3441,7 +3441,7 @@
   ],
   "Mickey's PhilharMagic": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3449,7 +3449,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 15,
     "p30": 10,
     "p60": 10,
@@ -3457,39 +3457,7 @@
     "p120": 10
    },
    {
-    "t": "12:45",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "13:00",
-    "actual": 15,
-    "p30": 15,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "13:15",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "13:30",
-    "actual": 15,
-    "p30": 15,
-    "p60": 15,
-    "p90": 10,
-    "p120": 10
-   },
-   {
-    "t": "13:45",
+    "t": "12:50",
     "actual": 15,
     "p30": 10,
     "p60": 10,
@@ -3497,7 +3465,39 @@
     "p120": 10
    },
    {
-    "t": "14:00",
+    "t": "13:05",
+    "actual": 15,
+    "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "13:20",
+    "actual": 10,
+    "p30": 15,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "13:35",
+    "actual": 15,
+    "p30": 15,
+    "p60": 15,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "13:50",
+    "actual": 15,
+    "p30": 10,
+    "p60": 15,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "14:05",
     "actual": 10,
     "p30": 15,
     "p60": 15,
@@ -3505,15 +3505,15 @@
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 10,
     "p30": 15,
     "p60": 10,
-    "p90": 10,
+    "p90": 15,
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 10,
     "p30": 10,
     "p60": 15,
@@ -3521,15 +3521,15 @@
     "p120": 15
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 10,
     "p30": 10,
     "p60": 15,
     "p90": 10,
-    "p120": 10
+    "p120": 15
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3537,31 +3537,7 @@
     "p120": 15
    },
    {
-    "t": "15:15",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 15,
-    "p120": 10
-   },
-   {
-    "t": "15:30",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 15
-   },
-   {
-    "t": "15:45",
-    "actual": 10,
-    "p30": 10,
-    "p60": 10,
-    "p90": 10,
-    "p120": 15
-   },
-   {
-    "t": "16:00",
+    "t": "15:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3569,7 +3545,31 @@
     "p120": 10
    },
    {
-    "t": "16:15",
+    "t": "15:35",
+    "actual": 10,
+    "p30": 10,
+    "p60": 10,
+    "p90": 10,
+    "p120": 15
+   },
+   {
+    "t": "15:50",
+    "actual": 10,
+    "p30": 10,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:05",
+    "actual": 10,
+    "p30": 10,
+    "p60": 10,
+    "p90": 10,
+    "p120": 10
+   },
+   {
+    "t": "16:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3579,7 +3579,7 @@
   ],
   "Monsters, Inc. Laugh Floor": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3587,7 +3587,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3595,7 +3595,7 @@
     "p120": 10
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3603,7 +3603,7 @@
     "p120": 10
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3611,7 +3611,7 @@
     "p120": 10
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3619,7 +3619,7 @@
     "p120": 10
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3627,7 +3627,7 @@
     "p120": 10
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3635,7 +3635,7 @@
     "p120": 10
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3643,7 +3643,7 @@
     "p120": 10
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3651,7 +3651,7 @@
     "p120": 10
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3659,7 +3659,7 @@
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3667,7 +3667,7 @@
     "p120": 10
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3675,7 +3675,7 @@
     "p120": 10
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3683,7 +3683,7 @@
     "p120": 10
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3691,7 +3691,7 @@
     "p120": 10
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3699,7 +3699,7 @@
     "p120": 10
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3707,7 +3707,7 @@
     "p120": 10
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 10,
     "p30": 10,
     "p60": 10,
@@ -3715,9 +3715,147 @@
     "p120": 10
    }
   ],
+  "Tomorrowland Speedway": [
+   {
+    "t": "12:20",
+    "actual": 10,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "12:35",
+    "actual": 10,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "12:50",
+    "actual": 10,
+    "p30": 10,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:05",
+    "actual": 5,
+    "p30": 10,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:20",
+    "actual": 5,
+    "p30": 10,
+    "p60": 10,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p90": 10,
+    "p120": 5
+   },
+   {
+    "t": "14:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "14:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "14:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "14:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "15:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "15:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "15:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "15:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "16:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "16:20",
+    "actual": 10,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   }
+  ],
   "Mad Tea Party": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3725,7 +3863,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3733,7 +3871,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3741,7 +3879,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3749,7 +3887,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3757,7 +3895,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3765,7 +3903,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3773,7 +3911,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3781,7 +3919,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3789,7 +3927,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3797,7 +3935,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3805,7 +3943,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3813,15 +3951,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
-    "actual": 0,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:30",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3829,7 +3959,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3837,7 +3967,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3845,7 +3975,15 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3855,7 +3993,7 @@
   ],
   "Prince Charming Regal Carrousel": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3863,7 +4001,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3871,7 +4009,23 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:20",
     "actual": 0,
     "p30": 5,
     "p60": 5,
@@ -3879,7 +4033,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3887,7 +4041,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3895,7 +4049,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3903,7 +4057,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3911,7 +4065,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3919,7 +4073,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3927,7 +4081,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3935,7 +4089,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3943,7 +4097,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3951,7 +4105,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3959,15 +4113,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
-    "closed": 1,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:45",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3975,14 +4121,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
-    "actual": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -3992,7 +4131,7 @@
   ],
   "Swiss Family Treehouse": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4000,7 +4139,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4008,7 +4147,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4016,7 +4155,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4024,7 +4163,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4032,7 +4171,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4040,7 +4179,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4048,7 +4187,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4056,7 +4195,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4064,7 +4203,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4072,7 +4211,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4080,7 +4219,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4088,7 +4227,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4096,7 +4235,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4104,7 +4243,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4112,7 +4251,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4120,7 +4259,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4130,7 +4269,7 @@
   ],
   "Pirates of the Caribbean": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 10,
     "p60": 5,
@@ -4138,15 +4277,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "12:45",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 10,
@@ -4154,7 +4285,23 @@
     "p120": 10
    },
    {
-    "t": "13:00",
+    "t": "12:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "13:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 10,
+    "p120": 5
+   },
+   {
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4162,7 +4309,15 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4170,7 +4325,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4178,7 +4333,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4186,7 +4341,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4194,7 +4349,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4202,7 +4357,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4210,7 +4365,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4218,7 +4373,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4226,7 +4381,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4234,7 +4389,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4242,23 +4397,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4268,7 +4407,7 @@
   ],
   "Under the Sea - Journey of The Little Mermaid": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4276,7 +4415,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4284,7 +4423,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4292,7 +4431,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4300,7 +4439,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4308,7 +4447,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4316,7 +4455,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4324,7 +4463,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4332,7 +4471,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4340,7 +4479,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4348,7 +4487,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4356,7 +4495,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4364,7 +4503,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4372,7 +4511,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4380,7 +4519,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4388,7 +4527,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4396,7 +4535,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4406,7 +4545,7 @@
   ],
   "Tiana's Bayou Adventure": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4414,7 +4553,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 10,
     "p30": 5,
     "p60": 5,
@@ -4422,7 +4561,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 15,
     "p30": 5,
     "p60": 5,
@@ -4430,7 +4569,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 10,
     "p60": 5,
@@ -4438,7 +4577,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 15,
     "p60": 5,
@@ -4446,7 +4585,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 10,
@@ -4454,7 +4593,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 10,
@@ -4462,7 +4601,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4470,7 +4609,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4478,7 +4617,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4486,7 +4625,7 @@
     "p120": 10
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4494,7 +4633,15 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
+    "actual": 10,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4502,7 +4649,15 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:35",
+    "actual": 5,
+    "p30": 10,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4510,7 +4665,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4518,23 +4673,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4544,7 +4683,7 @@
   ],
   "Dumbo the Flying Elephant": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 15,
     "p30": 15,
     "p60": 5,
@@ -4552,39 +4691,23 @@
     "p120": 5
    },
    {
-    "t": "12:30",
-    "actual": 15,
-    "p30": 10,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "12:45",
+    "t": "12:35",
     "actual": 5,
     "p30": 15,
-    "p60": 10,
+    "p60": 5,
     "p90": 5,
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "12:50",
     "actual": 5,
     "p30": 15,
-    "p60": 10,
+    "p60": 5,
     "p90": 5,
     "p120": 5
    },
    {
-    "t": "13:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 10,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "13:30",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 10,
@@ -4592,15 +4715,15 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
-    "p60": 5,
-    "p90": 10,
+    "p60": 10,
+    "p90": 5,
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4608,7 +4731,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4616,7 +4739,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4624,7 +4747,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4632,7 +4755,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4640,7 +4763,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4648,7 +4771,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4656,7 +4779,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4664,7 +4787,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4672,7 +4795,23 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "15:50",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "16:05",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4682,7 +4821,7 @@
   ],
   "The Barnstormer": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4690,7 +4829,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4698,7 +4837,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4706,7 +4845,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4714,7 +4853,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4722,7 +4861,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4730,7 +4869,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4738,7 +4877,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4746,7 +4885,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4754,7 +4893,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4762,7 +4901,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4770,7 +4909,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4778,7 +4917,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4786,7 +4925,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4794,7 +4933,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4802,7 +4941,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4810,7 +4949,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4820,7 +4959,7 @@
   ],
   "The Magic Carpets of Aladdin": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4828,7 +4967,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4836,7 +4975,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4844,7 +4983,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4852,7 +4991,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4860,7 +4999,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4868,7 +5007,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4876,7 +5015,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4884,7 +5023,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4892,7 +5031,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4900,7 +5039,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4908,7 +5047,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4916,7 +5055,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4924,7 +5063,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4932,7 +5071,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4940,7 +5079,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4948,7 +5087,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4958,15 +5097,7 @@
   ],
   "Space Mountain": [
    {
-    "t": "12:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 15
-   },
-   {
-    "t": "12:30",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -4974,31 +5105,23 @@
     "p120": 10
    },
    {
-    "t": "12:45",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
     "p90": 5,
-    "p120": 15
+    "p120": 10
    },
    {
-    "t": "13:00",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
     "p90": 5,
-    "p120": 5
+    "p120": 10
    },
    {
-    "t": "13:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "13:30",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5006,7 +5129,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5014,7 +5137,15 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "13:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 5,
+    "p120": 10
+   },
+   {
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5022,7 +5153,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5030,7 +5161,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5038,7 +5169,15 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:35",
+    "actual": 5,
+    "p30": 5,
+    "p60": 10,
+    "p90": 5,
+    "p120": 5
+   },
+   {
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5046,7 +5185,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5054,7 +5193,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5062,7 +5201,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5070,7 +5209,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5078,7 +5217,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5086,7 +5225,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5096,7 +5235,7 @@
   ],
   "Astro Orbiter": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5104,15 +5243,7 @@
     "p120": 10
    },
    {
-    "t": "12:30",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "12:45",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5120,7 +5251,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5128,7 +5259,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5136,7 +5267,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5144,7 +5275,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5152,7 +5283,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5160,7 +5291,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5168,7 +5299,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5176,7 +5307,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5184,7 +5315,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5192,7 +5323,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5200,7 +5331,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5208,33 +5339,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   }
-  ],
-  "Tomorrowland Speedway": [
-   {
-    "t": "12:15",
+    "t": "15:35",
     "actual": 10,
     "p30": 5,
     "p60": 5,
@@ -5242,23 +5347,15 @@
     "p120": 5
    },
    {
-    "t": "12:30",
-    "actual": 10,
+    "t": "15:50",
+    "actual": 5,
     "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "12:45",
-    "actual": 10,
-    "p30": 10,
     "p60": 5,
     "p90": 5,
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 10,
     "p60": 5,
@@ -5266,103 +5363,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
-    "actual": 5,
-    "p30": 10,
-    "p60": 10,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "13:30",
-    "actual": 5,
-    "p30": 5,
-    "p60": 10,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "13:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 10,
-    "p90": 10,
-    "p120": 5
-   },
-   {
-    "t": "14:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "14:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "14:30",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "14:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 10
-   },
-   {
-    "t": "15:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:30",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:45",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:00",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5372,7 +5373,7 @@
   ],
   "\"it's a small world\"": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5380,7 +5381,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5388,7 +5389,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5396,7 +5397,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5404,7 +5405,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5412,7 +5413,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "closed": 1,
     "p30": 5,
     "p60": 5,
@@ -5420,7 +5421,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "closed": 1,
     "p30": 5,
     "p60": 5,
@@ -5428,81 +5429,81 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p60": 5,
     "p90": 5,
     "p120": 5
    },
    {
-    "t": "14:15",
-    "actual": 5,
+    "t": "14:20",
+    "actual": 10,
     "p60": 5,
     "p90": 5,
     "p120": 5
    },
    {
-    "t": "14:30",
-    "actual": 5,
-    "p30": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "14:45",
-    "actual": 5,
-    "p30": 5,
-    "p90": 5,
-    "p120": 5
-   },
-   {
-    "t": "15:00",
+    "t": "14:35",
     "actual": 10,
     "p30": 5,
-    "p60": 5,
+    "p90": 5,
     "p120": 5
    },
    {
-    "t": "15:15",
-    "actual": 5,
-    "p30": 5,
-    "p60": 5,
+    "t": "14:50",
+    "actual": 10,
+    "p30": 10,
+    "p90": 5,
     "p120": 5
    },
    {
-    "t": "15:30",
-    "actual": 5,
+    "t": "15:05",
+    "actual": 10,
     "p30": 10,
     "p60": 5,
-    "p90": 5
+    "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:20",
     "actual": 5,
-    "p30": 5,
-    "p60": 5,
+    "p30": 10,
+    "p60": 10,
+    "p120": 5
+   },
+   {
+    "t": "15:35",
+    "actual": 5,
+    "p30": 10,
+    "p60": 10,
     "p90": 5
    },
    {
-    "t": "16:00",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 10,
-    "p90": 5,
-    "p120": 5
+    "p90": 10
    },
    {
-    "t": "16:15",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
-    "p90": 5,
+    "p90": 10,
     "p120": 5
+   },
+   {
+    "t": "16:20",
+    "actual": 5,
+    "p30": 5,
+    "p60": 5,
+    "p90": 10,
+    "p120": 10
    }
   ],
   "Tomorrowland Transit Authority PeopleMover": [
    {
-    "t": "12:15",
+    "t": "12:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5510,7 +5511,7 @@
     "p120": 5
    },
    {
-    "t": "12:30",
+    "t": "12:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5518,7 +5519,7 @@
     "p120": 5
    },
    {
-    "t": "12:45",
+    "t": "12:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5526,7 +5527,7 @@
     "p120": 5
    },
    {
-    "t": "13:00",
+    "t": "13:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5534,7 +5535,7 @@
     "p120": 5
    },
    {
-    "t": "13:15",
+    "t": "13:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5542,7 +5543,7 @@
     "p120": 5
    },
    {
-    "t": "13:30",
+    "t": "13:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5550,7 +5551,7 @@
     "p120": 5
    },
    {
-    "t": "13:45",
+    "t": "13:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5558,7 +5559,7 @@
     "p120": 5
    },
    {
-    "t": "14:00",
+    "t": "14:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5566,7 +5567,7 @@
     "p120": 5
    },
    {
-    "t": "14:15",
+    "t": "14:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5574,7 +5575,7 @@
     "p120": 5
    },
    {
-    "t": "14:30",
+    "t": "14:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5582,7 +5583,7 @@
     "p120": 5
    },
    {
-    "t": "14:45",
+    "t": "14:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5590,7 +5591,7 @@
     "p120": 5
    },
    {
-    "t": "15:00",
+    "t": "15:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5598,7 +5599,7 @@
     "p120": 5
    },
    {
-    "t": "15:15",
+    "t": "15:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5606,7 +5607,7 @@
     "p120": 5
    },
    {
-    "t": "15:30",
+    "t": "15:35",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5614,7 +5615,7 @@
     "p120": 5
    },
    {
-    "t": "15:45",
+    "t": "15:50",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5622,7 +5623,7 @@
     "p120": 5
    },
    {
-    "t": "16:00",
+    "t": "16:05",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5630,7 +5631,7 @@
     "p120": 5
    },
    {
-    "t": "16:15",
+    "t": "16:20",
     "actual": 5,
     "p30": 5,
     "p60": 5,
@@ -5641,35 +5642,35 @@
  },
  "today": {
   "date": "2026-12-15",
-  "graded": 8367,
+  "graded": 8487,
   "exact": 76,
   "in5": 93,
   "in10": 99,
   "in15": 100,
   "by_horizon": {
    "30": {
-    "graded": 2356,
+    "graded": 2386,
     "exact": 78,
     "in5": 93,
     "in10": 99,
     "in15": 100
    },
    "60": {
-    "graded": 2175,
+    "graded": 2205,
     "exact": 75,
     "in5": 93,
     "in10": 99,
     "in15": 100
    },
    "90": {
-    "graded": 2005,
+    "graded": 2035,
     "exact": 75,
     "in5": 93,
     "in10": 99,
     "in15": 100
    },
    "120": {
-    "graded": 1831,
+    "graded": 1861,
     "exact": 73,
     "in5": 91,
     "in10": 99,
@@ -5677,18 +5678,18 @@
    }
   }
  },
- "lookback_debug": "log rows 26524; act (8194, 31) idx 2026-10-30 04:00:00+00:00..2026-12-15 21:15:00+00:00; slots 17; lookback rides 30; today graded 8367",
+ "lookback_debug": "log rows 26548; act (8195, 31) idx 2026-10-30 04:00:00+00:00..2026-12-15 21:20:00+00:00; slots 17; lookback rides 30; today graded 8487",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-15T21:12:45.413533+00:00",
-   "last_sample": "2026-12-15T21:10:36+00:00",
+   "updated": "2026-12-15T21:17:15.845664+00:00",
+   "last_sample": "2026-12-15T21:15:42+00:00",
    "samples": 400940,
    "history_samples": 0,
    "rides": [
     {
      "name": "Guardians of the Galaxy: Cosmic Rewind",
      "now": 70,
-     "trend30": 0,
+     "trend30": 5,
      "why": {
       "lag60": 55,
       "lag120": 65,
@@ -5740,6 +5741,63 @@
      "d120": 0,
      "d120_lo": -15,
      "d120_hi": 15,
+     "people": null
+    },
+    {
+     "name": "Remy's Ratatouille Adventure",
+     "now": 50,
+     "trend30": 10,
+     "why": {
+      "lag60": 40,
+      "lag120": 35,
+      "lag_yday": 50,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 23,
+      "park_busy": 9,
+      "mins_open": 415,
+      "mins_close": 305
+     },
+     "f30": 50,
+     "f30_lo": 45,
+     "f30_hi": 60,
+     "score30_mae": 6.9,
+     "score30_in5": 65,
+     "score30_in10": 85,
+     "score30_pairs": 1136,
+     "d30": 0,
+     "d30_lo": -5,
+     "d30_hi": 10,
+     "f60": 55,
+     "f60_lo": 45,
+     "f60_hi": 60,
+     "score60_mae": 7.9,
+     "score60_in5": 57,
+     "score60_in10": 81,
+     "score60_pairs": 1056,
+     "d60": 5,
+     "d60_lo": -10,
+     "d60_hi": 5,
+     "f90": 55,
+     "f90_lo": 45,
+     "f90_hi": 65,
+     "score90_mae": 7.8,
+     "score90_in5": 57,
+     "score90_in10": 80,
+     "score90_pairs": 999,
+     "d90": 5,
+     "d90_lo": -10,
+     "d90_hi": 10,
+     "f120": 55,
+     "f120_lo": 40,
+     "f120_hi": 60,
+     "score120_mae": 8.1,
+     "score120_in5": 53,
+     "score120_in10": 79,
+     "score120_pairs": 950,
+     "d120": 5,
+     "d120_lo": -15,
+     "d120_hi": 5,
      "people": null
     },
     {
@@ -5800,123 +5858,9 @@
      "people": null
     },
     {
-     "name": "Remy's Ratatouille Adventure",
-     "now": 40,
-     "trend30": 0,
-     "why": {
-      "lag60": 40,
-      "lag120": 35,
-      "lag_yday": 50,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 23,
-      "park_busy": 9,
-      "mins_open": 415,
-      "mins_close": 305
-     },
-     "f30": 40,
-     "f30_lo": 35,
-     "f30_hi": 50,
-     "score30_mae": 6.9,
-     "score30_in5": 65,
-     "score30_in10": 85,
-     "score30_pairs": 1136,
-     "d30": 0,
-     "d30_lo": -5,
-     "d30_hi": 10,
-     "f60": 45,
-     "f60_lo": 35,
-     "f60_hi": 50,
-     "score60_mae": 7.9,
-     "score60_in5": 57,
-     "score60_in10": 81,
-     "score60_pairs": 1056,
-     "d60": 5,
-     "d60_lo": -10,
-     "d60_hi": 5,
-     "f90": 45,
-     "f90_lo": 35,
-     "f90_hi": 55,
-     "score90_mae": 7.8,
-     "score90_in5": 57,
-     "score90_in10": 80,
-     "score90_pairs": 999,
-     "d90": 5,
-     "d90_lo": -10,
-     "d90_hi": 10,
-     "f120": 45,
-     "f120_lo": 30,
-     "f120_hi": 50,
-     "score120_mae": 8.1,
-     "score120_in5": 53,
-     "score120_in10": 79,
-     "score120_pairs": 950,
-     "d120": 5,
-     "d120_lo": -15,
-     "d120_hi": 5,
-     "people": null
-    },
-    {
-     "name": "Living with the Land \u2013 Glimmering Greenhouses",
-     "now": 30,
-     "trend30": 15,
-     "why": {
-      "lag60": 15,
-      "lag120": 20,
-      "lag_yday": 25,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 23,
-      "park_busy": 9,
-      "mins_open": 415,
-      "mins_close": 305
-     },
-     "f30": 25,
-     "f30_lo": 20,
-     "f30_hi": 35,
-     "score30_mae": 8.9,
-     "score30_in5": 56,
-     "score30_in10": 75,
-     "score30_pairs": 1108,
-     "d30": -5,
-     "d30_lo": -5,
-     "d30_hi": 10,
-     "f60": 25,
-     "f60_lo": 15,
-     "f60_hi": 35,
-     "score60_mae": 10.5,
-     "score60_in5": 49,
-     "score60_in10": 69,
-     "score60_pairs": 1056,
-     "d60": -5,
-     "d60_lo": -10,
-     "d60_hi": 10,
-     "f90": 35,
-     "f90_lo": 15,
-     "f90_hi": 50,
-     "score90_mae": 10.4,
-     "score90_in5": 51,
-     "score90_in10": 73,
-     "score90_pairs": 1005,
-     "d90": 5,
-     "d90_lo": -20,
-     "d90_hi": 15,
-     "f120": 50,
-     "f120_lo": 15,
-     "f120_hi": 65,
-     "score120_mae": 12.3,
-     "score120_in5": 45,
-     "score120_in10": 66,
-     "score120_pairs": 956,
-     "d120": 20,
-     "d120_lo": -35,
-     "d120_hi": 15,
-     "people": null
-    },
-    {
      "name": "Soarin' Across America",
      "now": 25,
-     "trend30": 15,
+     "trend30": 0,
      "why": {
       "lag60": 45,
       "lag120": 35,
@@ -6025,6 +5969,63 @@
      "d120": 0,
      "d120_lo": 0,
      "d120_hi": 0,
+     "people": null
+    },
+    {
+     "name": "Living with the Land \u2013 Glimmering Greenhouses",
+     "now": 15,
+     "trend30": 0,
+     "why": {
+      "lag60": 15,
+      "lag120": 20,
+      "lag_yday": 25,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 23,
+      "park_busy": 9,
+      "mins_open": 415,
+      "mins_close": 305
+     },
+     "f30": 10,
+     "f30_lo": 5,
+     "f30_hi": 20,
+     "score30_mae": 8.9,
+     "score30_in5": 56,
+     "score30_in10": 75,
+     "score30_pairs": 1108,
+     "d30": -5,
+     "d30_lo": -5,
+     "d30_hi": 10,
+     "f60": 10,
+     "f60_lo": 5,
+     "f60_hi": 20,
+     "score60_mae": 10.5,
+     "score60_in5": 49,
+     "score60_in10": 69,
+     "score60_pairs": 1056,
+     "d60": -5,
+     "d60_lo": -10,
+     "d60_hi": 10,
+     "f90": 20,
+     "f90_lo": 5,
+     "f90_hi": 35,
+     "score90_mae": 10.4,
+     "score90_in5": 51,
+     "score90_in10": 73,
+     "score90_pairs": 1005,
+     "d90": 5,
+     "d90_lo": -20,
+     "d90_hi": 15,
+     "f120": 35,
+     "f120_lo": 5,
+     "f120_hi": 50,
+     "score120_mae": 12.3,
+     "score120_in5": 45,
+     "score120_in10": 66,
+     "score120_pairs": 956,
+     "d120": 20,
+     "d120_lo": -35,
+     "d120_hi": 15,
      "people": null
     },
     {
@@ -11662,15 +11663,15 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-15T21:12:45.682866+00:00",
-   "last_sample": "2026-12-15T21:10:36+00:00",
+   "updated": "2026-12-15T21:17:16.025290+00:00",
+   "last_sample": "2026-12-15T21:15:42+00:00",
    "samples": 157287,
    "history_samples": 0,
    "rides": [
     {
      "name": "Toy Story Mania!",
-     "now": 65,
-     "trend30": 0,
+     "now": 60,
+     "trend30": -5,
      "why": {
       "lag60": 80,
       "lag120": 30,
@@ -11682,9 +11683,9 @@
       "mins_open": 415,
       "mins_close": 305
      },
-     "f30": 40,
-     "f30_lo": 20,
-     "f30_hi": 70,
+     "f30": 35,
+     "f30_lo": 15,
+     "f30_hi": 65,
      "score30_mae": 8.7,
      "score30_in5": 61,
      "score30_in10": 78,
@@ -11692,9 +11693,9 @@
      "d30": -25,
      "d30_lo": -20,
      "d30_hi": 30,
-     "f60": 35,
-     "f60_lo": 25,
-     "f60_hi": 70,
+     "f60": 30,
+     "f60_lo": 20,
+     "f60_hi": 65,
      "score60_mae": 9.8,
      "score60_in5": 59,
      "score60_in10": 77,
@@ -11702,9 +11703,9 @@
      "d60": -30,
      "d60_lo": -10,
      "d60_hi": 35,
-     "f90": 35,
-     "f90_lo": 20,
-     "f90_hi": 70,
+     "f90": 30,
+     "f90_lo": 15,
+     "f90_hi": 65,
      "score90_mae": 10.4,
      "score90_in5": 54,
      "score90_in10": 75,
@@ -11712,9 +11713,9 @@
      "d90": -30,
      "d90_lo": -15,
      "d90_hi": 35,
-     "f120": 35,
-     "f120_lo": 20,
-     "f120_hi": 65,
+     "f120": 30,
+     "f120_lo": 15,
+     "f120_hi": 60,
      "score120_mae": 10.3,
      "score120_in5": 54,
      "score120_in10": 76,
@@ -11725,9 +11726,66 @@
      "people": null
     },
     {
+     "name": "Slinky Dog Dash",
+     "now": 50,
+     "trend30": 15,
+     "why": {
+      "lag60": 40,
+      "lag120": 30,
+      "lag_yday": 45,
+      "down60": 0,
+      "reopened": false,
+      "park_mean": 32,
+      "park_busy": 23,
+      "mins_open": 415,
+      "mins_close": 305
+     },
+     "f30": 50,
+     "f30_lo": 45,
+     "f30_hi": 60,
+     "score30_mae": 7.7,
+     "score30_in5": 58,
+     "score30_in10": 79,
+     "score30_pairs": 1233,
+     "d30": 0,
+     "d30_lo": -5,
+     "d30_hi": 10,
+     "f60": 50,
+     "f60_lo": 40,
+     "f60_hi": 60,
+     "score60_mae": 8.3,
+     "score60_in5": 57,
+     "score60_in10": 78,
+     "score60_pairs": 1167,
+     "d60": 0,
+     "d60_lo": -10,
+     "d60_hi": 10,
+     "f90": 50,
+     "f90_lo": 40,
+     "f90_hi": 60,
+     "score90_mae": 9.2,
+     "score90_in5": 52,
+     "score90_in10": 75,
+     "score90_pairs": 1112,
+     "d90": 0,
+     "d90_lo": -10,
+     "d90_hi": 10,
+     "f120": 50,
+     "f120_lo": 40,
+     "f120_hi": 60,
+     "score120_mae": 8.9,
+     "score120_in5": 53,
+     "score120_in10": 73,
+     "score120_pairs": 1066,
+     "d120": 0,
+     "d120_lo": -10,
+     "d120_hi": 10,
+     "people": null
+    },
+    {
      "name": "Star Wars: Rise of the Resistance",
      "now": 45,
-     "trend30": -5,
+     "trend30": 10,
      "why": {
       "lag60": 50,
       "lag120": 45,
@@ -11782,66 +11840,9 @@
      "people": null
     },
     {
-     "name": "Slinky Dog Dash",
-     "now": 45,
-     "trend30": 15,
-     "why": {
-      "lag60": 40,
-      "lag120": 30,
-      "lag_yday": 45,
-      "down60": 0,
-      "reopened": false,
-      "park_mean": 32,
-      "park_busy": 23,
-      "mins_open": 415,
-      "mins_close": 305
-     },
-     "f30": 45,
-     "f30_lo": 40,
-     "f30_hi": 55,
-     "score30_mae": 7.7,
-     "score30_in5": 58,
-     "score30_in10": 79,
-     "score30_pairs": 1233,
-     "d30": 0,
-     "d30_lo": -5,
-     "d30_hi": 10,
-     "f60": 45,
-     "f60_lo": 35,
-     "f60_hi": 55,
-     "score60_mae": 8.3,
-     "score60_in5": 57,
-     "score60_in10": 78,
-     "score60_pairs": 1167,
-     "d60": 0,
-     "d60_lo": -10,
-     "d60_hi": 10,
-     "f90": 45,
-     "f90_lo": 35,
-     "f90_hi": 55,
-     "score90_mae": 9.2,
-     "score90_in5": 52,
-     "score90_in10": 75,
-     "score90_pairs": 1112,
-     "d90": 0,
-     "d90_lo": -10,
-     "d90_hi": 10,
-     "f120": 45,
-     "f120_lo": 35,
-     "f120_hi": 55,
-     "score120_mae": 8.9,
-     "score120_in5": 53,
-     "score120_in10": 73,
-     "score120_pairs": 1066,
-     "d120": 0,
-     "d120_lo": -10,
-     "d120_hi": 10,
-     "people": null
-    },
-    {
      "name": "Mickey & Minnie's Runaway Railway",
-     "now": 40,
-     "trend30": 0,
+     "now": 35,
+     "trend30": -5,
      "why": {
       "lag60": 25,
       "lag120": 35,
@@ -11853,9 +11854,9 @@
       "mins_open": 415,
       "mins_close": 305
      },
-     "f30": 25,
-     "f30_lo": 15,
-     "f30_hi": 40,
+     "f30": 20,
+     "f30_lo": 10,
+     "f30_hi": 35,
      "score30_mae": 6.1,
      "score30_in5": 67,
      "score30_in10": 87,
@@ -11863,9 +11864,9 @@
      "d30": -15,
      "d30_lo": -10,
      "d30_hi": 15,
-     "f60": 30,
-     "f60_lo": 20,
-     "f60_hi": 40,
+     "f60": 25,
+     "f60_lo": 15,
+     "f60_hi": 35,
      "score60_mae": 5.4,
      "score60_in5": 72,
      "score60_in10": 91,
@@ -11873,9 +11874,9 @@
      "d60": -10,
      "d60_lo": -10,
      "d60_hi": 10,
-     "f90": 25,
-     "f90_lo": 20,
-     "f90_hi": 35,
+     "f90": 20,
+     "f90_lo": 15,
+     "f90_hi": 30,
      "score90_mae": 5.6,
      "score90_in5": 72,
      "score90_in10": 91,
@@ -11883,9 +11884,9 @@
      "d90": -15,
      "d90_lo": -5,
      "d90_hi": 10,
-     "f120": 20,
-     "f120_lo": 15,
-     "f120_hi": 35,
+     "f120": 15,
+     "f120_lo": 10,
+     "f120_hi": 30,
      "score120_mae": 6.0,
      "score120_in5": 71,
      "score120_in10": 89,
@@ -11898,7 +11899,7 @@
     {
      "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
      "now": 35,
-     "trend30": -10,
+     "trend30": 0,
      "why": {
       "lag60": 30,
       "lag120": 50,
@@ -12011,7 +12012,7 @@
     },
     {
      "name": "Alien Swirling Saucers",
-     "now": 15,
+     "now": 10,
      "trend30": -5,
      "why": {
       "lag60": 10,
@@ -12024,9 +12025,9 @@
       "mins_open": 415,
       "mins_close": 305
      },
-     "f30": 15,
+     "f30": 10,
      "f30_lo": 5,
-     "f30_hi": 20,
+     "f30_hi": 15,
      "score30_mae": 6.2,
      "score30_in5": 65,
      "score30_in10": 85,
@@ -12034,9 +12035,9 @@
      "d30": 0,
      "d30_lo": -10,
      "d30_hi": 5,
-     "f60": 10,
+     "f60": 5,
      "f60_lo": 5,
-     "f60_hi": 20,
+     "f60_hi": 15,
      "score60_mae": 5.9,
      "score60_in5": 68,
      "score60_in10": 88,
@@ -12044,9 +12045,9 @@
      "d60": -5,
      "d60_lo": -5,
      "d60_hi": 10,
-     "f90": 10,
+     "f90": 5,
      "f90_lo": 5,
-     "f90_hi": 20,
+     "f90_hi": 15,
      "score90_mae": 6.0,
      "score90_in5": 66,
      "score90_in10": 88,
@@ -12054,9 +12055,9 @@
      "d90": -5,
      "d90_lo": -5,
      "d90_hi": 10,
-     "f120": 10,
+     "f120": 5,
      "f120_lo": 5,
-     "f120_hi": 20,
+     "f120_hi": 15,
      "score120_mae": 6.1,
      "score120_in5": 66,
      "score120_in10": 86,
@@ -12069,7 +12070,7 @@
     {
      "name": "Millennium Falcon: Smugglers Run",
      "now": 10,
-     "trend30": -5,
+     "trend30": 0,
      "why": {
       "lag60": 10,
       "lag120": 15,
@@ -16244,8 +16245,8 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-15T21:12:45.927430+00:00",
-   "last_sample": "2026-12-15T21:10:36+00:00",
+   "updated": "2026-12-15T21:17:16.195090+00:00",
+   "last_sample": "2026-12-15T21:15:42+00:00",
    "samples": 193584,
    "history_samples": 0,
    "rides": [
@@ -16423,7 +16424,7 @@
     {
      "name": "Na'vi River Journey",
      "now": 10,
-     "trend30": 0,
+     "trend30": 5,
      "why": {
       "lag60": 10,
       "lag120": 15,
