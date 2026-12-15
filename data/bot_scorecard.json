@@ -1,22 +1,21 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-15T14:32:21.258227+00:00",
+ "updated": "2026-12-15T14:37:47.141360+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-14 17:10:00-05:00",
-  "Enchanted Tales with Belle": "2026-12-14 19:40:00-05:00",
   "The Barnstormer": "2026-12-15 09:15:00-05:00",
   "The Hall of Presidents": "2026-12-14 21:05:00-05:00"
  },
- "decisions_open": 10,
+ "decisions_open": 8,
  "graded_all": {
-  "n": 2000,
-  "wins": 360,
+  "n": 2003,
+  "wins": 362,
   "losses": 837,
-  "ties": 803,
+  "ties": 804,
   "mae_base": 4.15,
-  "mae_shadow": 5.91
+  "mae_shadow": 5.9
  },
  "by_type": {
   "D1": {
@@ -28,16 +27,27 @@
    "mae_shadow": 6.91
   },
   "D2": {
-   "n": 1075,
-   "wins": 89,
+   "n": 1078,
+   "wins": 91,
    "losses": 184,
-   "ties": 802,
+   "ties": 803,
    "mae_base": 3.53,
-   "mae_shadow": 5.05
+   "mae_shadow": 5.04
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 3,
+ "last_decisions": [
+  {
+   "id": "cb-3337",
+   "type": "D2",
+   "event_ride": "Enchanted Tales with Belle",
+   "ride": "Enchanted Tales with Belle",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 840 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
