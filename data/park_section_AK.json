@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-16T13:27:13.853162+00:00",
- "last_sample": "2026-12-16T13:25:37+00:00",
- "samples": 196688,
+ "updated": "2026-12-16T13:34:38.037962+00:00",
+ "last_sample": "2026-12-16T13:30:38+00:00",
+ "samples": 196784,
  "history_samples": 0,
  "rides": [
   {
    "name": "Avatar Flight of Passage",
-   "now": 40,
-   "trend30": 5,
+   "now": 45,
+   "trend30": 15,
    "why": {
-    "lag60": null,
+    "lag60": 30,
     "lag120": null,
-    "lag_yday": 25,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
-    "park_mean": 17,
-    "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 655
+    "park_mean": 16,
+    "park_busy": 6,
+    "mins_open": 35,
+    "mins_close": 625
    },
    "f30": 45,
    "f30_lo": 35,
-   "f30_hi": 60,
-   "score30_mae": 11.0,
-   "score30_in5": 42,
-   "score30_in10": 63,
-   "score30_pairs": 1127,
-   "d30": 5,
+   "f30_hi": 55,
+   "score30_mae": 10.0,
+   "score30_in5": 48,
+   "score30_in10": 69,
+   "score30_pairs": 1128,
+   "d30": 0,
    "d30_lo": -10,
-   "d30_hi": 15,
-   "f60": 40,
+   "d30_hi": 10,
+   "f60": 35,
    "f60_lo": 35,
-   "f60_hi": 55,
+   "f60_hi": 60,
    "score60_mae": 11.7,
-   "score60_in5": 44,
-   "score60_in10": 64,
+   "score60_in5": 40,
+   "score60_in10": 63,
    "score60_pairs": 1072,
-   "d60": 0,
-   "d60_lo": -5,
-   "d60_hi": 15,
-   "f90": 50,
+   "d60": -10,
+   "d60_lo": 0,
+   "d60_hi": 25,
+   "f90": 40,
    "f90_lo": 35,
-   "f90_hi": 65,
+   "f90_hi": 70,
    "score90_mae": 12.3,
    "score90_in5": 39,
    "score90_in10": 60,
    "score90_pairs": 1019,
-   "d90": 10,
-   "d90_lo": -15,
-   "d90_hi": 15,
-   "f120": 50,
+   "d90": -5,
+   "d90_lo": -5,
+   "d90_hi": 30,
+   "f120": 45,
    "f120_lo": 40,
-   "f120_hi": 70,
+   "f120_hi": 65,
    "score120_mae": 13.5,
    "score120_in5": 34,
    "score120_in10": 55,
    "score120_pairs": 968,
-   "d120": 10,
-   "d120_lo": -10,
+   "d120": 0,
+   "d120_lo": -5,
    "d120_hi": 20,
    "people": null
   },
@@ -66,15 +66,15 @@
    "now": 15,
    "trend30": 0,
    "why": {
-    "lag60": null,
+    "lag60": 15,
     "lag120": null,
     "lag_yday": 15,
     "down60": 0,
     "reopened": false,
-    "park_mean": 17,
-    "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 655
+    "park_mean": 16,
+    "park_busy": 6,
+    "mins_open": 35,
+    "mins_close": 625
    },
    "f30": 15,
    "f30_lo": 15,
@@ -82,7 +82,7 @@
    "score30_mae": 0.7,
    "score30_in5": 97,
    "score30_in10": 99,
-   "score30_pairs": 1099,
+   "score30_pairs": 1100,
    "d30": 0,
    "d30_lo": 0,
    "d30_hi": 0,
@@ -90,7 +90,7 @@
    "f60_lo": 15,
    "f60_hi": 15,
    "score60_mae": 1.1,
-   "score60_in5": 96,
+   "score60_in5": 95,
    "score60_in10": 99,
    "score60_pairs": 1038,
    "d60": 0,
@@ -98,14 +98,14 @@
    "d60_hi": 0,
    "f90": 15,
    "f90_lo": 15,
-   "f90_hi": 15,
+   "f90_hi": 20,
    "score90_mae": 1.8,
    "score90_in5": 96,
    "score90_in10": 99,
    "score90_pairs": 984,
    "d90": 0,
    "d90_lo": 0,
-   "d90_hi": 0,
+   "d90_hi": 5,
    "f120": 15,
    "f120_lo": 15,
    "f120_hi": 20,
@@ -119,8 +119,8 @@
    "people": null
   },
   {
-   "name": "Na'vi River Journey",
-   "now": 5,
+   "name": "Kilimanjaro Safaris",
+   "now": 10,
    "trend30": 0,
    "why": {
     "lag60": null,
@@ -128,106 +128,220 @@
     "lag_yday": 5,
     "down60": 0,
     "reopened": false,
-    "park_mean": 17,
-    "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 655
+    "park_mean": 16,
+    "park_busy": 6,
+    "mins_open": 35,
+    "mins_close": 625
    },
    "f30": 10,
    "f30_lo": 5,
-   "f30_hi": 15,
-   "score30_mae": 7.0,
-   "score30_in5": 58,
-   "score30_in10": 85,
-   "score30_pairs": 1125,
-   "d30": 5,
+   "f30_hi": 25,
+   "score30_mae": 6.0,
+   "score30_in5": 68,
+   "score30_in10": 87,
+   "score30_pairs": 792,
+   "d30": 0,
    "d30_lo": -5,
-   "d30_hi": 5,
+   "d30_hi": 15,
+   "f60": 20,
+   "f60_lo": 10,
+   "f60_hi": 35,
+   "score60_mae": 8.2,
+   "score60_in5": 53,
+   "score60_in10": 76,
+   "score60_pairs": 742,
+   "d60": 10,
+   "d60_lo": -10,
+   "d60_hi": 15,
+   "f90": 40,
+   "f90_lo": 10,
+   "f90_hi": 40,
+   "score90_mae": 10.1,
+   "score90_in5": 48,
+   "score90_in10": 66,
+   "score90_pairs": 692,
+   "d90": 30,
+   "d90_lo": -30,
+   "d90_hi": 0,
+   "f120": 35,
+   "f120_lo": 10,
+   "f120_hi": 50,
+   "score120_mae": 10.6,
+   "score120_in5": 43,
+   "score120_in10": 65,
+   "score120_pairs": 644,
+   "d120": 25,
+   "d120_lo": -25,
+   "d120_hi": 15,
+   "people": null
+  },
+  {
+   "name": "Na'vi River Journey",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": 5,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 16,
+    "park_busy": 6,
+    "mins_open": 35,
+    "mins_close": 625
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 20,
+   "score30_mae": 6.6,
+   "score30_in5": 62,
+   "score30_in10": 87,
+   "score30_pairs": 1126,
+   "d30": 0,
+   "d30_lo": 0,
+   "d30_hi": 15,
    "f60": 20,
    "f60_lo": 5,
    "f60_hi": 25,
-   "score60_mae": 6.6,
-   "score60_in5": 63,
-   "score60_in10": 86,
+   "score60_mae": 7.0,
+   "score60_in5": 60,
+   "score60_in10": 84,
    "score60_pairs": 1070,
    "d60": 15,
    "d60_lo": -15,
    "d60_hi": 5,
-   "f90": 25,
+   "f90": 30,
    "f90_lo": 5,
-   "f90_hi": 30,
+   "f90_hi": 35,
    "score90_mae": 7.5,
    "score90_in5": 59,
    "score90_in10": 82,
    "score90_pairs": 1017,
-   "d90": 20,
-   "d90_lo": -20,
+   "d90": 25,
+   "d90_lo": -25,
    "d90_hi": 5,
-   "f120": 30,
+   "f120": 35,
    "f120_lo": 5,
    "f120_hi": 40,
    "score120_mae": 7.8,
    "score120_in5": 55,
    "score120_in10": 80,
    "score120_pairs": 966,
-   "d120": 25,
-   "d120_lo": -25,
-   "d120_hi": 10,
+   "d120": 30,
+   "d120_lo": -30,
+   "d120_hi": 5,
+   "people": null
+  },
+  {
+   "name": "Gorilla Falls Exploration Trail",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": null,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 16,
+    "park_busy": 6,
+    "mins_open": 35,
+    "mins_close": 625
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "score30_mae": 0.0,
+   "score30_in5": 100,
+   "score30_in10": 100,
+   "score30_pairs": 652,
+   "d30": 0,
+   "d30_lo": 0,
+   "d30_hi": 0,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 5,
+   "score60_mae": 0.0,
+   "score60_in5": 100,
+   "score60_in10": 100,
+   "score60_pairs": 610,
+   "d60": 0,
+   "d60_lo": 0,
+   "d60_hi": 0,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 5,
+   "score90_mae": 0.0,
+   "score90_in5": 100,
+   "score90_in10": 100,
+   "score90_pairs": 568,
+   "d90": 0,
+   "d90_lo": 0,
+   "d90_hi": 0,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 10,
+   "score120_mae": 0.0,
+   "score120_in5": 100,
+   "score120_in10": 100,
+   "score120_pairs": 526,
+   "d120": 0,
+   "d120_lo": 0,
+   "d120_hi": 5,
    "people": null
   }
  ],
  "metrics": {
   "30": {
-   "available_pairs": 42178,
-   "train_rows": 33958,
-   "test_rows": 8163,
+   "available_pairs": 42196,
+   "train_rows": 34005,
+   "test_rows": 8136,
    "model": "gradient boosting (delta+round5 + change gate)",
-   "mae": 3.9,
-   "rmse": 7.4,
-   "within10": 90,
-   "within5": 79,
-   "mape_ge20": 22.6,
-   "bias": 0.9,
+   "mae": 3.7,
+   "rmse": 7.1,
+   "within10": 91,
+   "within5": 80,
+   "mape_ge20": 22.1,
+   "bias": 0.6,
    "baseline_mae": 3.9,
    "baseline_mape_ge20": 23.8,
-   "improvement_pct": -0.9,
+   "improvement_pct": 5.0,
    "evaluation": "chronological holdout with horizon embargo",
-   "gate_mae_2seed": 3.8,
-   "candidate_mae_seed2": 3.6,
+   "gate_mae_2seed": 3.7,
+   "candidate_mae_seed2": 3.7,
    "top_features": [
     "wait",
     "ride_code",
     "hour_sin",
-    "lag_60",
     "lag_yday",
+    "diff_30",
     "hour_cos"
    ],
-   "gate_tau": 0.6
+   "gate_tau": 0.7
   },
   "60": {
-   "available_pairs": 39266,
-   "train_rows": 31571,
-   "test_rows": 7584,
+   "available_pairs": 39269,
+   "train_rows": 31581,
+   "test_rows": 7581,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 4.4,
    "rmse": 8.2,
-   "within10": 89,
-   "within5": 78,
-   "mape_ge20": 23.4,
-   "bias": 1.0,
+   "within10": 88,
+   "within5": 76,
+   "mape_ge20": 24.1,
+   "bias": 1.1,
    "baseline_mae": 5.2,
    "baseline_mape_ge20": 30.4,
-   "improvement_pct": 15.9,
+   "improvement_pct": 14.4,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "ride_code",
     "wait",
     "hour_sin",
-    "lag_60",
+    "hour_cos",
     "diff_30",
-    "lag_yday"
+    "precip_prob"
    ],
-   "gate_tau": 0.6
+   "gate_tau": 0.7
   },
   "90": {
    "available_pairs": 36613,
@@ -304,6 +418,37 @@
     "t": "08:05",
     "actual": 30,
     "p30": 30
+   },
+   {
+    "t": "08:10",
+    "actual": 30,
+    "p30": 30
+   },
+   {
+    "t": "08:15",
+    "actual": 25,
+    "p30": 30
+   },
+   {
+    "t": "08:20",
+    "actual": 25,
+    "p30": 25
+   },
+   {
+    "t": "08:25",
+    "actual": 25,
+    "p30": 25
+   },
+   {
+    "t": "08:30",
+    "actual": 40,
+    "p30": 35
+   },
+   {
+    "t": "08:35",
+    "actual": 45,
+    "p30": 35,
+    "p60": 40
    }
   ],
   "Zootopia: Better Zoogether!": [
@@ -319,6 +464,71 @@
     "t": "08:05",
     "actual": 15,
     "p30": 15
+   },
+   {
+    "t": "08:10",
+    "actual": 15,
+    "p30": 15
+   },
+   {
+    "t": "08:15",
+    "actual": 15,
+    "p30": 15
+   },
+   {
+    "t": "08:20",
+    "actual": 15,
+    "p30": 15
+   },
+   {
+    "t": "08:25",
+    "actual": 15,
+    "p30": 15
+   },
+   {
+    "t": "08:30",
+    "actual": 15,
+    "p30": 15
+   },
+   {
+    "t": "08:35",
+    "actual": 15,
+    "p30": 15,
+    "p60": 15
+   }
+  ],
+  "Kilimanjaro Safaris": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
+   },
+   {
+    "t": "08:15",
+    "actual": 10
+   },
+   {
+    "t": "08:20",
+    "actual": 10
+   },
+   {
+    "t": "08:25",
+    "actual": 10
+   },
+   {
+    "t": "08:30",
+    "actual": 10
+   },
+   {
+    "t": "08:35",
+    "actual": 10
    }
   ],
   "Na'vi River Journey": [
@@ -334,21 +544,97 @@
     "t": "08:05",
     "actual": 5,
     "p30": 5
+   },
+   {
+    "t": "08:10",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:15",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:20",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:25",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:30",
+    "actual": 5,
+    "p30": 5
+   },
+   {
+    "t": "08:35",
+    "actual": 5,
+    "p30": 10,
+    "p60": 15
+   }
+  ],
+  "Gorilla Falls Exploration Trail": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
+   },
+   {
+    "t": "08:10",
+    "closed": 1
+   },
+   {
+    "t": "08:15",
+    "closed": 1
+   },
+   {
+    "t": "08:20",
+    "closed": 1
+   },
+   {
+    "t": "08:25",
+    "actual": 5
+   },
+   {
+    "t": "08:30",
+    "actual": 5
+   },
+   {
+    "t": "08:35",
+    "actual": 5
    }
   ]
  },
  "today": {
   "date": "2026-12-16",
-  "graded": 3,
-  "exact": 100,
-  "in5": 100,
+  "graded": 24,
+  "exact": 75,
+  "in5": 92,
   "in10": 100,
   "in15": 100,
   "by_horizon": {
    "30": {
+    "graded": 21,
+    "exact": 81,
+    "in5": 95,
+    "in10": 100,
+    "in15": 100
+   },
+   "60": {
     "graded": 3,
-    "exact": 100,
-    "in5": 100,
+    "exact": 33,
+    "in5": 67,
     "in10": 100,
     "in15": 100
    }
