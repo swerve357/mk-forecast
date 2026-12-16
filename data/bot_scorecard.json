@@ -1,26 +1,25 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-16T19:06:55.793952+00:00",
+ "updated": "2026-12-16T19:12:40.951004+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "The Magic Carpets of Aladdin": "2026-12-16 13:50:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-16 13:40:00-05:00"
+  "The Magic Carpets of Aladdin": "2026-12-16 13:50:00-05:00"
  },
- "decisions_open": 34,
+ "decisions_open": 35,
  "graded_all": {
-  "n": 2001,
+  "n": 2000,
   "wins": 350,
-  "losses": 805,
+  "losses": 804,
   "ties": 846,
   "mae_base": 4.13,
   "mae_shadow": 5.84
  },
  "by_type": {
   "D1": {
-   "n": 879,
+   "n": 878,
    "wins": 260,
-   "losses": 618,
+   "losses": 617,
    "ties": 1,
    "mae_base": 4.94,
    "mae_shadow": 6.96
@@ -34,8 +33,19 @@
    "mae_shadow": 4.97
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 1,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-3428",
+   "type": "D2",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
+   "horizon": 30,
+   "base": 45.0,
+   "shadow": 15.0,
+   "reason": "reopened after 35 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
