@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T13:02:31.693448+00:00",
- "last_sample": "2026-12-17T13:00:41+00:00",
- "samples": 464809,
+ "updated": "2026-12-17T13:07:32.220117+00:00",
+ "last_sample": "2026-12-17T13:05:38+00:00",
+ "samples": 464845,
  "history_samples": 11713,
  "rides": [
   {
@@ -16,13 +16,13 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
-   "f30": 25,
+   "f30": 20,
    "f30_lo": 15,
-   "f30_hi": 35,
-   "f60": 25,
+   "f30_hi": 30,
+   "f60": 30,
    "f60_lo": 15,
    "f60_hi": 35,
    "f90": 30,
@@ -55,7 +55,7 @@
   {
    "name": "Seven Dwarfs Mine Train",
    "now": 20,
-   "trend30": -20,
+   "trend30": -10,
    "why": {
     "lag60": null,
     "lag120": null,
@@ -64,24 +64,24 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
-   "f30": 30,
-   "f30_lo": 20,
-   "f30_hi": 40,
-   "f60": 35,
+   "f30": 25,
+   "f30_lo": 15,
+   "f30_hi": 35,
+   "f60": 30,
    "f60_lo": 20,
-   "f60_hi": 40,
+   "f60_hi": 35,
    "f90": 30,
    "f90_lo": 20,
    "f90_hi": 35,
    "f120": 35,
    "f120_lo": 20,
    "f120_hi": 40,
-   "score30_mae": 4.8,
+   "score30_mae": 4.9,
    "score30_in10": 94,
-   "score30_in5": 79,
+   "score30_in5": 76,
    "score30_pairs": 1330,
    "score60_mae": 5.1,
    "score60_in10": 93,
@@ -101,19 +101,64 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Jingle Cruise",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 10,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 10,
+    "mins_close": 590
+   },
+   "f30": 25,
+   "f30_lo": 10,
+   "f30_hi": 35,
+   "f60": 35,
+   "f60_lo": 10,
+   "f60_hi": 45,
+   "f90": 40,
+   "f90_lo": 10,
+   "f90_hi": 50,
+   "f120": 40,
+   "f120_lo": 15,
+   "f120_hi": 50,
+   "score30_mae": 7.8,
+   "score30_in10": 79,
+   "score30_in5": 57,
+   "score30_pairs": 1498,
+   "score60_mae": 8.0,
+   "score60_in10": 79,
+   "score60_in5": 55,
+   "score60_pairs": 1444,
+   "score90_mae": 7.9,
+   "score90_in10": 81,
+   "score90_in5": 56,
+   "score90_pairs": 1387,
+   "score120_mae": 7.8,
+   "score120_in10": 80,
+   "score120_in5": 56,
+   "score120_pairs": 1331,
+   "people": null
+  },
+  {
    "name": "Mickey's PhilharMagic",
    "now": 15,
    "trend30": 0,
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": null,
+    "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 15,
    "f30_lo": 10,
@@ -130,7 +175,7 @@
    "score30_mae": 1.4,
    "score30_in10": 99,
    "score30_in5": 96,
-   "score30_pairs": 1226,
+   "score30_pairs": 1225,
    "score60_mae": 1.8,
    "score60_in10": 99,
    "score60_in5": 95,
@@ -152,16 +197,16 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 5,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 15,
-   "f30_lo": 5,
+   "f30_lo": 10,
    "f30_hi": 20,
    "f60": 15,
    "f60_lo": 10,
@@ -173,8 +218,8 @@
    "f120_lo": 10,
    "f120_hi": 30,
    "score30_mae": 5.7,
-   "score30_in10": 92,
-   "score30_in5": 72,
+   "score30_in10": 91,
+   "score30_in5": 70,
    "score30_pairs": 1410,
    "score60_mae": 5.6,
    "score60_in10": 91,
@@ -200,13 +245,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": null,
+    "lag_yday": 10,
     "down60": 0,
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 10,
    "f30_lo": 5,
@@ -221,9 +266,9 @@
    "f120_lo": 10,
    "f120_hi": 50,
    "score30_mae": 8.3,
-   "score30_in10": 77,
-   "score30_in5": 55,
-   "score30_pairs": 1464,
+   "score30_in10": 78,
+   "score30_in5": 52,
+   "score30_pairs": 1463,
    "score60_mae": 8.8,
    "score60_in10": 74,
    "score60_in5": 50,
@@ -242,6 +287,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Big Thunder Mountain Railroad",
+   "now": 10,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 10,
+    "mins_close": 590
+   },
+   "f30": 10,
+   "f30_lo": 5,
+   "f30_hi": 25,
+   "f60": 10,
+   "f60_lo": 10,
+   "f60_hi": 30,
+   "f90": 20,
+   "f90_lo": 10,
+   "f90_hi": 35,
+   "f120": 30,
+   "f120_lo": 10,
+   "f120_hi": 40,
+   "score30_mae": 5.9,
+   "score30_in10": 89,
+   "score30_in5": 67,
+   "score30_pairs": 1373,
+   "score60_mae": 5.9,
+   "score60_in10": 90,
+   "score60_in5": 69,
+   "score60_pairs": 1306,
+   "score90_mae": 6.3,
+   "score90_in10": 88,
+   "score90_in5": 66,
+   "score90_pairs": 1252,
+   "score120_mae": 6.6,
+   "score120_in10": 86,
+   "score120_in5": 66,
+   "score120_pairs": 1212,
+   "people": null,
+   "people_lo": 70,
+   "people_hi": 240,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Mad Tea Party",
    "now": 5,
    "trend30": 0,
@@ -253,8 +346,8 @@
     "reopened": true,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -271,7 +364,7 @@
    "score30_mae": 2.1,
    "score30_in10": 99,
    "score30_in5": 94,
-   "score30_pairs": 1569,
+   "score30_pairs": 1568,
    "score60_mae": 2.2,
    "score60_in10": 99,
    "score60_in5": 94,
@@ -301,8 +394,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -319,7 +412,7 @@
    "score30_mae": 1.0,
    "score30_in10": 99,
    "score30_in5": 98,
-   "score30_pairs": 1471,
+   "score30_pairs": 1470,
    "score60_mae": 1.7,
    "score60_in10": 98,
    "score60_in5": 94,
@@ -338,6 +431,51 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Swiss Family Treehouse",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 10,
+    "mins_close": 590
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 5,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 5,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 5,
+   "score30_mae": 0.0,
+   "score30_in10": 100,
+   "score30_in5": 100,
+   "score30_pairs": 1278,
+   "score60_mae": 0.0,
+   "score60_in10": 100,
+   "score60_in5": 100,
+   "score60_pairs": 1234,
+   "score90_mae": 0.0,
+   "score90_in10": 100,
+   "score90_in5": 100,
+   "score90_pairs": 1183,
+   "score120_mae": 0.0,
+   "score120_in10": 100,
+   "score120_in5": 100,
+   "score120_pairs": 1133,
+   "people": null
+  },
+  {
    "name": "Under the Sea - Journey of The Little Mermaid",
    "now": 5,
    "trend30": 0,
@@ -349,8 +487,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -364,7 +502,7 @@
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 20,
-   "score30_mae": 3.5,
+   "score30_mae": 3.6,
    "score30_in10": 92,
    "score30_in5": 82,
    "score30_pairs": 1531,
@@ -397,8 +535,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -412,7 +550,7 @@
    "f120": 25,
    "f120_lo": 5,
    "f120_hi": 35,
-   "score30_mae": 6.1,
+   "score30_mae": 6.2,
    "score30_in10": 87,
    "score30_in5": 68,
    "score30_pairs": 1587,
@@ -445,22 +583,22 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 5,
+   "f60_hi": 10,
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 10,
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 15,
-   "score30_mae": 2.6,
+   "score30_mae": 2.7,
    "score30_in10": 97,
    "score30_in5": 86,
    "score30_pairs": 1562,
@@ -493,8 +631,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -508,7 +646,7 @@
    "f120": 5,
    "f120_lo": 5,
    "f120_hi": 15,
-   "score30_mae": 2.6,
+   "score30_mae": 2.5,
    "score30_in10": 98,
    "score30_in5": 90,
    "score30_pairs": 1530,
@@ -530,6 +668,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "The Magic Carpets of Aladdin",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 8,
+    "park_busy": 0,
+    "mins_open": 10,
+    "mins_close": 590
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 5,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 10,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 10,
+   "score30_mae": 2.2,
+   "score30_in10": 95,
+   "score30_in5": 90,
+   "score30_pairs": 1490,
+   "score60_mae": 2.3,
+   "score60_in10": 97,
+   "score60_in5": 90,
+   "score60_pairs": 1437,
+   "score90_mae": 2.6,
+   "score90_in10": 99,
+   "score90_in5": 90,
+   "score90_pairs": 1381,
+   "score120_mae": 2.4,
+   "score120_in10": 99,
+   "score120_in5": 91,
+   "score120_pairs": 1325,
+   "people": null,
+   "people_lo": 8,
+   "people_hi": 30,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Space Mountain",
    "now": 5,
    "trend30": 0,
@@ -541,8 +727,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -556,9 +742,9 @@
    "f120": 15,
    "f120_lo": 5,
    "f120_hi": 30,
-   "score30_mae": 6.4,
+   "score30_mae": 6.3,
    "score30_in10": 85,
-   "score30_in5": 65,
+   "score30_in5": 66,
    "score30_pairs": 1458,
    "score60_mae": 6.4,
    "score60_in10": 88,
@@ -589,8 +775,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -637,8 +823,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -653,7 +839,7 @@
    "f120_lo": 5,
    "f120_hi": 15,
    "score30_mae": 3.0,
-   "score30_in10": 97,
+   "score30_in10": 98,
    "score30_in5": 88,
    "score30_pairs": 1562,
    "score60_mae": 3.2,
@@ -685,8 +871,8 @@
     "reopened": false,
     "park_mean": 8,
     "park_busy": 0,
-    "mins_open": 5,
-    "mins_close": 595
+    "mins_open": 10,
+    "mins_close": 590
    },
    "f30": 5,
    "f30_lo": 5,
@@ -702,8 +888,8 @@
    "f120_hi": 10,
    "score30_mae": 2.6,
    "score30_in10": 96,
-   "score30_in5": 86,
-   "score30_pairs": 1373,
+   "score30_in5": 87,
+   "score30_pairs": 1372,
    "score60_mae": 3.1,
    "score60_in10": 98,
    "score60_in5": 87,
@@ -724,27 +910,27 @@
  ],
  "metrics": {
   "30": {
-   "available_pairs": 193933,
-   "train_rows": 154432,
-   "test_rows": 39357,
+   "available_pairs": 193943,
+   "train_rows": 154456,
+   "test_rows": 39344,
    "model": "gradient boosting (delta+round5 + change gate)",
    "mae": 3.4,
    "rmse": 6.1,
    "within10": 94,
    "within5": 83,
-   "mape_ge20": 17.9,
-   "bias": 0.2,
+   "mape_ge20": 18.0,
+   "bias": 0.3,
    "baseline_mae": 4.2,
    "baseline_mape_ge20": 23.4,
-   "improvement_pct": 20.6,
+   "improvement_pct": 20.3,
    "evaluation": "chronological holdout with horizon embargo",
    "top_features": [
     "wait",
     "ride_code",
     "hour_cos",
-    "lag_60",
+    "park_mean",
     "diff_30",
-    "hour_sin"
+    "lag_60"
    ],
    "gate_tau": 0.7
   },
@@ -865,6 +1051,20 @@
     "p30": 30
    }
   ],
+  "Jingle Cruise": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
+   }
+  ],
   "Mickey's PhilharMagic": [
    {
     "t": "07:35",
@@ -908,6 +1108,20 @@
     "actual": 10
    }
   ],
+  "Big Thunder Mountain Railroad": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
+   }
+  ],
   "Mad Tea Party": [
    {
     "t": "07:35",
@@ -935,6 +1149,20 @@
    {
     "t": "08:05",
     "actual": 5
+   }
+  ],
+  "Swiss Family Treehouse": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
    }
   ],
   "Under the Sea - Journey of The Little Mermaid": [
@@ -996,6 +1224,20 @@
     "p30": 5
    }
   ],
+  "The Magic Carpets of Aladdin": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "closed": 1
+   },
+   {
+    "t": "08:05",
+    "closed": 1
+   }
+  ],
   "Space Mountain": [
    {
     "t": "07:35",
@@ -1055,22 +1297,22 @@
  },
  "today": {
   "date": "2026-12-17",
-  "graded": 6,
-  "exact": 67,
-  "in5": 83,
+  "graded": 16,
+  "exact": 69,
+  "in5": 88,
   "in10": 100,
   "in15": 100,
   "by_horizon": {
    "30": {
-    "graded": 6,
-    "exact": 67,
-    "in5": 83,
+    "graded": 16,
+    "exact": 69,
+    "in5": 88,
     "in10": 100,
     "in15": 100
    }
   }
  },
- "lookback_debug": "log rows 19720; act (8475, 31) idx 2026-10-30 04:00:00+00:00..2026-12-17 13:05:00+00:00; slots 3; lookback rides 15; today graded 6",
+ "lookback_debug": "log rows 19796; act (8476, 31) idx 2026-10-30 04:00:00+00:00..2026-12-17 13:10:00+00:00; slots 3; lookback rides 19; today graded 16",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-17T12:48:31.688324+00:00",
@@ -1317,8 +1559,8 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-17T13:02:33.492762+00:00",
-   "last_sample": "2026-12-17T13:00:41+00:00",
+   "updated": "2026-12-17T13:07:34.080384+00:00",
+   "last_sample": "2026-12-17T13:05:38+00:00",
    "samples": 201411,
    "history_samples": 0,
    "rides": [
