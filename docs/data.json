@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T23:02:41.952005+00:00",
- "last_sample": "2026-12-17T23:01:06+00:00",
- "samples": 469129,
+ "updated": "2026-12-17T23:07:29.835757+00:00",
+ "last_sample": "2026-12-17T23:05:41+00:00",
+ "samples": 469165,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -156,11 +156,11 @@
    }
   }
  },
- "lookback_debug": "log rows 27676; act (8594, 31) idx 2026-10-30 04:00:00+00:00..2026-12-17 23:00:00+00:00; slots 16; lookback rides 0; today graded 11405",
+ "lookback_debug": "log rows 27564; act (8594, 31) idx 2026-10-30 04:00:00+00:00..2026-12-17 23:00:00+00:00; slots 16; lookback rides 0; today graded 11405",
  "parks": {
   "EPCOT": {
-   "updated": "2026-12-17T23:02:43.613393+00:00",
-   "last_sample": "2026-12-17T23:01:06+00:00",
+   "updated": "2026-12-17T23:07:31.786836+00:00",
+   "last_sample": "2026-12-17T23:05:41+00:00",
    "samples": 420773,
    "history_samples": 0,
    "rides": [
@@ -281,7 +281,7 @@
     {
      "name": "Living with the Land \u2013 Glimmering Greenhouses",
      "now": 80,
-     "trend30": 20,
+     "trend30": 10,
      "why": {
       "lag60": 45,
       "lag120": 25,
@@ -337,8 +337,8 @@
     },
     {
      "name": "Test Track",
-     "now": 65,
-     "trend30": 5,
+     "now": 75,
+     "trend30": 15,
      "why": {
       "lag60": 80,
       "lag120": 75,
@@ -350,9 +350,9 @@
       "mins_open": 540,
       "mins_close": 180
      },
-     "f30": 65,
-     "f30_lo": 55,
-     "f30_hi": 85,
+     "f30": 75,
+     "f30_lo": 65,
+     "f30_hi": 95,
      "score30_mae": 10.5,
      "score30_in5": 47,
      "score30_in10": 65,
@@ -360,9 +360,9 @@
      "d30": 0,
      "d30_lo": -10,
      "d30_hi": 20,
-     "f60": 75,
-     "f60_lo": 50,
-     "f60_hi": 95,
+     "f60": 85,
+     "f60_lo": 60,
+     "f60_hi": 105,
      "score60_mae": 11.2,
      "score60_in5": 41,
      "score60_in10": 65,
@@ -370,9 +370,9 @@
      "d60": 10,
      "d60_lo": -25,
      "d60_hi": 20,
-     "f90": 70,
-     "f90_lo": 45,
-     "f90_hi": 85,
+     "f90": 80,
+     "f90_lo": 55,
+     "f90_hi": 95,
      "score90_mae": 10.6,
      "score90_in5": 45,
      "score90_in10": 66,
@@ -380,9 +380,9 @@
      "d90": 5,
      "d90_lo": -25,
      "d90_hi": 15,
-     "f120": 65,
-     "f120_lo": 50,
-     "f120_hi": 75,
+     "f120": 75,
+     "f120_lo": 60,
+     "f120_hi": 85,
      "score120_mae": 11.0,
      "score120_in5": 43,
      "score120_in10": 64,
@@ -394,8 +394,8 @@
     },
     {
      "name": "Frozen Ever After",
-     "now": 60,
-     "trend30": 0,
+     "now": 75,
+     "trend30": 20,
      "why": {
       "lag60": 90,
       "lag120": 105,
@@ -407,9 +407,9 @@
       "mins_open": 540,
       "mins_close": 180
      },
-     "f30": 60,
-     "f30_lo": 55,
-     "f30_hi": 80,
+     "f30": 75,
+     "f30_lo": 70,
+     "f30_hi": 95,
      "score30_mae": 6.9,
      "score30_in5": 63,
      "score30_in10": 83,
@@ -417,9 +417,9 @@
      "d30": 0,
      "d30_lo": -5,
      "d30_hi": 20,
-     "f60": 75,
-     "f60_lo": 50,
-     "f60_hi": 85,
+     "f60": 90,
+     "f60_lo": 65,
+     "f60_hi": 100,
      "score60_mae": 8.1,
      "score60_in5": 56,
      "score60_in10": 82,
@@ -427,9 +427,9 @@
      "d60": 15,
      "d60_lo": -25,
      "d60_hi": 10,
-     "f90": 65,
-     "f90_lo": 45,
-     "f90_hi": 75,
+     "f90": 80,
+     "f90_lo": 60,
+     "f90_hi": 90,
      "score90_mae": 7.8,
      "score90_in5": 57,
      "score90_in10": 82,
@@ -437,9 +437,9 @@
      "d90": 5,
      "d90_lo": -20,
      "d90_hi": 10,
-     "f120": 55,
-     "f120_lo": 45,
-     "f120_hi": 65,
+     "f120": 70,
+     "f120_lo": 60,
+     "f120_hi": 80,
      "score120_mae": 8.0,
      "score120_in5": 56,
      "score120_in10": 81,
@@ -509,7 +509,7 @@
     {
      "name": "Gran Fiesta Tour Starring The Three Caballeros",
      "now": 20,
-     "trend30": 10,
+     "trend30": 5,
      "why": {
       "lag60": 10,
       "lag120": null,
@@ -6903,8 +6903,8 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-17T23:02:43.794794+00:00",
-   "last_sample": "2026-12-17T23:01:06+00:00",
+   "updated": "2026-12-17T23:07:31.994278+00:00",
+   "last_sample": "2026-12-17T23:05:41+00:00",
    "samples": 165100,
    "history_samples": 0,
    "rides": [
@@ -11529,8 +11529,8 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-17T23:02:43.973767+00:00",
-   "last_sample": "2026-12-17T23:01:06+00:00",
+   "updated": "2026-12-17T23:07:32.202466+00:00",
+   "last_sample": "2026-12-17T23:05:41+00:00",
    "samples": 203485,
    "history_samples": 0,
    "rides": [
@@ -11594,7 +11594,7 @@
     {
      "name": "Avatar Flight of Passage",
      "now": 40,
-     "trend30": -15,
+     "trend30": -10,
      "why": {
       "lag60": 55,
       "lag120": 35,
@@ -11651,7 +11651,7 @@
     {
      "name": "Expedition Everest - Legend of the Forbidden Mountain",
      "now": 20,
-     "trend30": -30,
+     "trend30": -20,
      "why": {
       "lag60": 30,
       "lag120": 50,
