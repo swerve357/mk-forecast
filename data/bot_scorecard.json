@@ -1,44 +1,53 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-18T17:02:48.188356+00:00",
+ "updated": "2026-12-18T17:07:51.725439+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-17 17:10:00-05:00",
   "Buzz Lightyear\u2019s Space Ranger Spin": "2026-12-18 12:00:00-05:00",
   "Mad Tea Party": "2026-12-18 12:05:00-05:00",
-  "Seven Dwarfs Mine Train": "2026-12-18 00:05:00-05:00",
-  "Space Mountain": "2026-12-18 09:05:00-05:00"
+  "Seven Dwarfs Mine Train": "2026-12-18 00:05:00-05:00"
  },
- "decisions_open": 7,
+ "decisions_open": 8,
  "graded_all": {
-  "n": 2005,
-  "wins": 351,
-  "losses": 843,
-  "ties": 811,
+  "n": 2000,
+  "wins": 350,
+  "losses": 842,
+  "ties": 808,
   "mae_base": 4.14,
   "mae_shadow": 5.93
  },
  "by_type": {
   "D1": {
-   "n": 939,
-   "wins": 271,
-   "losses": 667,
+   "n": 937,
+   "wins": 270,
+   "losses": 666,
    "ties": 1,
-   "mae_base": 4.95,
+   "mae_base": 4.94,
    "mae_shadow": 7.04
   },
   "D2": {
-   "n": 1066,
+   "n": 1063,
    "wins": 80,
    "losses": 176,
-   "ties": 810,
-   "mae_base": 3.43,
-   "mae_shadow": 4.95
+   "ties": 807,
+   "mae_base": 3.44,
+   "mae_shadow": 4.96
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 5,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-3563",
+   "type": "D2",
+   "event_ride": "Space Mountain",
+   "ride": "Space Mountain",
+   "horizon": 30,
+   "base": 35.0,
+   "shadow": 5.0,
+   "reason": "reopened after 185 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
