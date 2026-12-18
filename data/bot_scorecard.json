@@ -1,29 +1,28 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-18T18:47:50.674219+00:00",
+ "updated": "2026-12-18T18:52:39.913608+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "Astro Orbiter": "2026-12-18 13:35:00-05:00",
   "Big Thunder Mountain Railroad": "2026-12-18 12:55:00-05:00"
  },
- "decisions_open": 6,
+ "decisions_open": 7,
  "graded_all": {
-  "n": 2005,
-  "wins": 341,
-  "losses": 857,
+  "n": 2000,
+  "wins": 337,
+  "losses": 856,
   "ties": 807,
-  "mae_base": 4.12,
-  "mae_shadow": 5.99
+  "mae_base": 4.11,
+  "mae_shadow": 6.0
  },
  "by_type": {
   "D1": {
-   "n": 942,
-   "wins": 262,
-   "losses": 679,
+   "n": 937,
+   "wins": 258,
+   "losses": 678,
    "ties": 1,
-   "mae_base": 4.9,
-   "mae_shadow": 7.1
+   "mae_base": 4.89,
+   "mae_shadow": 7.11
   },
   "D2": {
    "n": 1063,
@@ -34,8 +33,19 @@
    "mae_shadow": 5.01
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 5,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-3590",
+   "type": "D2",
+   "event_ride": "Astro Orbiter",
+   "ride": "Astro Orbiter",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 20 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
