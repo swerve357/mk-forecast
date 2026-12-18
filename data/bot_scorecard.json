@@ -1,19 +1,19 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-18T18:02:45.614892+00:00",
+ "updated": "2026-12-18T18:07:46.709265+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Big Thunder Mountain Railroad": "2026-12-18 12:55:00-05:00"
  },
- "decisions_open": 15,
+ "decisions_open": 20,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 344,
-  "losses": 849,
+  "losses": 850,
   "ties": 807,
   "mae_base": 4.14,
-  "mae_shadow": 5.97
+  "mae_shadow": 5.98
  },
  "by_type": {
   "D1": {
@@ -25,16 +25,67 @@
    "mae_shadow": 7.08
   },
   "D2": {
-   "n": 1063,
+   "n": 1064,
    "wins": 80,
-   "losses": 177,
+   "losses": 178,
    "ties": 806,
    "mae_base": 3.45,
-   "mae_shadow": 5.0
+   "mae_shadow": 5.02
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 6,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-3585",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Country Bear Musical Jamboree",
+   "horizon": 60,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Big Thunder Mountain Railroad (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3586",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Country Bear Musical Jamboree",
+   "horizon": 90,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Big Thunder Mountain Railroad (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3587",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Big Thunder Mountain Railroad (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3588",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 60,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Big Thunder Mountain Railroad (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3589",
+   "type": "D1",
+   "event_ride": "Big Thunder Mountain Railroad",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 90,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Big Thunder Mountain Railroad (posted 45) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
