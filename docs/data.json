@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T12:42:26.786662+00:00",
- "last_sample": "2026-12-19T12:40:36+00:00",
- "samples": 485329,
+ "updated": "2026-12-19T12:47:29.700177+00:00",
+ "last_sample": "2026-12-19T12:45:37+00:00",
+ "samples": 485365,
  "history_samples": 11713,
  "rides": [
   {
    "name": "Seven Dwarfs Mine Train",
-   "now": 30,
+   "now": 35,
    "trend30": 0,
    "why": {
     "lag60": null,
@@ -16,19 +16,19 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
-   "f30": 30,
+   "f30": 35,
    "f30_lo": 25,
    "f30_hi": 45,
    "f60": 35,
-   "f60_lo": 25,
+   "f60_lo": 30,
    "f60_hi": 45,
    "f90": 40,
-   "f90_lo": 25,
+   "f90_lo": 30,
    "f90_hi": 45,
-   "f120": 40,
+   "f120": 45,
    "f120_lo": 30,
    "f120_hi": 50,
    "score30_mae": 5.2,
@@ -48,8 +48,56 @@
    "score120_in5": 74,
    "score120_pairs": 1128,
    "people": null,
-   "people_lo": 150,
-   "people_hi": 495,
+   "people_lo": 175,
+   "people_hi": 578,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "The Many Adventures of Winnie the Pooh",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 15,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 9,
+    "park_busy": 0,
+    "mins_open": -10,
+    "mins_close": 910
+   },
+   "f30": 20,
+   "f30_lo": 10,
+   "f30_hi": 30,
+   "f60": 20,
+   "f60_lo": 10,
+   "f60_hi": 30,
+   "f90": 25,
+   "f90_lo": 15,
+   "f90_hi": 35,
+   "f120": 30,
+   "f120_lo": 15,
+   "f120_hi": 35,
+   "score30_mae": 5.5,
+   "score30_in10": 93,
+   "score30_in5": 72,
+   "score30_pairs": 1465,
+   "score60_mae": 5.1,
+   "score60_in10": 93,
+   "score60_in5": 76,
+   "score60_pairs": 1400,
+   "score90_mae": 5.4,
+   "score90_in10": 94,
+   "score90_in5": 74,
+   "score90_pairs": 1366,
+   "score120_mae": 5.3,
+   "score120_in10": 93,
+   "score120_in5": 73,
+   "score120_pairs": 1301,
+   "people": null,
+   "people_lo": 45,
+   "people_hi": 150,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -64,8 +112,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 25,
    "f30_lo": 10,
@@ -101,54 +149,6 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
-   "name": "The Many Adventures of Winnie the Pooh",
-   "now": 10,
-   "trend30": 0,
-   "why": {
-    "lag60": null,
-    "lag120": null,
-    "lag_yday": 20,
-    "down60": 0,
-    "reopened": false,
-    "park_mean": 9,
-    "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
-   },
-   "f30": 20,
-   "f30_lo": 5,
-   "f30_hi": 30,
-   "f60": 20,
-   "f60_lo": 10,
-   "f60_hi": 30,
-   "f90": 25,
-   "f90_lo": 10,
-   "f90_hi": 35,
-   "f120": 25,
-   "f120_lo": 10,
-   "f120_hi": 35,
-   "score30_mae": 5.5,
-   "score30_in10": 93,
-   "score30_in5": 72,
-   "score30_pairs": 1465,
-   "score60_mae": 5.1,
-   "score60_in10": 93,
-   "score60_in5": 76,
-   "score60_pairs": 1400,
-   "score90_mae": 5.4,
-   "score90_in10": 94,
-   "score90_in5": 74,
-   "score90_pairs": 1366,
-   "score120_mae": 5.3,
-   "score120_in10": 93,
-   "score120_in5": 73,
-   "score120_pairs": 1301,
-   "people": null,
-   "people_lo": 30,
-   "people_hi": 100,
-   "people_basis": "Uncalibrated operating scenario; not measured attendance"
-  },
-  {
    "name": "Mad Tea Party",
    "now": 5,
    "trend30": 0,
@@ -160,8 +160,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -197,6 +197,54 @@
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
+   "name": "Prince Charming Regal Carrousel",
+   "now": 5,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": null,
+    "down60": 0,
+    "reopened": false,
+    "park_mean": 9,
+    "park_busy": 0,
+    "mins_open": -10,
+    "mins_close": 910
+   },
+   "f30": 5,
+   "f30_lo": 5,
+   "f30_hi": 5,
+   "f60": 5,
+   "f60_lo": 5,
+   "f60_hi": 10,
+   "f90": 5,
+   "f90_lo": 5,
+   "f90_hi": 10,
+   "f120": 5,
+   "f120_lo": 5,
+   "f120_hi": 10,
+   "score30_mae": 1.1,
+   "score30_in10": 99,
+   "score30_in5": 98,
+   "score30_pairs": 1515,
+   "score60_mae": 1.6,
+   "score60_in10": 99,
+   "score60_in5": 96,
+   "score60_pairs": 1448,
+   "score90_mae": 1.8,
+   "score90_in10": 99,
+   "score90_in5": 94,
+   "score90_pairs": 1389,
+   "score120_mae": 1.9,
+   "score120_in10": 99,
+   "score120_in5": 94,
+   "score120_pairs": 1352,
+   "people": null,
+   "people_lo": 100,
+   "people_hi": 125,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
    "name": "Under the Sea - Journey of The Little Mermaid",
    "now": 5,
    "trend30": 0,
@@ -208,8 +256,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +304,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -304,8 +352,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -352,8 +400,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -400,8 +448,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -448,8 +496,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -496,8 +544,8 @@
     "reopened": false,
     "park_mean": 9,
     "park_busy": 0,
-    "mins_open": -15,
-    "mins_close": 915
+    "mins_open": -10,
+    "mins_close": 910
    },
    "f30": 5,
    "f30_lo": 5,
@@ -650,23 +698,49 @@
    {
     "t": "07:35",
     "actual": 25
-   }
-  ],
-  "Peter Pan's Flight": [
+   },
    {
-    "t": "07:35",
-    "closed": 1
+    "t": "07:50",
+    "actual": 35
    }
   ],
   "The Many Adventures of Winnie the Pooh": [
    {
     "t": "07:35",
     "actual": 10
+   },
+   {
+    "t": "07:50",
+    "actual": 15
+   }
+  ],
+  "Peter Pan's Flight": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 15
    }
   ],
   "Mad Tea Party": [
    {
     "t": "07:35",
+    "actual": 5
+   },
+   {
+    "t": "07:50",
+    "actual": 5
+   }
+  ],
+  "Prince Charming Regal Carrousel": [
+   {
+    "t": "07:35",
+    "closed": 1
+   },
+   {
+    "t": "07:50",
     "actual": 5
    }
   ],
@@ -674,17 +748,29 @@
    {
     "t": "07:35",
     "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ],
   "Buzz Lightyear\u2019s Space Ranger Spin": [
    {
     "t": "07:35",
     "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ],
   "Dumbo the Flying Elephant": [
    {
     "t": "07:35",
+    "actual": 5
+   },
+   {
+    "t": "07:50",
     "actual": 5
    }
   ],
@@ -692,24 +778,40 @@
    {
     "t": "07:35",
     "actual": 5
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ],
   "Tomorrowland Speedway": [
    {
     "t": "07:35",
     "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ],
   "\"it's a small world\"": [
    {
     "t": "07:35",
     "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ],
   "Tomorrowland Transit Authority PeopleMover": [
    {
     "t": "07:35",
     "closed": 1
+   },
+   {
+    "t": "07:50",
+    "actual": 5
    }
   ]
  },
@@ -751,7 +853,7 @@
    }
   }
  },
- "lookback_debug": "log rows 18512; act (8852, 31) idx 2026-10-30 04:00:00+00:00..2026-12-19 12:45:00+00:00; slots 1; lookback rides 11; today graded 81",
+ "lookback_debug": "log rows 18560; act (8853, 31) idx 2026-10-30 04:00:00+00:00..2026-12-19 12:50:00+00:00; slots 2; lookback rides 12; today graded 81",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-19T12:33:30.516563+00:00",
@@ -998,14 +1100,14 @@
    "park_label": "Hollywood Studios"
   },
   "AK": {
-   "updated": "2026-12-19T12:42:28.525140+00:00",
-   "last_sample": "2026-12-19T12:40:36+00:00",
+   "updated": "2026-12-19T12:47:31.533722+00:00",
+   "last_sample": "2026-12-19T12:45:37+00:00",
    "samples": 211118,
    "history_samples": 0,
    "rides": [
     {
      "name": "Avatar Flight of Passage",
-     "now": 45,
+     "now": 55,
      "trend30": 0,
      "why": {
       "lag60": null,
@@ -1018,9 +1120,9 @@
       "mins_open": -25,
       "mins_close": 745
      },
-     "f30": 55,
-     "f30_lo": 40,
-     "f30_hi": 60,
+     "f30": 65,
+     "f30_lo": 50,
+     "f30_hi": 70,
      "score30_mae": 8.8,
      "score30_in5": 57,
      "score30_in10": 77,
@@ -1028,9 +1130,9 @@
      "d30": 10,
      "d30_lo": -15,
      "d30_hi": 5,
-     "f60": 55,
-     "f60_lo": 40,
-     "f60_hi": 65,
+     "f60": 65,
+     "f60_lo": 50,
+     "f60_hi": 75,
      "score60_mae": 11.2,
      "score60_in5": 46,
      "score60_in10": 66,
@@ -1038,9 +1140,9 @@
      "d60": 10,
      "d60_lo": -15,
      "d60_hi": 10,
-     "f90": 55,
-     "f90_lo": 40,
-     "f90_hi": 70,
+     "f90": 65,
+     "f90_lo": 50,
+     "f90_hi": 80,
      "score90_mae": 11.9,
      "score90_in5": 44,
      "score90_in10": 63,
@@ -1048,9 +1150,9 @@
      "d90": 10,
      "d90_lo": -15,
      "d90_hi": 15,
-     "f120": 65,
-     "f120_lo": 50,
-     "f120_hi": 75,
+     "f120": 75,
+     "f120_lo": 60,
+     "f120_hi": 85,
      "score120_mae": 11.5,
      "score120_in5": 44,
      "score120_in10": 65,
