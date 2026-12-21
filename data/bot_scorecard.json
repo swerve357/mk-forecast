@@ -1,45 +1,55 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-21T14:12:56.456292+00:00",
+ "updated": "2026-12-21T14:18:11.426665+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-20 17:05:00-05:00",
   "Enchanted Tales with Belle": "2026-12-20 17:40:00-05:00",
   "Pirates of the Caribbean": "2026-12-21 00:10:00-05:00",
   "Space Mountain": "2026-12-21 00:10:00-05:00",
-  "The Hall of Presidents": "2026-12-20 18:05:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-21 00:10:00-05:00"
+  "The Hall of Presidents": "2026-12-20 18:05:00-05:00"
  },
- "decisions_open": 12,
+ "decisions_open": 13,
  "graded_all": {
-  "n": 2003,
+  "n": 2000,
   "wins": 321,
-  "losses": 817,
+  "losses": 814,
   "ties": 865,
-  "mae_base": 4.03,
-  "mae_shadow": 5.9
+  "mae_base": 4.01,
+  "mae_shadow": 5.85
  },
  "by_type": {
   "D1": {
-   "n": 859,
+   "n": 857,
    "wins": 234,
-   "losses": 625,
+   "losses": 623,
    "ties": 0,
-   "mae_base": 4.73,
-   "mae_shadow": 7.01
+   "mae_base": 4.72,
+   "mae_shadow": 6.99
   },
   "D2": {
-   "n": 1144,
+   "n": 1143,
    "wins": 87,
-   "losses": 192,
+   "losses": 191,
    "ties": 865,
-   "mae_base": 3.51,
-   "mae_shadow": 5.06
+   "mae_base": 3.47,
+   "mae_shadow": 4.99
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 3,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-3745",
+   "type": "D2",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
+   "horizon": 30,
+   "base": 35.0,
+   "shadow": 10.0,
+   "reason": "reopened after 550 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
