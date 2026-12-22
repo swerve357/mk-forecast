@@ -1,14 +1,13 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-22T17:27:39.633078+00:00",
+ "updated": "2026-12-22T17:33:01.613628+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "Pirates of the Caribbean": "2026-12-22 11:30:00-05:00",
   "Seven Dwarfs Mine Train": "2026-12-22 07:50:00-05:00",
   "Space Mountain": "2026-12-22 11:10:00-05:00"
  },
- "decisions_open": 0,
+ "decisions_open": 1,
  "graded_all": {
   "n": 2000,
   "wins": 319,
@@ -35,8 +34,19 @@
    "mae_shadow": 4.95
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 1,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-3806",
+   "type": "D2",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "Pirates of the Caribbean",
+   "horizon": 30,
+   "base": 25.0,
+   "shadow": 10.0,
+   "reason": "reopened after 65 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
