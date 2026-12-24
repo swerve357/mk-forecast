@@ -1,18 +1,18 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-24T20:57:40.267189+00:00",
+ "updated": "2026-12-24T21:03:16.373393+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Seven Dwarfs Mine Train": "2026-12-24 15:50:00-05:00"
  },
- "decisions_open": 23,
+ "decisions_open": 55,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 311,
   "losses": 824,
-  "ties": 865,
-  "mae_base": 3.93,
+  "ties": 866,
+  "mae_base": 3.94,
   "mae_shadow": 5.87
  },
  "by_type": {
@@ -25,16 +25,67 @@
    "mae_shadow": 7.02
   },
   "D2": {
-   "n": 1152,
+   "n": 1153,
    "wins": 83,
    "losses": 204,
-   "ties": 865,
-   "mae_base": 3.36,
-   "mae_shadow": 5.02
+   "ties": 866,
+   "mae_base": 3.37,
+   "mae_shadow": 5.03
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 33,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-3996",
+   "type": "D1",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Under the Sea - Journey of The Little Mermaid",
+   "horizon": 60,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Seven Dwarfs Mine Train (posted 50) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3997",
+   "type": "D1",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Under the Sea - Journey of The Little Mermaid",
+   "horizon": 90,
+   "base": 20.0,
+   "shadow": 25.0,
+   "reason": "Seven Dwarfs Mine Train (posted 50) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3998",
+   "type": "D1",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Walt Disney World Railroad - Fantasyland",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Seven Dwarfs Mine Train (posted 50) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-3999",
+   "type": "D1",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Walt Disney World Railroad - Fantasyland",
+   "horizon": 60,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Seven Dwarfs Mine Train (posted 50) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4000",
+   "type": "D1",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Walt Disney World Railroad - Fantasyland",
+   "horizon": 90,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Seven Dwarfs Mine Train (posted 50) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
