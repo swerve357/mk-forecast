@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T04:27:39.063170+00:00",
- "last_sample": "2026-12-24T04:25:39+00:00",
- "samples": 533281,
+ "updated": "2026-12-24T04:32:35.300141+00:00",
+ "last_sample": "2026-12-24T04:30:43+00:00",
+ "samples": 533317,
  "history_samples": 11713,
  "rides": [],
  "metrics": {
@@ -155,7 +155,7 @@
    }
   }
  },
- "lookback_debug": "log rows 26284; act (9772, 31) idx 2026-10-30 04:00:00+00:00..2026-12-24 04:00:00+00:00; slots 15; lookback rides 0; today graded 17666",
+ "lookback_debug": "log rows 26176; act (9772, 31) idx 2026-10-30 04:00:00+00:00..2026-12-24 04:00:00+00:00; slots 14; lookback rides 0; today graded 17666",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-24T04:13:21.646128+00:00",
@@ -317,15 +317,15 @@
    "park_label": "EPCOT"
   },
   "HS": {
-   "updated": "2026-12-24T04:27:40.879520+00:00",
-   "last_sample": "2026-12-24T04:25:39+00:00",
+   "updated": "2026-12-24T04:32:37.079778+00:00",
+   "last_sample": "2026-12-24T04:30:43+00:00",
    "samples": 188240,
    "history_samples": 0,
    "rides": [
     {
      "name": "Rock \u2019n\u2019 Roller Coaster Starring The Muppets",
-     "now": 30,
-     "trend30": -30,
+     "now": 40,
+     "trend30": 10,
      "why": {
       "lag60": null,
       "lag120": null,
@@ -337,9 +337,9 @@
       "mins_open": 855,
       "mins_close": -255
      },
-     "f30": 40,
-     "f30_lo": 25,
-     "f30_hi": 50,
+     "f30": 50,
+     "f30_lo": 35,
+     "f30_hi": 60,
      "score30_mae": 10.0,
      "score30_in5": 49,
      "score30_in10": 71,
@@ -347,9 +347,9 @@
      "d30": 10,
      "d30_lo": -15,
      "d30_hi": 10,
-     "f60": 35,
-     "f60_lo": 25,
-     "f60_hi": 45,
+     "f60": 45,
+     "f60_lo": 35,
+     "f60_hi": 55,
      "score60_mae": 10.2,
      "score60_in5": 48,
      "score60_in10": 70,
@@ -357,9 +357,9 @@
      "d60": 5,
      "d60_lo": -10,
      "d60_hi": 10,
-     "f90": 40,
-     "f90_lo": 20,
-     "f90_hi": 50,
+     "f90": 50,
+     "f90_lo": 30,
+     "f90_hi": 60,
      "score90_mae": 11.0,
      "score90_in5": 44,
      "score90_in10": 67,
@@ -367,9 +367,9 @@
      "d90": 10,
      "d90_lo": -20,
      "d90_hi": 10,
-     "f120": 40,
-     "f120_lo": 20,
-     "f120_hi": 50,
+     "f120": 50,
+     "f120_lo": 30,
+     "f120_hi": 60,
      "score120_mae": 10.9,
      "score120_in5": 45,
      "score120_in10": 68,
@@ -439,7 +439,7 @@
     {
      "name": "Toy Story Mania!",
      "now": 20,
-     "trend30": 5,
+     "trend30": 0,
      "why": {
       "lag60": 5,
       "lag120": 25,
@@ -496,7 +496,7 @@
     {
      "name": "Star Wars: Rise of the Resistance",
      "now": 15,
-     "trend30": -5,
+     "trend30": 0,
      "why": {
       "lag60": 15,
       "lag120": 35,
@@ -781,7 +781,7 @@
     {
      "name": "Alien Swirling Saucers",
      "now": 5,
-     "trend30": -5,
+     "trend30": 0,
      "why": {
       "lag60": 10,
       "lag120": 5,
