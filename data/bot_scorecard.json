@@ -1,20 +1,19 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-24T14:08:00.904060+00:00",
+ "updated": "2026-12-24T14:13:04.482661+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-23 17:10:00-05:00",
   "Enchanted Tales with Belle": "2026-12-23 19:35:00-05:00",
-  "Space Mountain": "2026-12-24 08:15:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-24 08:50:00-05:00"
+  "Space Mountain": "2026-12-24 08:15:00-05:00"
  },
- "decisions_open": 7,
+ "decisions_open": 8,
  "graded_all": {
-  "n": 2002,
+  "n": 2000,
   "wins": 312,
-  "losses": 827,
-  "ties": 863,
+  "losses": 826,
+  "ties": 862,
   "mae_base": 3.93,
   "mae_shadow": 5.85
  },
@@ -28,46 +27,26 @@
    "mae_shadow": 7.01
   },
   "D2": {
-   "n": 1150,
+   "n": 1148,
    "wins": 83,
-   "losses": 204,
-   "ties": 863,
+   "losses": 203,
+   "ties": 862,
    "mae_base": 3.36,
-   "mae_shadow": 5.0
+   "mae_shadow": 4.99
   }
  },
- "new_decisions_this_run": 3,
- "graded_this_run": 2,
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
  "last_decisions": [
   {
-   "id": "cb-3927",
+   "id": "cb-3930",
    "type": "D2",
-   "event_ride": "Jingle Cruise",
-   "ride": "Jingle Cruise",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
    "horizon": 30,
-   "base": 35.0,
-   "shadow": 5.0,
-   "reason": "reopened after 30 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-3928",
-   "type": "D2",
-   "event_ride": "Walt Disney World Railroad - Fantasyland",
-   "ride": "Walt Disney World Railroad - Fantasyland",
-   "horizon": 30,
-   "base": 15.0,
+   "base": 30.0,
    "shadow": 15.0,
-   "reason": "reopened after 870 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-3929",
-   "type": "D2",
-   "event_ride": "Walt Disney World Railroad - Main Street, U.S.A.",
-   "ride": "Walt Disney World Railroad - Main Street, U.S.A.",
-   "horizon": 30,
-   "base": 15.0,
-   "shadow": 15.0,
-   "reason": "reopened after 870 min down; shadow = first posted wait at reopen"
+   "reason": "reopened after 25 min down; shadow = first posted wait at reopen"
   }
  ],
  "debug": ""
