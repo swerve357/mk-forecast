@@ -1,29 +1,28 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-25T18:17:43.875390+00:00",
+ "updated": "2026-12-25T18:23:05.982163+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "Prince Charming Regal Carrousel": "2026-12-25 13:10:00-05:00",
   "Seven Dwarfs Mine Train": "2026-12-25 12:20:00-05:00",
   "The Many Adventures of Winnie the Pooh": "2026-12-25 12:20:00-05:00"
  },
- "decisions_open": 36,
+ "decisions_open": 37,
  "graded_all": {
-  "n": 2001,
+  "n": 2000,
   "wins": 328,
-  "losses": 805,
+  "losses": 804,
   "ties": 868,
-  "mae_base": 3.93,
+  "mae_base": 3.94,
   "mae_shadow": 5.77
  },
  "by_type": {
   "D1": {
-   "n": 844,
+   "n": 843,
    "wins": 242,
-   "losses": 602,
+   "losses": 601,
    "ties": 0,
-   "mae_base": 4.61,
+   "mae_base": 4.62,
    "mae_shadow": 6.75
   },
   "D2": {
@@ -35,8 +34,19 @@
    "mae_shadow": 5.06
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 1,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-4120",
+   "type": "D2",
+   "event_ride": "Prince Charming Regal Carrousel",
+   "ride": "Prince Charming Regal Carrousel",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 15 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
