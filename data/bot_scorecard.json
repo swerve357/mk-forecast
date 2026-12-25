@@ -1,43 +1,53 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-25T14:33:15.115056+00:00",
+ "updated": "2026-12-25T14:37:31.272732+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-24 17:05:00-05:00",
-  "Country Bear Musical Jamboree": "2026-12-24 23:10:00-05:00",
   "Enchanted Tales with Belle": "2026-12-24 19:40:00-05:00",
   "Pirates of the Caribbean": "2026-12-25 09:05:00-05:00"
  },
- "decisions_open": 4,
+ "decisions_open": 2,
  "graded_all": {
-  "n": 2001,
+  "n": 2003,
   "wins": 315,
-  "losses": 806,
-  "ties": 880,
+  "losses": 805,
+  "ties": 883,
   "mae_base": 3.91,
-  "mae_shadow": 5.77
+  "mae_shadow": 5.76
  },
  "by_type": {
   "D1": {
-   "n": 833,
+   "n": 832,
    "wins": 229,
-   "losses": 604,
+   "losses": 603,
    "ties": 0,
    "mae_base": 4.62,
    "mae_shadow": 6.87
   },
   "D2": {
-   "n": 1168,
+   "n": 1171,
    "wins": 86,
    "losses": 202,
-   "ties": 880,
+   "ties": 883,
    "mae_base": 3.41,
-   "mae_shadow": 4.99
+   "mae_shadow": 4.97
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 1,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 3,
+ "last_decisions": [
+  {
+   "id": "cb-4030",
+   "type": "D2",
+   "event_ride": "Country Bear Musical Jamboree",
+   "ride": "Country Bear Musical Jamboree",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 630 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
