@@ -1,7 +1,7 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-25T13:09:11.725946+00:00",
+ "updated": "2026-12-25T13:12:21.205963+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-24 17:05:00-05:00",
@@ -11,20 +11,20 @@
   "Monsters, Inc. Laugh Floor": "2026-12-24 22:10:00-05:00",
   "Pirates of the Caribbean": "2026-12-24 23:10:00-05:00",
   "The Hall of Presidents": "2026-12-24 21:05:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-25 07:55:00-05:00",
   "Tiana's Bayou Adventure": "2026-12-24 23:10:00-05:00",
+  "Tomorrowland Transit Authority PeopleMover": "2026-12-25 08:15:00-05:00",
   "Walt Disney World Railroad - Fantasyland": "2026-12-24 18:35:00-05:00",
   "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-24 18:35:00-05:00",
   "Walt Disney's Enchanted Tiki Room": "2026-12-24 23:10:00-05:00"
  },
- "decisions_open": 15,
+ "decisions_open": 6,
  "graded_all": {
-  "n": 2000,
-  "wins": 316,
-  "losses": 818,
-  "ties": 866,
-  "mae_base": 3.89,
-  "mae_shadow": 5.78
+  "n": 2010,
+  "wins": 317,
+  "losses": 819,
+  "ties": 874,
+  "mae_base": 3.88,
+  "mae_shadow": 5.77
  },
  "by_type": {
   "D1": {
@@ -36,36 +36,26 @@
    "mae_shadow": 6.86
   },
   "D2": {
-   "n": 1154,
-   "wins": 85,
-   "losses": 203,
-   "ties": 866,
-   "mae_base": 3.38,
-   "mae_shadow": 4.99
+   "n": 1164,
+   "wins": 86,
+   "losses": 204,
+   "ties": 874,
+   "mae_base": 3.37,
+   "mae_shadow": 4.97
   }
  },
- "new_decisions_this_run": 2,
- "graded_this_run": 0,
+ "new_decisions_this_run": 1,
+ "graded_this_run": 10,
  "last_decisions": [
   {
-   "id": "cb-4021",
+   "id": "cb-4023",
    "type": "D2",
-   "event_ride": "Jingle Cruise",
-   "ride": "Jingle Cruise",
-   "horizon": 30,
-   "base": 10.0,
-   "shadow": 10.0,
-   "reason": "reopened after 540 min down; shadow = first posted wait at reopen"
-  },
-  {
-   "id": "cb-4022",
-   "type": "D2",
-   "event_ride": "The Magic Carpets of Aladdin",
-   "ride": "The Magic Carpets of Aladdin",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
    "horizon": 30,
    "base": 5.0,
    "shadow": 5.0,
-   "reason": "reopened after 540 min down; shadow = first posted wait at reopen"
+   "reason": "reopened after 20 min down; shadow = first posted wait at reopen"
   }
  ],
  "debug": ""
