@@ -1,20 +1,19 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-25T18:52:58.092225+00:00",
+ "updated": "2026-12-25T18:57:29.965721+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Pirates of the Caribbean": "2026-12-25 13:45:00-05:00",
-  "Seven Dwarfs Mine Train": "2026-12-25 12:20:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-25 12:20:00-05:00"
+  "Seven Dwarfs Mine Train": "2026-12-25 12:20:00-05:00"
  },
- "decisions_open": 19,
+ "decisions_open": 28,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 336,
   "losses": 798,
-  "ties": 866,
-  "mae_base": 3.99,
+  "ties": 867,
+  "mae_base": 3.98,
   "mae_shadow": 5.78
  },
  "by_type": {
@@ -27,16 +26,67 @@
    "mae_shadow": 6.77
   },
   "D2": {
-   "n": 1155,
+   "n": 1156,
    "wins": 86,
    "losses": 203,
-   "ties": 866,
+   "ties": 867,
    "mae_base": 3.44,
    "mae_shadow": 5.06
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 10,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-4126",
+   "type": "D1",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "The Magic Carpets of Aladdin",
+   "horizon": 90,
+   "base": 25.0,
+   "shadow": 30.0,
+   "reason": "Pirates of the Caribbean (posted 55) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4127",
+   "type": "D1",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "Walt Disney's Enchanted Tiki Room",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Pirates of the Caribbean (posted 55) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4128",
+   "type": "D1",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "Walt Disney's Enchanted Tiki Room",
+   "horizon": 60,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Pirates of the Caribbean (posted 55) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4129",
+   "type": "D1",
+   "event_ride": "Pirates of the Caribbean",
+   "ride": "Walt Disney's Enchanted Tiki Room",
+   "horizon": 90,
+   "base": 10.0,
+   "shadow": 15.0,
+   "reason": "Pirates of the Caribbean (posted 55) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4130",
+   "type": "D2",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
+   "horizon": 30,
+   "base": 45.0,
+   "shadow": 40.0,
+   "reason": "reopened after 100 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
