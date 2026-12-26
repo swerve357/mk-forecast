@@ -1,22 +1,23 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-26T23:27:59.157360+00:00",
+ "updated": "2026-12-26T23:33:45.749857+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-26 17:10:00-05:00",
   "Casey Jr. Splash 'N' Soak Station": "2026-12-26 18:05:00-05:00",
   "Main Street Vehicles": "2026-12-26 16:10:00-05:00",
-  "Tiana's Bayou Adventure": "2026-12-26 16:50:00-05:00"
+  "Walt Disney World Railroad - Fantasyland": "2026-12-26 18:35:00-05:00",
+  "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-26 18:35:00-05:00"
  },
  "decisions_open": 4,
  "graded_all": {
-  "n": 2000,
+  "n": 2001,
   "wins": 355,
   "losses": 817,
-  "ties": 828,
+  "ties": 829,
   "mae_base": 4.1,
-  "mae_shadow": 5.91
+  "mae_shadow": 5.92
  },
  "by_type": {
   "D1": {
@@ -28,16 +29,27 @@
    "mae_shadow": 6.85
   },
   "D2": {
-   "n": 1103,
+   "n": 1104,
    "wins": 77,
    "losses": 198,
-   "ties": 828,
-   "mae_base": 3.41,
-   "mae_shadow": 5.15
+   "ties": 829,
+   "mae_base": 3.42,
+   "mae_shadow": 5.16
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 1,
+ "last_decisions": [
+  {
+   "id": "cb-4235",
+   "type": "D2",
+   "event_ride": "Tiana's Bayou Adventure",
+   "ride": "Tiana's Bayou Adventure",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 105 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
