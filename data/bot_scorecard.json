@@ -1,15 +1,14 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-26T17:32:19.126379+00:00",
+ "updated": "2026-12-26T17:38:04.516312+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Big Thunder Mountain Railroad": "2026-12-26 10:45:00-05:00",
-  "Enchanted Tales with Belle": "2026-12-26 11:30:00-05:00",
   "Space Mountain": "2026-12-26 11:05:00-05:00",
   "Tomorrowland Transit Authority PeopleMover": "2026-12-26 12:25:00-05:00"
  },
- "decisions_open": 7,
+ "decisions_open": 8,
  "graded_all": {
   "n": 2000,
   "wins": 335,
@@ -36,8 +35,19 @@
    "mae_shadow": 5.09
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 1,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-4190",
+   "type": "D2",
+   "event_ride": "Enchanted Tales with Belle",
+   "ride": "Enchanted Tales with Belle",
+   "horizon": 30,
+   "base": 20.0,
+   "shadow": 15.0,
+   "reason": "reopened after 70 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
