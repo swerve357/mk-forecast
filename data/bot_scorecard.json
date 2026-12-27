@@ -1,19 +1,17 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-27T01:38:03.711536+00:00",
+ "updated": "2026-12-27T01:43:21.658172+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-26 17:10:00-05:00",
   "Casey Jr. Splash 'N' Soak Station": "2026-12-26 18:05:00-05:00",
   "Enchanted Tales with Belle": "2026-12-26 19:40:00-05:00",
   "Main Street Vehicles": "2026-12-26 16:10:00-05:00",
-  "The Many Adventures of Winnie the Pooh": "2026-12-26 19:50:00-05:00",
-  "Under the Sea - Journey of The Little Mermaid": "2026-12-26 19:30:00-05:00",
   "Walt Disney World Railroad - Fantasyland": "2026-12-26 18:35:00-05:00",
   "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-26 18:35:00-05:00"
  },
- "decisions_open": 23,
+ "decisions_open": 25,
  "graded_all": {
   "n": 2000,
   "wins": 361,
@@ -40,8 +38,29 @@
    "mae_shadow": 5.19
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 2,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-4287",
+   "type": "D2",
+   "event_ride": "The Many Adventures of Winnie the Pooh",
+   "ride": "The Many Adventures of Winnie the Pooh",
+   "horizon": 30,
+   "base": 35.0,
+   "shadow": 15.0,
+   "reason": "reopened after 55 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-4288",
+   "type": "D2",
+   "event_ride": "Under the Sea - Journey of The Little Mermaid",
+   "ride": "Under the Sea - Journey of The Little Mermaid",
+   "horizon": 30,
+   "base": 30.0,
+   "shadow": 35.0,
+   "reason": "reopened after 75 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
