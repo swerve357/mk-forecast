@@ -1,36 +1,35 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-27T01:13:02.865484+00:00",
+ "updated": "2026-12-27T01:18:22.062491+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-26 17:10:00-05:00",
   "Casey Jr. Splash 'N' Soak Station": "2026-12-26 18:05:00-05:00",
   "Enchanted Tales with Belle": "2026-12-26 19:40:00-05:00",
   "Main Street Vehicles": "2026-12-26 16:10:00-05:00",
-  "Prince Charming Regal Carrousel": "2026-12-26 20:05:00-05:00",
   "The Many Adventures of Winnie the Pooh": "2026-12-26 19:50:00-05:00",
   "Under the Sea - Journey of The Little Mermaid": "2026-12-26 19:30:00-05:00",
   "Walt Disney World Railroad - Fantasyland": "2026-12-26 18:35:00-05:00",
   "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-26 18:35:00-05:00"
  },
- "decisions_open": 35,
+ "decisions_open": 29,
  "graded_all": {
-  "n": 2000,
-  "wins": 358,
-  "losses": 826,
+  "n": 2007,
+  "wins": 359,
+  "losses": 832,
   "ties": 816,
   "mae_base": 4.13,
-  "mae_shadow": 5.94
+  "mae_shadow": 5.96
  },
  "by_type": {
   "D1": {
-   "n": 913,
-   "wins": 281,
-   "losses": 632,
+   "n": 920,
+   "wins": 282,
+   "losses": 638,
    "ties": 0,
-   "mae_base": 4.92,
-   "mae_shadow": 6.84
+   "mae_base": 4.93,
+   "mae_shadow": 6.86
   },
   "D2": {
    "n": 1087,
@@ -41,8 +40,19 @@
    "mae_shadow": 5.19
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 7,
+ "last_decisions": [
+  {
+   "id": "cb-4286",
+   "type": "D2",
+   "event_ride": "Prince Charming Regal Carrousel",
+   "ride": "Prince Charming Regal Carrousel",
+   "horizon": 30,
+   "base": 30.0,
+   "shadow": 30.0,
+   "reason": "reopened after 15 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
