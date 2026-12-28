@@ -1,32 +1,34 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-28T23:33:24.697368+00:00",
+ "updated": "2026-12-28T23:40:17.953665+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-28 17:05:00-05:00",
   "Casey Jr. Splash 'N' Soak Station": "2026-12-28 18:10:00-05:00",
   "Haunted Mansion": "2026-12-28 18:25:00-05:00",
   "Main Street Vehicles": "2026-12-28 16:05:00-05:00",
-  "Space Mountain": "2026-12-28 17:55:00-05:00"
+  "Space Mountain": "2026-12-28 17:55:00-05:00",
+  "Walt Disney World Railroad - Fantasyland": "2026-12-28 18:40:00-05:00",
+  "Walt Disney World Railroad - Main Street, U.S.A.": "2026-12-28 18:40:00-05:00"
  },
- "decisions_open": 19,
+ "decisions_open": 16,
  "graded_all": {
-  "n": 2000,
-  "wins": 349,
-  "losses": 825,
+  "n": 2006,
+  "wins": 351,
+  "losses": 829,
   "ties": 826,
-  "mae_base": 4.29,
-  "mae_shadow": 6.11
+  "mae_base": 4.31,
+  "mae_shadow": 6.14
  },
  "by_type": {
   "D1": {
-   "n": 897,
-   "wins": 268,
-   "losses": 629,
+   "n": 903,
+   "wins": 270,
+   "losses": 633,
    "ties": 0,
-   "mae_base": 5.07,
-   "mae_shadow": 7.08
+   "mae_base": 5.11,
+   "mae_shadow": 7.13
   },
   "D2": {
    "n": 1103,
@@ -37,8 +39,39 @@
    "mae_shadow": 5.33
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 3,
+ "graded_this_run": 6,
+ "last_decisions": [
+  {
+   "id": "cb-4409",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4410",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 60,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4411",
+   "type": "D1",
+   "event_ride": "Haunted Mansion",
+   "ride": "The Hall of Presidents",
+   "horizon": 90,
+   "base": 15.0,
+   "shadow": 20.0,
+   "reason": "Haunted Mansion (posted 40) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
