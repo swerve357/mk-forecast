@@ -1,14 +1,14 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-29T21:37:16.278511+00:00",
+ "updated": "2026-12-29T21:43:15.996478+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Astro Orbiter": "2026-12-29 16:30:00-05:00",
   "Main Street Vehicles": "2026-12-29 16:10:00-05:00",
   "Tomorrowland Transit Authority PeopleMover": "2026-12-29 16:35:00-05:00"
  },
- "decisions_open": 0,
+ "decisions_open": 15,
  "graded_all": {
   "n": 2000,
   "wins": 355,
@@ -35,8 +35,59 @@
    "mae_shadow": 5.34
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 15,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-4505",
+   "type": "D1",
+   "event_ride": "Astro Orbiter",
+   "ride": "TRON Lightcycle / Run",
+   "horizon": 60,
+   "base": 120.0,
+   "shadow": 95,
+   "reason": "Astro Orbiter (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4506",
+   "type": "D1",
+   "event_ride": "Astro Orbiter",
+   "ride": "TRON Lightcycle / Run",
+   "horizon": 90,
+   "base": 115.0,
+   "shadow": 95,
+   "reason": "Astro Orbiter (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4507",
+   "type": "D1",
+   "event_ride": "Astro Orbiter",
+   "ride": "Tomorrowland Speedway",
+   "horizon": 30,
+   "base": 35.0,
+   "shadow": 40.0,
+   "reason": "Astro Orbiter (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4508",
+   "type": "D1",
+   "event_ride": "Astro Orbiter",
+   "ride": "Tomorrowland Speedway",
+   "horizon": 60,
+   "base": 30.0,
+   "shadow": 35.0,
+   "reason": "Astro Orbiter (posted 45) down 15 min; same-land displacement +5"
+  },
+  {
+   "id": "cb-4509",
+   "type": "D1",
+   "event_ride": "Astro Orbiter",
+   "ride": "Tomorrowland Speedway",
+   "horizon": 90,
+   "base": 25.0,
+   "shadow": 30.0,
+   "reason": "Astro Orbiter (posted 45) down 15 min; same-land displacement +5"
+  }
+ ],
  "debug": ""
 }
