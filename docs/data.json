@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T12:42:51.528602+00:00",
- "last_sample": "2026-12-30T12:40:41+00:00",
- "samples": 598729,
+ "updated": "2026-12-30T12:48:19.849913+00:00",
+ "last_sample": "2026-12-30T12:45:48+00:00",
+ "samples": 598765,
  "history_samples": 11713,
  "rides": [
   {
@@ -16,8 +16,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 50,
    "f30_lo": 40,
@@ -29,7 +29,7 @@
    "f90_lo": 40,
    "f90_hi": 65,
    "f120": 50,
-   "f120_lo": 35,
+   "f120_lo": 40,
    "f120_hi": 65,
    "score30_mae": 6.5,
    "score30_in10": 87,
@@ -64,8 +64,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 35,
    "f30_lo": 25,
@@ -102,30 +102,30 @@
   },
   {
    "name": "Space Mountain",
-   "now": 25,
+   "now": 30,
    "trend30": 0,
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 25,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
-   "f30": 30,
-   "f30_lo": 15,
+   "f30": 35,
+   "f30_lo": 20,
    "f30_hi": 45,
    "f60": 35,
    "f60_lo": 20,
-   "f60_hi": 50,
+   "f60_hi": 55,
    "f90": 40,
-   "f90_lo": 20,
-   "f90_hi": 55,
-   "f120": 45,
-   "f120_lo": 20,
+   "f90_lo": 25,
+   "f90_hi": 60,
+   "f120": 50,
+   "f120_lo": 25,
    "f120_hi": 60,
    "score30_mae": 8.4,
    "score30_in10": 77,
@@ -144,8 +144,56 @@
    "score120_in5": 50,
    "score120_pairs": 1323,
    "people": null,
-   "people_lo": 150,
-   "people_hi": 500,
+   "people_lo": 180,
+   "people_hi": 600,
+   "people_basis": "Uncalibrated operating scenario; not measured attendance"
+  },
+  {
+   "name": "Buzz Lightyear\u2019s Space Ranger Spin",
+   "now": 15,
+   "trend30": 0,
+   "why": {
+    "lag60": null,
+    "lag120": null,
+    "lag_yday": 5,
+    "down60": 10,
+    "reopened": true,
+    "park_mean": 13,
+    "park_busy": 3,
+    "mins_open": -10,
+    "mins_close": -470
+   },
+   "f30": 20,
+   "f30_lo": 10,
+   "f30_hi": 35,
+   "f60": 25,
+   "f60_lo": 10,
+   "f60_hi": 45,
+   "f90": 35,
+   "f90_lo": 10,
+   "f90_hi": 50,
+   "f120": 40,
+   "f120_lo": 15,
+   "f120_hi": 55,
+   "score30_mae": 8.8,
+   "score30_in10": 74,
+   "score30_in5": 53,
+   "score30_pairs": 2012,
+   "score60_mae": 9.7,
+   "score60_in10": 72,
+   "score60_in5": 49,
+   "score60_pairs": 1940,
+   "score90_mae": 9.8,
+   "score90_in10": 72,
+   "score90_in5": 46,
+   "score90_pairs": 1870,
+   "score120_mae": 9.4,
+   "score120_in10": 70,
+   "score120_in5": 49,
+   "score120_pairs": 1799,
+   "people": null,
+   "people_lo": 100,
+   "people_hi": 330,
    "people_basis": "Uncalibrated operating scenario; not measured attendance"
   },
   {
@@ -155,13 +203,13 @@
    "why": {
     "lag60": null,
     "lag120": null,
-    "lag_yday": 10,
+    "lag_yday": 15,
     "down60": 0,
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 20,
    "f30_lo": 10,
@@ -172,7 +220,7 @@
    "f90": 25,
    "f90_lo": 10,
    "f90_hi": 35,
-   "f120": 25,
+   "f120": 30,
    "f120_lo": 10,
    "f120_hi": 40,
    "score30_mae": 6.2,
@@ -208,8 +256,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -256,8 +304,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -304,19 +352,19 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 5,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 10,
+   "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 20,
-   "f120": 10,
+   "f120": 15,
    "f120_lo": 5,
    "f120_hi": 25,
    "score30_mae": 5.2,
@@ -352,15 +400,15 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
    "f30_hi": 10,
    "f60": 5,
    "f60_lo": 5,
-   "f60_hi": 10,
+   "f60_hi": 15,
    "f90": 5,
    "f90_lo": 5,
    "f90_hi": 20,
@@ -400,8 +448,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -411,8 +459,8 @@
    "f60_hi": 20,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 25,
-   "f120": 15,
+   "f90_hi": 30,
+   "f120": 20,
    "f120_lo": 5,
    "f120_hi": 30,
    "score30_mae": 6.0,
@@ -448,8 +496,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -460,9 +508,9 @@
    "f90": 10,
    "f90_lo": 5,
    "f90_hi": 20,
-   "f120": 10,
+   "f120": 15,
    "f120_lo": 5,
-   "f120_hi": 20,
+   "f120_hi": 25,
    "score30_mae": 5.0,
    "score30_in10": 94,
    "score30_in5": 73,
@@ -496,8 +544,8 @@
     "reopened": false,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -507,8 +555,8 @@
    "f60_hi": 10,
    "f90": 5,
    "f90_lo": 5,
-   "f90_hi": 15,
-   "f120": 10,
+   "f90_hi": 20,
+   "f120": 15,
    "f120_lo": 5,
    "f120_hi": 25,
    "score30_mae": 5.4,
@@ -544,8 +592,8 @@
     "reopened": true,
     "park_mean": 13,
     "park_busy": 3,
-    "mins_open": -15,
-    "mins_close": -465
+    "mins_open": -10,
+    "mins_close": -470
    },
    "f30": 5,
    "f30_lo": 5,
@@ -712,6 +760,12 @@
     "actual": 25
    }
   ],
+  "Buzz Lightyear\u2019s Space Ranger Spin": [
+   {
+    "t": "07:40",
+    "closed": 1
+   }
+  ],
   "The Many Adventures of Winnie the Pooh": [
    {
     "t": "07:40",
@@ -768,7 +822,7 @@
   ]
  },
  "today": {},
- "lookback_debug": "log rows 19620; act (10885, 31) idx 2026-10-30 04:00:00+00:00..2026-12-30 12:45:00+00:00; slots 1; lookback rides 12; today graded 0",
+ "lookback_debug": "log rows 19672; act (10886, 31) idx 2026-10-30 04:00:00+00:00..2026-12-30 12:50:00+00:00; slots 1; lookback rides 13; today graded 0",
  "parks": {
   "EPCOT": {
    "updated": "2026-12-30T12:33:14.980845+00:00",
