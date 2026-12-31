@@ -1,21 +1,20 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-31T16:12:32.402067+00:00",
+ "updated": "2026-12-31T16:17:54.890891+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-30 17:10:00-05:00",
-  "Seven Dwarfs Mine Train": "2026-12-31 10:25:00-05:00",
-  "Swiss Family Treehouse": "2026-12-31 10:05:00-05:00"
+  "Seven Dwarfs Mine Train": "2026-12-31 10:25:00-05:00"
  },
- "decisions_open": 22,
+ "decisions_open": 23,
  "graded_all": {
-  "n": 2012,
-  "wins": 366,
+  "n": 2000,
+  "wins": 364,
   "losses": 892,
-  "ties": 754,
-  "mae_base": 4.49,
-  "mae_shadow": 6.43
+  "ties": 744,
+  "mae_base": 4.51,
+  "mae_shadow": 6.46
  },
  "by_type": {
   "D1": {
@@ -27,16 +26,27 @@
    "mae_shadow": 7.44
   },
   "D2": {
-   "n": 1013,
-   "wins": 77,
+   "n": 1001,
+   "wins": 75,
    "losses": 182,
-   "ties": 754,
-   "mae_base": 3.74,
-   "mae_shadow": 5.43
+   "ties": 744,
+   "mae_base": 3.76,
+   "mae_shadow": 5.48
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 12,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-4656",
+   "type": "D2",
+   "event_ride": "Swiss Family Treehouse",
+   "ride": "Swiss Family Treehouse",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 75 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
