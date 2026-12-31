@@ -1,41 +1,51 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2026-12-31T16:43:31.945457+00:00",
+ "updated": "2026-12-31T16:47:53.896987+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
-  "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-30 17:10:00-05:00",
-  "Seven Dwarfs Mine Train": "2026-12-31 10:25:00-05:00"
+  "A Pirate's Adventure ~ Treasures of the Seven Seas": "2026-12-30 17:10:00-05:00"
  },
- "decisions_open": 12,
+ "decisions_open": 13,
  "graded_all": {
-  "n": 2011,
-  "wins": 367,
-  "losses": 900,
-  "ties": 744,
+  "n": 2000,
+  "wins": 365,
+  "losses": 898,
+  "ties": 737,
   "mae_base": 4.5,
-  "mae_shadow": 6.45
+  "mae_shadow": 6.46
  },
  "by_type": {
   "D1": {
-   "n": 1010,
+   "n": 1008,
    "wins": 292,
-   "losses": 718,
+   "losses": 716,
    "ties": 0,
-   "mae_base": 5.23,
-   "mae_shadow": 7.42
+   "mae_base": 5.24,
+   "mae_shadow": 7.43
   },
   "D2": {
-   "n": 1001,
-   "wins": 75,
+   "n": 992,
+   "wins": 73,
    "losses": 182,
-   "ties": 744,
-   "mae_base": 3.76,
+   "ties": 737,
+   "mae_base": 3.74,
    "mae_shadow": 5.48
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 11,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-4657",
+   "type": "D2",
+   "event_ride": "Seven Dwarfs Mine Train",
+   "ride": "Seven Dwarfs Mine Train",
+   "horizon": 30,
+   "base": 70.0,
+   "shadow": 65.0,
+   "reason": "reopened after 85 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
