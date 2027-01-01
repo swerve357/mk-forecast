@@ -1,30 +1,29 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2027-01-01T20:38:16.351695+00:00",
+ "updated": "2027-01-01T20:42:29.908795+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Casey Jr. Splash 'N' Soak Station": "2026-12-31 18:10:00-05:00",
-  "Space Mountain": "2027-01-01 13:10:00-05:00",
   "TRON Lightcycle / Run": "2027-01-01 13:55:00-05:00"
  },
- "decisions_open": 8,
+ "decisions_open": 4,
  "graded_all": {
-  "n": 2000,
+  "n": 2005,
   "wins": 395,
-  "losses": 914,
+  "losses": 919,
   "ties": 691,
   "mae_base": 4.76,
-  "mae_shadow": 6.66
+  "mae_shadow": 6.67
  },
  "by_type": {
   "D1": {
-   "n": 1059,
+   "n": 1064,
    "wins": 321,
-   "losses": 738,
+   "losses": 743,
    "ties": 0,
    "mae_base": 5.6,
-   "mae_shadow": 7.64
+   "mae_shadow": 7.66
   },
   "D2": {
    "n": 941,
@@ -35,8 +34,19 @@
    "mae_shadow": 5.55
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 0,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 5,
+ "last_decisions": [
+  {
+   "id": "cb-4814",
+   "type": "D2",
+   "event_ride": "Space Mountain",
+   "ride": "Space Mountain",
+   "horizon": 30,
+   "base": 55.0,
+   "shadow": 50.0,
+   "reason": "reopened after 155 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
