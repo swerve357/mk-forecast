@@ -1,25 +1,21 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2027-01-02T13:59:48.164482+00:00",
+ "updated": "2027-01-02T14:03:10.894967+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "A Pirate's Adventure ~ Treasures of the Seven Seas": "2027-01-01 17:05:00-05:00",
   "Big Thunder Mountain Railroad": "2027-01-01 23:10:00-05:00",
   "Casey Jr. Splash 'N' Soak Station": "2026-12-31 18:10:00-05:00",
-  "Cinderella Castle": "2027-01-01 23:10:00-05:00",
   "Country Bear Musical Jamboree": "2027-01-01 23:10:00-05:00",
   "Enchanted Tales with Belle": "2027-01-01 19:35:00-05:00",
   "Haunted Mansion": "2027-01-01 23:10:00-05:00",
   "Jingle Cruise": "2027-01-02 08:15:00-05:00",
   "Main Street Vehicles": "2027-01-01 16:10:00-05:00",
-  "Mickey's PhilharMagic": "2027-01-01 23:10:00-05:00",
-  "Monsters, Inc. Laugh Floor": "2027-01-01 22:10:00-05:00",
   "Peter Pan's Flight": "2027-01-01 18:10:00-05:00",
   "Pirates of the Caribbean": "2027-01-01 23:10:00-05:00",
   "Space Mountain": "2027-01-01 23:10:00-05:00",
   "Swiss Family Treehouse": "2027-01-01 23:10:00-05:00",
-  "TRON Lightcycle / Run": "2027-01-01 23:10:00-05:00",
   "The Hall of Presidents": "2027-01-01 21:05:00-05:00",
   "The Magic Carpets of Aladdin": "2027-01-01 23:10:00-05:00",
   "Tiana's Bayou Adventure": "2027-01-01 23:10:00-05:00",
@@ -28,7 +24,7 @@
   "Walt Disney World Railroad - Main Street, U.S.A.": "2027-01-01 18:40:00-05:00",
   "Walt Disney's Enchanted Tiki Room": "2027-01-01 23:10:00-05:00"
  },
- "decisions_open": 16,
+ "decisions_open": 19,
  "graded_all": {
   "n": 2000,
   "wins": 394,
@@ -55,8 +51,39 @@
    "mae_shadow": 5.65
   }
  },
- "new_decisions_this_run": 0,
+ "new_decisions_this_run": 3,
  "graded_this_run": 0,
- "last_decisions": [],
+ "last_decisions": [
+  {
+   "id": "cb-4886",
+   "type": "D2",
+   "event_ride": "Mickey's PhilharMagic",
+   "ride": "Mickey's PhilharMagic",
+   "horizon": 30,
+   "base": 15.0,
+   "shadow": 15.0,
+   "reason": "reopened after 595 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-4887",
+   "type": "D2",
+   "event_ride": "Monsters, Inc. Laugh Floor",
+   "ride": "Monsters, Inc. Laugh Floor",
+   "horizon": 30,
+   "base": 10.0,
+   "shadow": 10.0,
+   "reason": "reopened after 655 min down; shadow = first posted wait at reopen"
+  },
+  {
+   "id": "cb-4888",
+   "type": "D2",
+   "event_ride": "TRON Lightcycle / Run",
+   "ride": "TRON Lightcycle / Run",
+   "horizon": 30,
+   "base": 90.0,
+   "shadow": 90.0,
+   "reason": "reopened after 595 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
