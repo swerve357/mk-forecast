@@ -1,45 +1,55 @@
 {
  "bot": "closure_bot",
  "mode": "shadow",
- "updated": "2027-01-02T17:22:52.425145+00:00",
+ "updated": "2027-01-02T17:27:32.618137+00:00",
  "charter": "Own the bounce-back: displacement while a headliner is down (D1) and the reopen settle (D2).",
  "active_spells": {
   "Casey Jr. Splash 'N' Soak Station": "2026-12-31 18:10:00-05:00",
   "Peter Pan's Flight": "2027-01-01 18:10:00-05:00",
-  "Prince Charming Regal Carrousel": "2027-01-02 12:05:00-05:00",
   "Seven Dwarfs Mine Train": "2027-01-02 11:05:00-05:00",
   "Walt Disney World Railroad - Fantasyland": "2027-01-02 11:50:00-05:00",
   "Walt Disney World Railroad - Main Street, U.S.A.": "2027-01-02 11:50:00-05:00"
  },
- "decisions_open": 22,
+ "decisions_open": 23,
  "graded_all": {
-  "n": 2008,
-  "wins": 397,
-  "losses": 961,
-  "ties": 650,
+  "n": 2000,
+  "wins": 395,
+  "losses": 956,
+  "ties": 649,
   "mae_base": 4.83,
   "mae_shadow": 6.84
  },
  "by_type": {
   "D1": {
-   "n": 1113,
-   "wins": 327,
-   "losses": 786,
+   "n": 1106,
+   "wins": 325,
+   "losses": 781,
    "ties": 0,
    "mae_base": 5.56,
    "mae_shadow": 7.69
   },
   "D2": {
-   "n": 895,
+   "n": 894,
    "wins": 70,
    "losses": 175,
-   "ties": 650,
+   "ties": 649,
    "mae_base": 3.92,
    "mae_shadow": 5.8
   }
  },
- "new_decisions_this_run": 0,
- "graded_this_run": 8,
- "last_decisions": [],
+ "new_decisions_this_run": 1,
+ "graded_this_run": 0,
+ "last_decisions": [
+  {
+   "id": "cb-4956",
+   "type": "D2",
+   "event_ride": "Prince Charming Regal Carrousel",
+   "ride": "Prince Charming Regal Carrousel",
+   "horizon": 30,
+   "base": 5.0,
+   "shadow": 5.0,
+   "reason": "reopened after 25 min down; shadow = first posted wait at reopen"
+  }
+ ],
  "debug": ""
 }
